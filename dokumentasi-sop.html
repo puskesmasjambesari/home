@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentasi SOP Generator — SOP AP Builder Pro v4.0</title>
+    <meta name="description" content="Dokumentasi lengkap penggunaan SOP AP Builder Pro v4.0 by Anwar Hidayat: standar PermenPANRB 35/2012, Bagan Alir SVG, Daftar Tilik, Asisten AI Gemini, pustaka CSV, keamanan, disclaimer, FAQ, dan kebijakan privasi.">
+    <link rel="icon" type="image/x-icon" href="generator.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+<body>
+
+    <!-- NAVBAR UTAMA (SERAGAM DENGAN PORTAL HOME) -->
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon-wrap brand-icon-emerald">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div>
+                <span class="brand-title">Dokumentasi SOP Generator</span>
+                <span class="brand-sub">SOP AP Builder Pro v4.0 (Build 4.10) • Standar PermenPANRB Nomor 35 Tahun 2012</span>
+            </div>
+        </div>
+
+        <div class="navbar-controls">
+            <span class="badge">
+                <i class="fa-solid fa-shield-halved"></i> Rezim SDCA • 11 Bab Panduan
+            </span>
+
+            <div class="nav-file-actions">
+                <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline btn-nav-action">
+                    <i class="fa-solid fa-arrow-left"></i> Kembali ke Home
+                </a>
+                <a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav-action" style="flex:0 0 auto;">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka SOP Generator
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN DOKUMENTASI -->
+    <main class="portal-container">
+
+        <!-- HERO BANNER DOKUMENTASI -->
+        <section class="card hero-card accent-emerald">
+            <div class="hero-top">
+                <div class="hero-identity">
+                    <div class="hero-logo-box">
+                        <img src="Lambang_Bondowoso.jpg" alt="Lambang Kabupaten Bondowoso" class="hero-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hero-logo-fallback" style="display:none;">
+                            <i class="fa-solid fa-notes-medical"></i>
+                        </div>
+                    </div>
+                    <div class="hero-text">
+                        <div class="hero-kicker">DOKUMENTASI RESMI APLIKASI • UPTD PUSKESMAS JAMBESARI</div>
+                        <h1 class="hero-title">Dokumentasi SOP Generator (SOP AP Builder Pro v4.0)</h1>
+                        <p class="hero-desc">
+                            Panduan teknis dan operasional menyeluruh untuk menyusun Standar Operasional Prosedur Administrasi Pemerintahan (SOP AP) berbasis web sesuai <strong>PermenPANRB No. 35 Tahun 2012</strong>, dilengkapi penggambaran bagan alir SVG otomatis, Daftar Tilik, Lembar Historis, Asisten AI Gemini, dan manajemen pustaka draf CSV.
+                        </p>
+                        <div class="hero-quick-links">
+                            <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline btn-sm" style="width:auto;">
+                                <i class="fa-solid fa-house"></i> Kembali ke Portal Home
+                            </a>
+                            <a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="width:auto; flex:0 0 auto;">
+                                <i class="fa-solid fa-play"></i> Jalankan SOP Generator
+                            </a>
+                            <button type="button" class="btn btn-ai btn-sm" style="width:auto;" onclick="window.print()">
+                                <i class="fa-solid fa-print"></i> Cetak Panduan Ini
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pdca-notice">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>
+                    <strong>Tautan Aplikasi Aktif:</strong> <code>https://puskesmasjambesari.github.io/generator-sop-puskesmas/</code> &nbsp;•&nbsp;
+                    <strong>Portal Utama:</strong> <a href="https://puskesmasjambesari.github.io/home/" class="inline-link">https://puskesmasjambesari.github.io/home/</a> &nbsp;•&nbsp;
+                    <strong>Pengembang:</strong> Anwar Hidayat (UPTD Puskesmas Jambesari, Kab. Bondowoso).
+                </span>
+            </div>
+        </section>
+
+        <!-- LAYOUT 2 KOLOM: DAFTAR ISI STICKY + ISI DOKUMENTASI -->
+        <div class="doc-layout">
+
+            <!-- SIDEBAR NAVIGASI DAFTAR ISI -->
+            <aside class="doc-toc-sidebar">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-list-ul"></i> Daftar Isi Dokumentasi
+                    </div>
+                    <nav class="card-body doc-toc-nav" aria-label="Daftar Isi Dokumentasi SOP Generator">
+                        <a href="#bab-1" class="toc-link"><span class="toc-num">1</span> Nama &amp; Identitas Generator</a>
+                        <a href="#bab-2" class="toc-link"><span class="toc-num">2</span> Tujuan dan Manfaat</a>
+                        <a href="#bab-3" class="toc-link"><span class="toc-num">3</span> Sasaran Pengguna</a>
+                        <a href="#bab-4" class="toc-link"><span class="toc-num">4</span> Kelebihan dan Kekurangan</a>
+                        <a href="#bab-5" class="toc-link"><span class="toc-num">5</span> Tahapan Penggunaan Detail</a>
+                        <a href="#bab-6" class="toc-link"><span class="toc-num">6</span> Batasan Penggunaan</a>
+                        <a href="#bab-7" class="toc-link"><span class="toc-num">7</span> Keamanan Aplikasi</a>
+                        <a href="#bab-8" class="toc-link"><span class="toc-num">8</span> Disclaimer Penggunaan AI</a>
+                        <a href="#bab-9" class="toc-link"><span class="toc-num">9</span> FAQ &amp; Kontak Bantuan</a>
+                        <a href="#bab-10" class="toc-link"><span class="toc-num">10</span> Privacy Policy</a>
+                        <a href="#bab-11" class="toc-link"><span class="toc-num">11</span> Referensi Teknis &amp; Lain-Lain</a>
+                    </nav>
+                </div>
+
+                <div class="card doc-side-contact">
+                    <div class="card-header">
+                        <i class="fa-solid fa-headset"></i> Bantuan Cepat
+                    </div>
+                    <div class="card-body">
+                        <p class="help-text" style="margin-bottom:10px;">Butuh bantuan teknis, konsultasi integrasi CSV, atau pelaporan kendala?</p>
+                        <a href="https://wa.me/6288809999079" target="_blank" rel="noopener noreferrer" class="btn btn-success-solid btn-sm" style="width:100%; margin-bottom:7px;">
+                            <i class="fa-brands fa-whatsapp"></i> WA: 0888-0999-9079
+                        </a>
+                        <a href="mailto:sip.puskesmas.jambesari@gmail.com" class="btn btn-outline btn-sm" style="width:100%;">
+                            <i class="fa-solid fa-envelope"></i> Email Pengembang
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- KOLOM KONTEN UTAMA (11 BAGIAN) -->
+            <div class="doc-content-col">
+
+                <!-- 1. NAMA GENERATOR -->
+                <section class="card doc-section" id="bab-1">
+                    <div class="card-header">
+                        <span class="sec-badge">1</span> Nama &amp; Identitas Generator
+                    </div>
+                    <div class="card-body">
+                        <table class="doc-table">
+                            <tbody>
+                                <tr>
+                                    <th style="width: 30%;">Nama Resmi Aplikasi</th>
+                                    <td><strong>SOP AP Builder Pro v4.0 by Anwar Hidayat</strong> (Build 4.10 / v4.11)</td>
+                                </tr>
+                                <tr>
+                                    <th>Standar Acuan Dokumen</th>
+                                    <td>Peraturan Menteri PANRB Nomor 35 Tahun 2012 tentang Pedoman Penyusunan Standar Operasional Prosedur Administrasi Pemerintahan (SOP AP) &amp; Instrumen Akreditasi Puskesmas (Rezim SDCA).</td>
+                                </tr>
+                                <tr>
+                                    <th>Alamat Akses Aplikasi</th>
+                                    <td><a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="inline-link">https://puskesmasjambesari.github.io/generator-sop-puskesmas/</a></td>
+                                </tr>
+                                <tr>
+                                    <th>Arsitektur &amp; Platform</th>
+                                    <td>Web Statis 100% Client-Side (HTML5, CSS3, Vanilla JavaScript, Mesin SVG Flowchart) dihosting di GitHub Pages, dengan dukungan opsional <strong>Asisten AI Gemini 3.5 Flash Lite</strong> via proxy aman <strong>Cloudflare Workers</strong>.</td>
+                                </tr>
+                                <tr>
+                                    <th>Pengembang &amp; Instansi</th>
+                                    <td><strong>Anwar Hidayat</strong> — UPTD Puskesmas Jambesari, Dinas Kesehatan Kabupaten Bondowoso.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 2. TUJUAN DAN MANFAAT -->
+                <section class="card doc-section" id="bab-2">
+                    <div class="card-header">
+                        <span class="sec-badge">2</span> Tujuan dan Manfaat
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Penyusunan SOP secara manual di pengolah kata konvensional sering memakan waktu lama—terutama saat menggambar bagan alir (flowchart), meluruskan panah percabangan lintas pelaksana, mencegah tabel terpotong antar halaman, dan menyusun Daftar Tilik secara terpisah. Aplikasi ini hadir untuk mengatasi seluruh hambatan tersebut.
+                        </p>
+
+                        <div class="two-col-grid">
+                            <div class="info-box box-blue">
+                                <h3><i class="fa-solid fa-bullseye"></i> Tujuan Utama</h3>
+                                <ul class="doc-list">
+                                    <li>Menyeragamkan format SOP Administrasi Pemerintahan (kop identitas, 6 unsur identitas, 6 blok metadata, tabel 7 kolom mutu baku, dan 5 simbol flowchart baku PermenPANRB 35/2012).</li>
+                                    <li>Mempercepat proses pembuatan SOP baru maupun konversi SOP format lama (PDF/Word/hasil scan) menjadi format baku siap cetak.</li>
+                                    <li>Membangun repositori/pustaka SOP digital berbasis berkas <code>.csv</code> yang ringan, portabel, dan mudah direvisi lintas tahun.</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box box-emerald">
+                                <h3><i class="fa-solid fa-star"></i> Manfaat Praktis</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Panah SVG Presisi Otomatis:</strong> Menghubungkan simbol antar kolom pelaksana secara ortogonal, menghindari tabrakan garis/label, dan menangani cabang lintas halaman dengan <em>Inline Off-Page Connector</em> (Opsi A).</li>
+                                    <li><strong>Satu Input, Tiga Luaran Dokumen:</strong> Cukup sekali mengisi langkah SOP, sistem otomatis menghasilkan <em>Dokumen SOP Utama</em>, <em>Lembar Historis Perubahan</em> (opsional), dan <em>Daftar Tilik Audit</em> lengkap dengan rumus <em>Compliance Rate (CR)</em>.</li>
+                                    <li><strong>Siap Cetak Tanpa Geser:</strong> Tinggi baris dikunci presisi per halaman pada 4 pilihan kertas (A4/F4, Portrait/Landscape) dengan pemenggalan suku kata otomatis Bahasa Indonesia (EYD V) di header tabel.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. SASARAN PENGGUNA -->
+                <section class="card doc-section" id="bab-3">
+                    <div class="card-header">
+                        <span class="sec-badge">3</span> Sasaran Pengguna
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Meskipun dikembangkan untuk kebutuhan operasional UPTD Puskesmas Jambesari, seluruh elemen identitas (logo daerah, nama Pemda, Dinas, Puskesmas, pimpinan, dan pola penomoran SOP) dapat diubah bebas sehingga cocok digunakan oleh berbagai unit kerja:
+                        </p>
+                        <div class="target-grid">
+                            <div class="target-card">
+                                <i class="fa-solid fa-user-doctor"></i>
+                                <strong>Tim Mutu &amp; Akreditasi Puskesmas</strong>
+                                <p>Sekretaris dokumen, Pokja/Tim Mutu, auditor internal, dan penyusun dokumen kendali mutu SDCA.</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-stethoscope"></i>
+                                <strong>PJ Klaster ILP &amp; Tenaga Kesehatan</strong>
+                                <p>Dokter, dokter gigi, perawat, bidan, analis laboratorium, farmasi, gizi, sanitarian, dan rekam medis.</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-file-signature"></i>
+                                <strong>Kepala Puskesmas &amp; Tata Usaha</strong>
+                                <p>Meninjau, memverifikasi, menandatangani, dan mendokumentasikan riwayat revisi SOP secara tertib.</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-landmark"></i>
+                                <strong>FKTP, Klinik &amp; OPD Pemerintah Lain</strong>
+                                <p>Instansi pemerintah mana pun yang menerapkan format SOP AP PermenPANRB No. 35 Tahun 2012.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. KELEBIHAN DAN KEKURANGAN -->
+                <section class="card doc-section" id="bab-4">
+                    <div class="card-header">
+                        <span class="sec-badge">4</span> Kelebihan dan Kekurangan
+                    </div>
+                    <div class="card-body">
+                        <div class="two-col-grid">
+                            <div class="info-box box-emerald">
+                                <h3><i class="fa-solid fa-circle-check"></i> Kelebihan Aplikasi</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Tanpa Instalasi &amp; Gratis Digunakan:</strong> Langsung berjalan di peramban (Chrome/Edge) tanpa perlu menginstal aplikasi desktop atau login akun.</li>
+                                    <li><strong>Kepatuhan Format Tinggi:</strong> Kop matriks 6 baris resmi, 6 blok metadata, simbol flowchart standar, serta opsi Off-Page Connector (<code>Kosong</code>, <code>1,2,3</code>, atau <code>A,B,C</code>) dengan <em>Smart Auto-Label</em> otomatis bila ada percabangan lintas halaman.</li>
+                                    <li><strong>Fleksibilitas Kertas &amp; Tipografi:</strong> Mendukung A4/F4 dalam Portrait maupun Landscape, ukuran huruf <strong>Arial 10 pt, 11 pt, atau 12 pt</strong> seragam di seluruh bagian dokumen, serta kontrol <strong>Zoom Preview</strong> (Fit Lebar, 75%, 85%, 100%).</li>
+                                    <li><strong>Asisten AI Multimodal + Undo:</strong> Mampu membuat SOP baru, merevisi SOP aktif, hingga mengonversi file SOP lama (PDF, foto/scan, <code>.docx</code>, TXT/CSV) lengkap dengan tombol <em>Batalkan Hasil AI Terakhir</em>.</li>
+                                    <li><strong>Format CSV Terbuka (Open Schema):</strong> Draf tersimpan sebagai berkas teks CSV terstruktur yang sangat kecil ukurannya, aman diarsipkan sebagai library lokal/cloud, dan bisa dibaca/diolah oleh AI eksternal milik pengguna sendiri.</li>
+                                    <li><strong>Daftar Tilik Otomatis Tanpa Duplikasi Kerja:</strong> Mengonversi setiap langkah kegiatan menjadi kalimat tanya audit secara instan.</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box box-amber">
+                                <h3><i class="fa-solid fa-triangle-exclamation"></i> Kekurangan &amp; Catatan Teknis</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Tidak Ada Ekspor Langsung ke Microsoft Word (.docx):</strong> Fokus keluaran dokumen adalah pratinjau cetak &amp; ekspor PDF presisi agar panah SVG dan paginasi tidak berantakan. Penyuntingan ulang dilakukan dengan mengunggah kembali file <code>.csv</code> ke aplikasi.</li>
+                                    <li><strong>Bergantung pada Pengaturan Cetak Browser:</strong> Pengguna perlu memastikan pengaturan cetak browser sesuai (ukuran kertas A4/F4 cocok, margin <em>None</em>, skala 100%, dan <em>Background graphics</em> aktif).</li>
+                                    <li><strong>Tidak Ada Penyimpanan Cloud / Kolaborasi Real-Time:</strong> Karena bersifat statis client-side, pengguna wajib menekan tombol <strong>Simpan CSV</strong> sebelum menutup tab browser agar perubahan tidak hilang.</li>
+                                    <li><strong>Keterbatasan Jaringan pada Fitur AI:</strong> Fitur Asisten AI memerlukan koneksi internet aktif dan dibatasi maksimal 3 file lampiran dengan total ukuran 4 MB.</li>
+                                    <li><strong>Logo Kustom &amp; Toggle Daftar Tilik Tidak Masuk CSV:</strong> Bila menggunakan logo selain default, pengguna perlu mengunggah ulang gambar logo saat membuka kembali file CSV; opsi tampilan Daftar Tilik dipilih ulang melalui tombol radio UI.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. TAHAPAN PENGGUNAAN APLIKASI SECARA DETAIL -->
+                <section class="card doc-section" id="bab-5">
+                    <div class="card-header">
+                        <span class="sec-badge">5</span> Tahapan Penggunaan Aplikasi Secara Detail
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Ikuti urutan langkah berikut mulai dari penyiapan tata letak, penyusunan isi manual atau berbantuan AI, pemanfaatan CSV sebagai pustaka dokumen (<em>library</em>), hingga pencetakan PDF siap tanda tangan.
+                        </p>
+
+                        <!-- TAHAP A -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 1</span>
+                                <h3>Mengatur Toolbar Atas (Kertas, Font, Off-Page &amp; Zoom)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Buka aplikasi di <a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="inline-link">https://puskesmasjambesari.github.io/generator-sop-puskesmas/</a>.</li>
+                                <li><strong>Pilih Ukuran &amp; Orientasi Kertas:</strong> Klik <code>A4 Portrait</code> (default), <code>A4 Landscape</code>, <code>F4 Portrait</code> (215×330 mm), atau <code>F4 Landscape</code>. Gunakan mode <em>Landscape</em> apabila jumlah pelaksana lebih dari 4 aktor atau uraian kegiatan cukup panjang.</li>
+                                <li><strong>Pilih Ukuran Huruf Arial:</strong> Pilih <code>10 pt</code> (padat), <code>11 pt</code> (default baku), atau <code>12 pt</code>. Ukuran ini diterapkan seragam pada kop, metadata, isi tabel, historis, dan daftar tilik.</li>
+                                <li><strong>Pilih Gaya Simbol Off-Page Connector:</strong> Pilih <code>Kosong</code> (mengikuti contoh Lampiran PermenPANRB 35/2012), <code>1,2,3</code>, atau <code>A,B,C</code>. <em>Catatan:</em> Jika SOP memiliki cabang keputusan atau panah balik (<em>loopback</em>) lintas halaman saat opsi <code>Kosong</code> aktif, sistem otomatis mengaktifkan kode huruf (<code>A, B, C...</code>) agar jalur panah tidak membingungkan.</li>
+                                <li><strong>Atur Skala Zoom Preview:</strong> Pilih <code>Fit Lebar</code>, <code>75%</code>, <code>85%</code>, atau <code>100%</code> (default) untuk kenyamanan meninjau pratinjau di layar kecil maupun mode Landscape (mendukung geser horizontal tanpa memotong sisi kiri kertas).</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP B -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 2</span>
+                                <h3>Mengisi Identitas Instansi (Statis)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Pada kartu <strong>Identitas Instansi (Statis)</strong> di sidebar kiri, periksa isian default (UPTD Puskesmas Jambesari, Kab. Bondowoso).</li>
+                                <li>Jika Anda berasal dari instansi lain, unggah gambar logo daerah/instansi pada kolom <strong>Logo Daerah</strong> (format JPG/PNG), lalu ubah kolom <em>Pemerintah Daerah</em>, <em>Dinas Kesehatan</em>, <em>Nama Puskesmas/Instansi</em>, <em>Nama Kepala Puskesmas/Pimpinan</em>, serta <em>NIP</em>.</li>
+                                <li>Setiap ketikan langsung memperbarui tampilan kop dokumen di area pratinjau sebelah kanan secara <em>real-time</em>.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP C -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 3</span>
+                                <h3>Mengisi Konten Identitas &amp; Metadata SOP (Dinamis)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li><strong>Nama / Judul SOP:</strong> Tuliskan nama SOP secara ringkas dan jelas (contoh: <em>Pelayanan Pemeriksaan ANC Terpadu 10T</em>). Judul ini juga dipakai otomatis sebagai nama file saat Anda menyimpan CSV.</li>
+                                <li><strong>Pengaturan Nomor SOP Fleksibel:</strong> Isi 4 kolom tabel (<em>Kode Awalan</em>, <em>No. Urut</em>, <em>Kode Unit/Jenis</em>, dan <em>Tahun</em> yang terisi otomatis dari jam sistem) agar tersusun menjadi nomor lengkap seperti <code>400.7/001/SOP/430.9.3.15/2026</code>. Jika instansi Anda memakai pola penomoran khusus, ubah langsung kolom teks nomor lengkap di bawahnya, atau tekan tombol <strong>Reset (<i class="fa-solid fa-rotate-left"></i>)</strong> untuk menyusun ulang otomatis.</li>
+                                <li><strong>Tanggal Dokumen:</strong> <em>Tanggal Pembuatan</em> dan <em>Tanggal Efektif</em> terisi otomatis tanggal hari ini; <em>Tanggal Revisi</em> dapat dibiarkan kosong jika SOP baru terbit (tampil tanda <code>-</code>).</li>
+                                <li><strong>6 Unsur Metadata SOP:</strong>
+                                    <ul>
+                                        <li><em>1. Dasar Hukum</em> &amp; <em>2. Keterkaitan</em>: Ketik satu per satu lalu tekan <code>Enter</code> atau klik tombol <code>+</code>. Klik tanda <code>×</code> pada badge untuk menghapus.</li>
+                                        <li><em>3. Peringatan</em>, <em>4. Kualifikasi Pelaksana</em>, <em>5. Peralatan &amp; Perlengkapan</em>, dan <em>6. Pencatatan &amp; Pendataan</em>: Isi pada kolom teks yang tersedia (mendukung baris baru/Enter).</li>
+                                    </ul>
+                                </li>
+                                <li><strong>7. Pelaksana / Subjek Terlibat:</strong> Tambahkan semua aktor internal yang menjalankan langkah SOP (minimal 1 pelaksana). Kolom tabel bagan alir akan menyesuaikan proporsi lebar secara otomatis.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP D -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 4</span>
+                                <h3>Menyusun Langkah-Langkah &amp; Bagan Alir (Flowchart)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Klik <strong>Tambah Langkah</strong> untuk menambah baris prosedur, gunakan tombol panah <strong>Atas/Bawah</strong> untuk menggeser urutan, atau <strong>Bersihkan</strong> untuk mengosongkan seluruh langkah.</li>
+                                <li>Pada setiap kartu langkah, lengkapi: <strong>Uraian Kegiatan</strong> (gunakan kalimat kerja aktif), <strong>Pelaksana</strong>, <strong>Simbol</strong>, <strong>Mutu Baku</strong> (<em>Kelengkapan</em>, <em>Waktu</em>, <em>Output</em>), dan <strong>Keterangan</strong> (opsional).</li>
+                                <li><strong>Pemilihan 4 Simbol Baku &amp; Pengaturan Arah Panah:</strong>
+                                    <ul>
+                                        <li><code>Terminator - Mulai (Kapsul)</code>: Gunakan pada langkah pertama (Langkah #1).</li>
+                                        <li><code>Proses (Kotak)</code>: Langkah kerja standar. Secara default panah mengalir ke langkah berikutnya (<code>n+1</code>), namun Anda dapat mengubah kolom <strong>Langkah Berikutnya</strong> jika alur perlu melompati langkah tertentu (misalnya setelah cabang alternatif langsung menuju langkah akhir).</li>
+                                        <li><code>Keputusan (Belah Ketupat)</code>: Titik verifikasi/percabangan. Isi <strong>Label Panah 1</strong> (default <code>Ya</code>) + <strong>Target No. Langkah 1</strong>, serta <strong>Label Panah 2</strong> (default <code>Tidak</code>) + <strong>Target No. Langkah 2</strong> (bisa maju maupun mundur/<em>loopback</em> ke langkah sebelumnya).</li>
+                                        <li><code>Terminator - Selesai / Berhenti (Kapsul)</code>: Gunakan pada langkah penutup atau cabang yang berhenti tanpa melanjutkan ke langkah berikutnya.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Lembar Historis &amp; Daftar Tilik (Poin 9 &amp; 10):</strong> Pilih radio <code>Ya</code> pada <em>Lembar Historis Perubahan</em> bila ingin menampilkan tabel riwayat revisi di akhir SOP. Pilih radio <code>Ya</code> pada <em>Tampilkan Daftar Tilik</em> bila ingin mencetak instrumen audit kepatuhan SOP otomatis dari langkah yang telah disusun.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP E: FUNGSI ASISTEN AI -->
+                        <div class="step-block highlight-ai-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-purple">Tahap 5</span>
+                                <h3>Menggunakan Asisten AI Gemini (Buat Baru, Revisi &amp; Konversi Dokumen Lama)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Klik tombol <strong>Asisten AI</strong> di navbar atas atau tombol <strong>Buat / Revisi SOP dengan AI Gemini</strong> di sidebar kiri.</li>
+                                <li><strong>Pilih Mode Kerja AI:</strong>
+                                    <ul>
+                                        <li><strong>Buat SOP Baru Lengkap:</strong> Menyusun seluruh komponen SOP (judul, dasar hukum, keterkaitan, peringatan, kualifikasi, peralatan, pencatatan, pelaksana, dan langkah flowchart lengkap dengan percabangan) dari nol atau mengonversi file SOP format lama.</li>
+                                        <li><strong>Revisi / Feedback SOP Aktif:</strong> Mengirim draf SOP yang sedang tampil di layar beserta instruksi perbaikan Anda (misalnya memperbarui regulasi ke UU 17/2023 &amp; Permenkes 19/2024, memperbaiki kalimat kerja aktif, atau menyempurnakan mutu baku) tanpa harus menulis ulang dari awal.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Unggah File Referensi / SOP Format Lama (Opsional):</strong> Klik <strong>Pilih File</strong> untuk melampirkan hingga <strong>3 berkas</strong> (total maksimal <strong>4 MB</strong>) berformat <code>PDF</code>, <code>JPG/PNG/WEBP</code> (foto/hasil scan SOP lama), <code>Word (.docx)</code>, <code>TXT</code>, atau <code>CSV</code>. Khusus <code>.docx</code>, teks dan tabelnya diekstrak secara langsung di browser.</li>
+                                <li><strong>Tuliskan Instruksi / Pilih Contoh Cepat:</strong> Ketik permintaan Anda secara spesifik (sebutkan klaster ILP, aktor pelaksana, dan titik keputusan yang diinginkan) atau klik salah satu <em>Quick Chip</em> contoh prompt.</li>
+                                <li><strong>Eksekusi &amp; Verifikasi:</strong> Klik <strong>Jalankan AI Gemini</strong> dan tunggu beberapa detik. Hasil langsung mengisi seluruh formulir dan pratinjau bagan alir. Jika hasil kurang sesuai, klik <strong>Batalkan Hasil AI Terakhir (Undo)</strong> untuk mengembalikan seluruh isian persis ke kondisi sebelum proses AI berjalan.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP F: FUNGSI CSV SEBAGAI LIBRARY & INTEGRASI AI MANDIRI -->
+                        <div class="step-block highlight-teal-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-teal">Tahap 6</span>
+                                <h3>Fungsi CSV sebagai Library Dokumen &amp; Integrasi Mandiri dengan AI Pengguna</h3>
+                            </div>
+                            <p class="doc-sublead">
+                                Berkas <code>.csv</code> pada SOP Generator bukan sekadar tombol simpan sementara—melainkan <strong>basis data pustaka SOP (Library)</strong> yang terbuka dan dapat diintegrasikan langsung dengan layanan AI pribadi milik Anda (Gemini, ChatGPT, Claude, dsb.) secara mandiri.
+                            </p>
+
+                            <div class="sub-feature-box">
+                                <h4><i class="fa-solid fa-folder-tree"></i> A. Membangun Library / Pustaka SOP Puskesmas Berbasis CSV</h4>
+                                <ol class="doc-ol">
+                                    <li>Setelah selesai menyusun dan memverifikasi SOP, klik <strong>Simpan CSV</strong>. Browser akan mengunduh file bernama <code>[Judul SOP].csv</code> (berformat UTF-8 BOM sehingga aman dibuka di Microsoft Excel maupun Notepad).</li>
+                                    <li>Kelompokkan file-file CSV tersebut di komputer lokal atau Google Drive berdasarkan klaster (misalnya: <code>Klaster 1 Manajemen</code>, <code>Klaster 2 Ibu &amp; Anak</code>, <code>Klaster 3 Dewasa &amp; Lansia</code>, <code>Klaster 4 P2P</code>, <code>Lintas Klaster</code>).</li>
+                                    <li>Kapan pun diperlukan revisi tahunan atau penggantian nama Kepala Puskesmas/regulasi, cukup buka SOP Generator, klik <strong>Upload CSV</strong>, pilih file dari library, lakukan perubahan, lalu simpan ulang CSV dan cetak PDF baru.</li>
+                                </ol>
+                            </div>
+
+                            <div class="sub-feature-box">
+                                <h4><i class="fa-solid fa-robot"></i> B. Integrasi Mandiri dengan AI Eksternal Milik Pengguna (ChatGPT / Gemini / Claude)</h4>
+                                <p class="doc-sublead" style="margin-bottom:8px;">
+                                    Apabila Anda ingin menyusun banyak SOP sekaligus, melakukan audit mutu massal, atau memakai akun AI Pro/Plus pribadi Anda sendiri tanpa bergantung pada kuota Worker internal, gunakan alur berikut:
+                                </p>
+                                <ol class="doc-ol">
+                                    <li>Unduh minimal <strong>1 file contoh CSV</strong> dari aplikasi (klik <strong>Simpan CSV</strong>) sebagai <em>template skema</em>.</li>
+                                    <li>Unggah file CSV tersebut ke aplikasi AI pilihan Anda (misalnya Gemini Web, ChatGPT, atau Claude), lalu berikan instruksi seperti contoh prompt berikut:
+                                        <div class="code-prompt-box">
+                                            "Pelajari struktur kolom CSV SOP AP Builder Pro terlampir (kolom TIPE, F1–F12 dengan baris META, DASAR_HUKUM, KETERKAITAN, PELAKSANA, LANGKAH, HISTORIS). Pertahankan persis nama kolom dan format TIPE tersebut, lalu buatkan/revisi file CSV baru untuk SOP [Sebutkan Judul SOP &amp; rincian layanan]. Pastikan kolom F3 pada LANGKAH hanya berisi start, process, decision, atau end, dan kembalikan hasilnya dalam format blok CSV siap simpan."
+                                        </div>
+                                    </li>
+                                    <li>Salin output CSV dari AI pribadi Anda ke Notepad (simpan dengan ekstensi <code>.csv</code>, encoding UTF-8) atau unduh langsung bila AI menghasilkan tautan file <code>.csv</code>.</li>
+                                    <li>Kembali ke <strong>SOP AP Builder Pro</strong>, klik <strong>Upload CSV</strong>, dan sistem akan langsung merender seluruh tabel, bagan alir SVG, panah percabangan, hingga Daftar Tilik secara otomatis.</li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <!-- TAHAP G: CETAK / EKSPOR PDF -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-emerald">Tahap 7</span>
+                                <h3>Pratinjau Akhir &amp; Cetak / Ekspor PDF Presisi</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Periksa seluruh halaman pada panel pratinjau kanan, termasuk posisi panah keputusan, nomor halaman, Lembar Historis, dan Daftar Tilik (jika diaktifkan).</li>
+                                <li>Klik tombol hijau <strong>Cetak / PDF</strong>. Aplikasi akan secara otomatis menangguhkan zoom layar, menggambar ulang koordinat SVG pada skala <code>1:1</code>, lalu membuka dialog cetak browser.</li>
+                                <li>Pada dialog cetak Chrome/Edge, pastikan pengaturan berikut:
+                                    <ul>
+                                        <li><strong>Destination:</strong> <code>Save as PDF</code> (atau pilih printer fisik).</li>
+                                        <li><strong>Paper size:</strong> Samakan dengan pilihan di toolbar (<code>A4</code> atau ukuran kustom <code>F4 / 215×330 mm</code>).</li>
+                                        <li><strong>Margins:</strong> <code>None</code> (atau <code>Default</code> karena margin <code>8mm × 9mm</code> sudah dikontrol oleh CSS aplikasi).</li>
+                                        <li><strong>Scale:</strong> <code>Default / 100%</code>.</li>
+                                        <li><strong>Options:</strong> Centang <strong>Background graphics</strong> agar arsiran abu-abu kepala tabel (<code>#e6e6e6</code> / <code>#f0f0f0</code>) tercetak jelas.</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. BATASAN PENGGUNAAN -->
+                <section class="card doc-section" id="bab-6">
+                    <div class="card-header">
+                        <span class="sec-badge">6</span> Batasan Penggunaan
+                    </div>
+                    <div class="card-body">
+                        <ul class="doc-list">
+                            <li><strong>Batas Paginasi Otomatis:</strong> Mesin paginasi dirancang untuk menangani hingga <strong>30 halaman bagan alir SOP</strong> dan hingga <strong>20 halaman Daftar Tilik</strong> per dokumen (sudah jauh melampaui panjang rata-rata SOP operasional Puskesmas).</li>
+                            <li><strong>Batas Aktor Pelaksana:</strong> Minimal harus terdapat <strong>1 pelaksana aktif</strong>. Secara ergonomis disarankan 2–5 pelaksana pada mode <em>Portrait</em> dan maksimal 6–8 pelaksana pada mode <em>Landscape</em> agar lebar kolom simbol tetap lega dan terbaca jelas.</li>
+                            <li><strong>Batas Unggah File Asisten AI:</strong> Maksimal <strong>3 berkas referensi</strong> per permintaan dengan total ukuran gabungan <strong>tidak melebihi 4 MB</strong>. Format yang didukung adalah <code>.pdf</code>, <code>.jpg/.jpeg/.png/.webp</code>, <code>.docx</code>, <code>.txt</code>, <code>.csv</code>, dan <code>.md</code>. Format lama <code>.doc</code> (Word 97–2003) harus disimpan ulang terlebih dahulu ke <code>.docx</code> atau <code>.pdf</code>.</li>
+                            <li><strong>Kompatibilitas Ekstraksi <code>.docx</code>:</strong> Ekstraksi berkas Word di sisi browser memanfaatkan API standar <code>DecompressionStream</code>. Jika browser versi lama belum mendukungnya, aplikasi akan memberi notifikasi agar file disimpan sebagai PDF terlebih dahulu.</li>
+                            <li><strong>Batas Cakupan File CSV:</strong> Berkas CSV menyimpan seluruh teks, metadata, pengaturan kertas/font/off-page, langkah, dan historis. Gambar <strong>logo kustom unggahan lokal</strong> serta status toggle UI <strong>Daftar Tilik</strong> sengaja tidak disimpan di dalam CSV agar struktur file tetap ringan, kompatibel penuh lintas versi, dan bersih untuk integrasi AI.</li>
+                            <li><strong>Batas Penggunaan Wajar (Fair Use) AI:</strong> Layanan Asisten AI disediakan untuk mendukung penyusunan dokumen kedinasan/akreditasi Puskesmas secara wajar dan dapat mengalami pembatasan laju permintaan sementara (<em>rate limit</em>) bila terjadi lonjakan pemakaian bersamaan.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- 7. KEAMANAN APLIKASI -->
+                <section class="card doc-section" id="bab-7">
+                    <div class="card-header">
+                        <span class="sec-badge">7</span> Keamanan Aplikasi
+                    </div>
+                    <div class="card-body">
+                        <div class="security-grid">
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                                <div>
+                                    <strong>Eksekusi Lokal (Client-Side Architecture)</strong>
+                                    <p>Seluruh proses pengetikan, penggambaran bagan alir SVG, ekspor/impor CSV, dan pencetakan PDF berlangsung sepenuhnya di memori browser perangkat Anda—tidak dikirim atau disimpan di server basis data mana pun.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-key"></i></span>
+                                <div>
+                                    <strong>Enkripsi API Key via Cloudflare Workers</strong>
+                                    <p>Kunci API Google Gemini tidak pernah ditanam atau terekspos di kode browser pengguna. Permintaan AI dikirim melalui jalur terenkripsi <strong>HTTPS</strong> ke proxy Cloudflare Workers yang dilindungi validasi token aplikasi (<code>X-App-Token</code>) serta pembatasan <em>Origin / CORS</em>.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-file-shield"></i></span>
+                                <div>
+                                    <strong>Ekstraksi DOCX Tanpa Pihak Ketiga</strong>
+                                    <p>Pembacaan isi dokumen Microsoft Word (<code>.docx</code>) dilakukan langsung menggunakan kode murni Vanilla JavaScript di perangkat pengguna sebelum teksnya dikirim sebagai referensi AI.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-code"></i></span>
+                                <div>
+                                    <strong>Proteksi Sanitasi Konten (Anti-XSS)</strong>
+                                    <p>Seluruh masukan teks dari formulir, berkas CSV, maupun respons AI melewati fungsi sanitasi HTML (<code>escapeHtml</code>) sebelum dirender ke halaman pratinjau guna mencegah eksekusi skrip berbahaya.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 8. DISCLAIMER -->
+                <section class="card doc-section" id="bab-8">
+                    <div class="card-header">
+                        <span class="sec-badge badge-danger">8</span> Disclaimer (Sanggahan &amp; Tanggung Jawab Profesional)
+                    </div>
+                    <div class="card-body">
+                        <div class="disclaimer-box">
+                            <div class="disclaimer-title">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                                <strong>PERHATIAN PENTING: JANGAN TERPAKU HANYA PADA HASIL AI</strong>
+                            </div>
+                            <ul class="doc-list">
+                                <li><strong>AI Hanyalah Alat Bantu Draf Awal:</strong> Fitur Asisten AI Gemini (maupun AI eksternal melalui CSV) berfungsi mempercepat penyusunan struktur, tata bahasa, dan konversi format SOP. Keluaran AI <strong>bukan merupakan dokumen final yang otomatis benar</strong> secara hukum maupun klinis.</li>
+                                <li><strong>Potensi Ketidaktepatan (Halusinasi AI):</strong> Model AI berpotensi keliru menyebutkan nomor/pasal regulasi terbaru, dosis/prosedur klinis, alur kewenangan tenaga kesehatan, atau kondisi riil sarana prasarana di Puskesmas Anda.</li>
+                                <li><strong>Wajib Verifikasi &amp; Validasi Manual:</strong> Setiap SOP yang dihasilkan <strong>wajib ditelaah, disesuaikan dengan kondisi faktual lapangan, diverifikasi oleh Penanggung Jawab Klaster/Program dan Tim Mutu, serta disahkan secara resmi oleh Kepala Puskesmas</strong> sebelum diberlakukan.</li>
+                                <li><strong>Tanggung Jawab Penggunaan:</strong> Pengembang menyediakan aplikasi ini apa adanya (<em>as is</em>) sebagai sarana bantu produktivitas. Segala konsekuensi administratif, klinis, hukum, maupun hasil survei akreditasi yang timbul dari isi dokumen SOP sepenuhnya menjadi tanggung jawab pengguna dan instansi penerbit dokumen.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 9. FAQ & KONTAK BANTUAN -->
+                <section class="card doc-section" id="bab-9">
+                    <div class="card-header">
+                        <span class="sec-badge">9</span> FAQ (Pertanyaan yang Sering Diajukan) &amp; Kontak Bantuan
+                    </div>
+                    <div class="card-body">
+                        <div class="faq-list">
+                            <details class="faq-item" open>
+                                <summary>1. Mengapa warna abu-abu header tabel tidak ikut tercetak saat saya menyimpan PDF?</summary>
+                                <p>Pada jendela dialog cetak browser (Chrome/Edge), klik <strong>More settings</strong> lalu centang opsi <strong>Background graphics</strong>. Pastikan juga <strong>Margins</strong> diatur ke <code>None</code> dan <strong>Scale</strong> pada <code>100%</code>.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>2. Bagaimana cara mencetak ukuran kertas F4 (215 × 330 mm) agar tidak terpotong?</summary>
+                                <p>Pilih tombol <code>F4 Portrait</code> atau <code>F4 Landscape</code> di toolbar aplikasi, lalu pada dialog cetak browser/driver printer pilih ukuran kertas <strong>Folio / F4 / 215×330 mm</strong> (atau buat ukuran kertas kustom pada printer). Untuk menyimpan sebagai PDF dengan dimensi persis F4, gunakan <em>Save as PDF</em> di Chrome/Edge karena aturan <code>@page</code> dinamis aplikasi otomatis mengatur ukuran halaman PDF ke <code>215mm × 330mm</code>.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>3. Mengapa muncul huruf A, B, C di dalam simbol segi lima (Off-Page) padahal saya memilih opsi "Kosong"?</summary>
+                                <p>Itu adalah fitur <strong>Smart Auto-Label</strong>. Bila SOP Anda memiliki percabangan keputusan atau alur balik (<em>loopback</em>) yang melompat antar halaman selain alur utama paling bawah, sistem otomatis memberi kode huruf berpasangan agar pembaca tidak salah mengikuti arah panah lintas halaman.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>4. Apakah file CSV dari SOP Generator bisa dibuka dan diedit di Microsoft Excel?</summary>
+                                <p>Ya. File CSV diekspor dengan standar UTF-8 BOM sehingga dapat dibuka langsung di Excel maupun editor teks. Namun, saat menyimpan ulang dari Excel pastikan format tetap <strong>CSV UTF-8 (Comma delimited)</strong> dan jangan mengubah nama nilai pada kolom pertama (<code>TIPE</code>).</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>5. Apakah Puskesmas atau instansi di luar Kabupaten Bondowoso boleh menggunakan aplikasi ini?</summary>
+                                <p>Sangat boleh. Anda cukup mengunggah logo instansi Anda sendiri pada panel <em>Identitas Instansi</em>, mengganti nama Pemda/Dinas/Puskesmas/Pimpinan, serta menyesuaikan pola <em>Nomor SOP</em> sesuai tata naskah dinas daerah masing-masing.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>6. Apa yang harus dilakukan jika Asisten AI gagal terhubung atau timeout?</summary>
+                                <p>Periksa kestabilan koneksi internet Anda, pastikan total ukuran file lampiran tidak melebihi 4 MB (maksimal 3 file), atau ringkas panjang prompt Anda lalu coba kembali. Sebagai alternatif tanpa batas kuota server, Anda juga dapat memakai alur <strong>Integrasi CSV Mandiri</strong> (Tahap 6B) dengan akun AI pribadi Anda.</p>
+                            </details>
+                        </div>
+
+                        <!-- KOTAK KONTAK RESMI -->
+                        <div class="contact-banner">
+                            <div>
+                                <h3><i class="fa-solid fa-comments"></i> Masih Ada Pertanyaan atau Kendala Teknis?</h3>
+                                <p>Hubungi pengembang secara langsung untuk pertanyaan seputar penggunaan aplikasi, pelaporan <em>bug</em>, masukan fitur, atau kolaborasi pengembangan dokumen akreditasi Puskesmas:</p>
+                            </div>
+                            <div class="contact-actions">
+                                <a href="https://wa.me/6288809999079" target="_blank" rel="noopener noreferrer" class="btn btn-success-solid">
+                                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Anwar Hidayat (088809999079)
+                                </a>
+                                <a href="mailto:sip.puskesmas.jambesari@gmail.com" class="btn btn-outline">
+                                    <i class="fa-solid fa-envelope"></i> sip.puskesmas.jambesari@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 10. PRIVACY POLICY -->
+                <section class="card doc-section" id="bab-10">
+                    <div class="card-header">
+                        <span class="sec-badge">10</span> Privacy Policy (Kebijakan Privasi)
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Kebijakan privasi ini menjelaskan bagaimana <strong>SOP AP Builder Pro v4.0</strong> memperlakukan data yang Anda masukkan saat menggunakan aplikasi.
+                        </p>
+                        <ol class="doc-ol">
+                            <li><strong>Tanpa Pendaftaran Akun &amp; Tanpa Pelacakan Iklan:</strong> Aplikasi ini tidak mewajibkan registrasi, tidak meminta kata sandi, tidak menyimpan profil pengguna di server, dan tidak memasang cookie pelacakan iklan pihak ketiga.</li>
+                            <li><strong>Pemrosesan Lokal untuk Fitur Inti:</strong> Seluruh data yang Anda ketik pada formulir SOP, logo yang Anda unggah, file CSV yang Anda simpan/muat, serta dokumen PDF yang Anda cetak diproses <strong>100% di dalam browser perangkat Anda sendiri</strong>. Data akan otomatis bersih ketika halaman ditutup atau dimuat ulang (kecuali Anda menyimpannya sendiri ke file CSV).</li>
+                            <li><strong>Pemrosesan Data pada Fitur Asisten AI (Opsional):</strong> Data hanya dikirim keluar perangkat apabila Anda secara sadar menekan tombol <strong>Jalankan AI Gemini</strong>. Muatan yang dikirim mencakup teks prompt, identitas instansi, draf SOP aktif (khusus mode revisi), serta berkas referensi yang Anda lampirkan. Data diteruskan melalui Cloudflare Workers menuju layanan <strong>Google Gemini API</strong> semata-mata untuk menghasilkan jawaban JSON struktur SOP, dan <strong>tidak disimpan dalam database permanen aplikasi</strong>.</li>
+                            <li><strong>Perlindungan Data Pribadi Pasien (UU PDP &amp; Kerahasiaan Medis):</strong> Pengguna <strong>dilarang mengunggah berkas atau menuliskan data pribadi pasien yang dapat diidentifikasi</strong> (seperti Nama Pasien, NIK, Nomor Rekam Medis personal, alamat rumah pasien, atau foto pasien) ke dalam kolom prompt maupun file referensi Asisten AI. Gunakan hanya prosedur umum, regulasi, atau contoh draf anonim.</li>
+                            <li><strong>Pembaruan Kebijakan:</strong> Kebijakan privasi ini dapat diperbarui sewaktu-waktu seiring pengembangan fitur teknis aplikasi dan akan ditampilkan langsung pada halaman dokumentasi ini.</li>
+                        </ol>
+                    </div>
+                </section>
+
+                <!-- 11. LAIN-LAIN YANG RELEVAN -->
+                <section class="card doc-section" id="bab-11">
+                    <div class="card-header">
+                        <span class="sec-badge">11</span> Referensi Teknis, Skema CSV &amp; Informasi Lain-Lain
+                    </div>
+                    <div class="card-body">
+
+                        <!-- A. REFERENSI SIMBOL FLOWCHART -->
+                        <h3 class="doc-h3"><i class="fa-solid fa-shapes"></i> A. Referensi Simbol Bagan Alir (PermenPANRB No. 35/2012)</h3>
+                        <div class="table-scroll">
+                            <table class="doc-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 24%;">Nama Simbol di Aplikasi</th>
+                                        <th style="width: 18%;">Bentuk</th>
+                                        <th>Fungsi &amp; Kaidah Penggunaan</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Terminator — Mulai</strong></td>
+                                        <td>Kapsul</td>
+                                        <td>Menandai dimulainya rangkaian prosedur SOP (wajib digunakan pada Langkah #1).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Proses</strong></td>
+                                        <td>Kotak Persegi</td>
+                                        <td>Menunjukkan aktivitas/kegiatan kerja operasional. Mendukung pengaturan loncat langkah via kolom <em>Langkah Berikutnya</em>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Keputusan</strong></td>
+                                        <td>Belah Ketupat</td>
+                                        <td>Menunjukkan pengambilan keputusan/verifikasi bercabang (misalnya <em>Ya / Tidak</em> atau <em>Lengkap / Tidak Lengkap</em>) dengan 2 target langkah independen.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Terminator — Selesai / Berhenti</strong></td>
+                                        <td>Kapsul</td>
+                                        <td>Menandai berakhirnya alur kegiatan pada langkah penutup atau cabang yang selesai lebih awal.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Off-Page Connector</strong></td>
+                                        <td>Segi Lima (Otomatis)</td>
+                                        <td>Dihasilkan otomatis oleh sistem untuk menyambungkan alur utama maupun cabang/loopback yang berpindah halaman.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- B. REFERENSI SKEMA CSV -->
+                        <h3 class="doc-h3" style="margin-top: 1.2rem;"><i class="fa-solid fa-table"></i> B. Struktur Skema File CSV (Untuk Library &amp; AI Mandiri)</h3>
+                        <p class="doc-sublead" style="margin-bottom: 8px;">
+                            Baris pertama CSV selalu berisi header <code>TIPE,F1,F2,F3,F4,F5,F6,F7,F8,F9,F10,F11,F12</code> diikuti record berikut:
+                        </p>
+                        <div class="table-scroll">
+                            <table class="doc-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 18%;">Nilai Kolom <code>TIPE</code></th>
+                                        <th>Pemetaan Kolom <code>F1</code> sampai <code>F12</code></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>META</code></td>
+                                        <td><code>F1</code> = Nama kunci (mis. <code>paperMode</code>, <code>fontSize</code>, <code>offPageStyle</code>, <code>cfgPuskesmas</code>, <code>inpJudul</code>, <code>inpNomorSOPLengkap</code>, <code>showHistoris</code>), <code>F2</code> = Nilai isian.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>DASAR_HUKUM</code></td>
+                                        <td><code>F1</code> = Satu butir regulasi/dasar hukum (tambahkan beberapa baris untuk beberapa regulasi).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>KETERKAITAN</code></td>
+                                        <td><code>F1</code> = Satu nama SOP terkait.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>PELAKSANA</code></td>
+                                        <td><code>F1</code> = Nama aktor/pelaksana yang akan tampil sebagai kolom bagan alir.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>LANGKAH</code></td>
+                                        <td><code>F1</code>=Kegiatan, <code>F2</code>=Pelaksana, <code>F3</code>=Jenis (<code>start|process|decision|end</code>), <code>F4</code>=Kelengkapan, <code>F5</code>=Waktu, <code>F6</code>=Output, <code>F7</code>=Keterangan, <code>F8</code>=nextTarget, <code>F9</code>=Label Panah 1, <code>F10</code>=Target 1, <code>F11</code>=Label Panah 2, <code>F12</code>=Target 2.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>HISTORIS</code></td>
+                                        <td><code>F1</code>=Yang Diubah, <code>F2</code>=Isi Perubahan, <code>F3</code>=Tanggal Mulai Diberlakukan (format <code>YYYY-MM-DD</code>).</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- C. SPESIFIKASI & RIWAYAT VERSI -->
+                        <h3 class="doc-h3" style="margin-top: 1.2rem;"><i class="fa-solid fa-code-branch"></i> C. Rekomendasi Perangkat &amp; Riwayat Versi</h3>
+                        <div class="two-col-grid">
+                            <div class="info-box box-neutral">
+                                <h3><i class="fa-solid fa-display"></i> Rekomendasi Lingkungan Kerja</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Browser:</strong> Google Chrome atau Microsoft Edge versi terbaru (paling presisi untuk cetak PDF A4/F4 dan ekstraksi <code>.docx</code>).</li>
+                                    <li><strong>Perangkat:</strong> Laptop/PC dengan layar minimal lebar 1280px untuk melihat sidebar editor dan pratinjau kertas secara berdampingan.</li>
+                                    <li><strong>Koneksi Internet:</strong> Hanya dibutuhkan saat pertama kali memuat halaman (font/ikon) dan saat menggunakan Asisten AI Gemini.</li>
+                                </ul>
+                            </div>
+                            <div class="info-box box-neutral">
+                                <h3><i class="fa-solid fa-clock-rotate-left"></i> Ringkasan Pembaruan v4.0 (Build 4.10 / v4.11)</h3>
+                                <ul class="doc-list">
+                                    <li>Opsi A: <em>Inline Off-Page Connector</em> otomatis untuk cabang keputusan &amp; <em>loopback</em> lintas halaman + <em>Smart Auto-Label</em>.</li>
+                                    <li>Pemenggalan suku kata otomatis Bahasa Indonesia (EYD V) pada kepala tabel.</li>
+                                    <li>Zoom preview (Fit Lebar, 75%, 85%, 100%) + perbaikan scroll horizontal mode Landscape.</li>
+                                    <li>Daftar Tilik otomatis (Compliance Rate) &amp; Asisten AI Gemini 3.5 Flash Lite dengan upload referensi multimodal.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- TOMBOL NAVIGASI BAWAH -->
+                        <div class="doc-bottom-nav">
+                            <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline">
+                                <i class="fa-solid fa-arrow-left"></i> Kembali ke Portal Home
+                            </a>
+                            <a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="flex:0 0 auto;">
+                                <i class="fa-solid fa-rocket"></i> Mulai Gunakan SOP Generator
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER INSTANSI -->
+    <footer class="portal-footer">
+        <div class="portal-footer-inner">
+            <div class="footer-left">
+                <strong>UPTD Puskesmas Jambesari — Dinas Kesehatan Kabupaten Bondowoso</strong>
+                <span>Dokumentasi Resmi SOP AP Builder Pro v4.0 • Kontak: 088809999079 / sip.puskesmas.jambesari@gmail.com</span>
+            </div>
+            <div class="footer-right">
+                <a href="https://puskesmasjambesari.github.io/home/" class="inline-link" style="font-size:0.75rem; font-weight:600;">
+                    <i class="fa-solid fa-house"></i> Portal Home
+                </a>
+                <span class="footer-credit">Dikembangkan oleh <strong>Anwar Hidayat</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Sorot aktif daftar isi saat halaman digulir
+        const sections = document.querySelectorAll('.doc-section');
+        const tocLinks = document.querySelectorAll('.toc-link');
+
+        function updateActiveToc() {
+            let currentId = 'bab-1';
+            sections.forEach(sec => {
+                const rect = sec.getBoundingClientRect();
+                if (rect.top <= 130) {
+                    currentId = sec.id;
+                }
+            });
+            tocLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveToc, { passive: true });
+        window.addEventListener('DOMContentLoaded', updateActiveToc);
+    </script>
+</body>
+</html>
