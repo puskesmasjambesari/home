@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentasi TQM RUK, RPK &amp; Perubahan RPK Generator — Builder Pro v2.2</title>
+    <meta name="description" content="Dokumentasi lengkap penggunaan RUK – RPK – Perubahan RPK Puskesmas Builder Pro v2.2 by Anwar Hidayat: siklus TQM (USG/USGF, SMART, Fishbone/Tree/RCA menyatu 5 Whys, Verifikasi, CARL, 4W+2H), RPK Tahunan, RPK Bulanan, Perubahan RPK Bulanan, 15 titik AI Gemini, dan 1 CSV Terpadu.">
+    <link rel="icon" type="image/x-icon" href="generator.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+<body>
+
+    <!-- NAVBAR UTAMA (SERAGAM DENGAN PORTAL HOME) -->
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon-wrap" style="background:#eef2ff; border-color:#c7d2fe;">
+                <i class="fa-solid fa-chart-line" style="color:#4f46e5;"></i>
+            </div>
+            <div>
+                <span class="brand-title">Dokumentasi TQM RUK, RPK &amp; Perubahan RPK</span>
+                <span class="brand-sub">RUK – RPK – Perubahan RPK Builder Pro v2.2 • Perencanaan Puskesmas Terpadu Berbasis TQM &amp; AI Gemini</span>
+            </div>
+        </div>
+
+        <div class="navbar-controls">
+            <span class="badge" style="background:#eef2ff; color:#4f46e5;">
+                <i class="fa-solid fa-route"></i> 4 Dokumen Terpadu • Rezim PDCA/TQM • 11 Bab Panduan
+            </span>
+
+            <div class="nav-file-actions">
+                <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline btn-nav-action">
+                    <i class="fa-solid fa-arrow-left"></i> Kembali ke Home
+                </a>
+                <a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav-action" style="flex:0 0 auto;">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka TQM Perencanaan
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN DOKUMENTASI -->
+    <main class="portal-container">
+
+        <!-- HERO BANNER DOKUMENTASI -->
+        <section class="card hero-card accent-purple">
+            <div class="hero-top">
+                <div class="hero-identity">
+                    <div class="hero-logo-box">
+                        <img src="Lambang_Bondowoso.jpg" alt="Lambang Kabupaten Bondowoso" class="hero-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hero-logo-fallback" style="display:none;">
+                            <i class="fa-solid fa-diagram-next"></i>
+                        </div>
+                    </div>
+                    <div class="hero-text">
+                        <div class="hero-kicker" style="color:#4f46e5;">DOKUMENTASI RESMI APLIKASI • UPTD PUSKESMAS JAMBESARI</div>
+                        <h1 class="hero-title">Dokumentasi TQM RUK, RPK &amp; Perubahan RPK Generator (Builder Pro v2.2)</h1>
+                        <p class="hero-desc">
+                            Panduan teknis dan operasional menyeluruh untuk <strong>RUK – RPK – Perubahan RPK Puskesmas Builder Pro v2.2</strong> — ekosistem perencanaan manajemen Puskesmas (P1) 4-in-1 berbasis <strong>Total Quality Management (TQM)</strong> yang menghubungkan secara langsung <strong>RUK (TQM) &rarr; RPK Tahunan &rarr; RPK Bulanan &rarr; Perubahan RPK Bulanan</strong> dalam satu paket CSV terpadu, dilengkapi Diagram Fishbone 5M+1E SVG bertingkat 5 Whys, pembaca Excel RAB/TOR native tanpa ketergantungan CDN, serta 15 titik Asisten AI Gemini.
+                        </p>
+                        <div class="hero-quick-links">
+                            <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline btn-sm" style="width:auto;">
+                                <i class="fa-solid fa-house"></i> Kembali ke Portal Home
+                            </a>
+                            <a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="width:auto; flex:0 0 auto;">
+                                <i class="fa-solid fa-play"></i> Jalankan TQM Perencanaan
+                            </a>
+                            <button type="button" class="btn btn-ai btn-sm" style="width:auto;" onclick="window.print()">
+                                <i class="fa-solid fa-print"></i> Cetak Panduan Ini
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pdca-notice">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>
+                    <strong>Tautan Aplikasi Aktif:</strong> <code>https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/</code> &nbsp;•&nbsp;
+                    <strong>Portal Utama:</strong> <a href="https://puskesmasjambesari.github.io/home/" class="inline-link">https://puskesmasjambesari.github.io/home/</a> &nbsp;•&nbsp;
+                    <strong>Pengembang:</strong> Anwar Hidayat (UPTD Puskesmas Jambesari, Kab. Bondowoso).
+                </span>
+            </div>
+        </section>
+
+        <!-- LAYOUT 2 KOLOM: DAFTAR ISI STICKY + ISI DOKUMENTASI -->
+        <div class="doc-layout">
+
+            <!-- SIDEBAR NAVIGASI DAFTAR ISI -->
+            <aside class="doc-toc-sidebar">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-list-ul"></i> Daftar Isi Dokumentasi
+                    </div>
+                    <nav class="card-body doc-toc-nav" aria-label="Daftar Isi Dokumentasi TQM Perencanaan">
+                        <a href="#bab-1" class="toc-link"><span class="toc-num">1</span> Nama &amp; Identitas Generator</a>
+                        <a href="#bab-2" class="toc-link"><span class="toc-num">2</span> Tujuan dan Manfaat</a>
+                        <a href="#bab-3" class="toc-link"><span class="toc-num">3</span> Sasaran Pengguna</a>
+                        <a href="#bab-4" class="toc-link"><span class="toc-num">4</span> Kelebihan dan Kekurangan</a>
+                        <a href="#bab-5" class="toc-link"><span class="toc-num">5</span> Tahapan Penggunaan Detail</a>
+                        <a href="#bab-6" class="toc-link"><span class="toc-num">6</span> Batasan Penggunaan</a>
+                        <a href="#bab-7" class="toc-link"><span class="toc-num">7</span> Keamanan Aplikasi</a>
+                        <a href="#bab-8" class="toc-link"><span class="toc-num">8</span> Disclaimer Penggunaan AI</a>
+                        <a href="#bab-9" class="toc-link"><span class="toc-num">9</span> FAQ &amp; Kontak Bantuan</a>
+                        <a href="#bab-10" class="toc-link"><span class="toc-num">10</span> Privacy Policy</a>
+                        <a href="#bab-11" class="toc-link"><span class="toc-num">11</span> Referensi Teknis &amp; Lain-Lain</a>
+                    </nav>
+                </div>
+
+                <div class="card doc-side-contact">
+                    <div class="card-header">
+                        <i class="fa-solid fa-headset"></i> Bantuan Cepat
+                    </div>
+                    <div class="card-body">
+                        <p class="help-text" style="margin-bottom:10px;">Butuh bantuan teknis, konsultasi alur TQM/CSV, atau pelaporan kendala?</p>
+                        <a href="https://wa.me/6288809999079" target="_blank" rel="noopener noreferrer" class="btn btn-success-solid btn-sm" style="width:100%; margin-bottom:7px;">
+                            <i class="fa-brands fa-whatsapp"></i> WA: 0888-0999-9079
+                        </a>
+                        <a href="mailto:sip.puskesmas.jambesari@gmail.com" class="btn btn-outline btn-sm" style="width:100%;">
+                            <i class="fa-solid fa-envelope"></i> Email Pengembang
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- KOLOM KONTEN UTAMA (11 BAGIAN) -->
+            <div class="doc-content-col">
+
+                <!-- 1. NAMA GENERATOR -->
+                <section class="card doc-section" id="bab-1">
+                    <div class="card-header">
+                        <span class="sec-badge">1</span> Nama &amp; Identitas Generator
+                    </div>
+                    <div class="card-body">
+                        <table class="doc-table">
+                            <tbody>
+                                <tr>
+                                    <th style="width: 30%;">Nama Resmi Aplikasi</th>
+                                    <td><strong>RUK – RPK – Perubahan RPK Puskesmas Builder Pro v2.2 by Anwar Hidayat</strong></td>
+                                </tr>
+                                <tr>
+                                    <th>Cakupan 4 Dokumen Terintegrasi</th>
+                                    <td>
+                                        (1) <strong>RUK (Rencana Usulan Kegiatan) Berbasis TQM</strong> (5 Sub-Tab siklus analisis lengkap),<br>
+                                        (2) <strong>RPK Tahunan</strong> (turunan otomatis kegiatan <em>Disetujui Final</em> RUK + Gantt 12 Bulan &amp; perbandingan pagu),<br>
+                                        (3) <strong>RPK Bulanan</strong> (breakdown operasional per bulan, default tampil seluruh bulan terisi), dan<br>
+                                        (4) <strong>Perubahan RPK Bulanan</strong> (jejak audit <em>Semula vs Menjadi</em> &amp; selisih biaya tanpa menghapus arsip RPK awal).
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Standar Acuan Dokumen</th>
+                                    <td>Permenkes No. 44 Tahun 2016 tentang Pedoman Manajemen Puskesmas (P1–P2–P3), UU No. 17 Tahun 2023 tentang Kesehatan, Permenkes No. 30 Tahun 2022 (INM), Permenkes No. 34 Tahun 2022 (Akreditasi Puskesmas), Permenkes No. 19 Tahun 2024 (ILP 5 Klaster), serta metodologi <em>Total Quality Management (TQM)</em>.</td>
+                                </tr>
+                                <tr>
+                                    <th>Alamat Akses Aplikasi</th>
+                                    <td><a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="inline-link">https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/</a></td>
+                                </tr>
+                                <tr>
+                                    <th>Arsitektur &amp; Platform</th>
+                                    <td>Web Statis Client-Side Modular 4 File (<code>js-core.js</code>, <code>js-editors.js</code>, <code>js-renderer.js</code>, <code>script.js</code>) di GitHub Pages, dilengkapi mesin SVG Diagram Fishbone 5 Whys, pembaca Excel <code>.xlsx</code> native Vanilla JS + SheetJS, serta integrasi <strong>AI Gemini 3.5 Flash-Lite</strong> via proxy aman <strong>Cloudflare Workers</strong>.</td>
+                                </tr>
+                                <tr>
+                                    <th>Pengembang &amp; Instansi</th>
+                                    <td><strong>Anwar Hidayat</strong> — UPTD Puskesmas Jambesari, Dinas Kesehatan Kabupaten Bondowoso.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 2. TUJUAN DAN MANFAAT -->
+                <section class="card doc-section" id="bab-2">
+                    <div class="card-header">
+                        <span class="sec-badge">2</span> Tujuan dan Manfaat
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Dalam akreditasi Puskesmas, dokumen perencanaan (P1) sering menjadi temuan surveior apabila RUK tidak runtut berasal dari analisis masalah, akar penyebab tidak digali hingga tuntas, solusi tidak dibandingkan secara objektif, RPK tidak sinkron dengan RUK Final, atau perubahan jadwal di tengah bulan tidak memiliki rekaman audit. Aplikasi ini mengunci seluruh alur logis TQM tersebut dari hulu ke hilir dalam satu antarmuka terpadu.
+                        </p>
+
+                        <div class="two-col-grid">
+                            <div class="info-box box-blue">
+                                <h3><i class="fa-solid fa-bullseye"></i> Tujuan Utama</h3>
+                                <ul class="doc-list">
+                                    <li>Menegakkan rantai logika TQM yang ketat pada RUK: Masalah Potensial multi-sumber &rarr; Identifikasi &rarr; Prioritas USG/USGF (Rank #1 terkunci) &rarr; Rumusan 4W+1H, SMART &amp; Judul &rarr; 1 Metode Akar Penyebab (<em>Fishbone / Pohon Masalah / RCA</em>) menyatu <em>5 Whys</em> &rarr; Verifikasi (<em>Fakta Lapangan / Korelasi</em>) &rarr; Alternatif Solusi CARL (&ge;2 opsi per akar dominan) &rarr; Rencana 4W+2H &rarr; Matriks RUK Final.</li>
+                                    <li>Menjamin konsistensi data lintas tahap dari <strong>RUK Final &rarr; RPK Tahunan &rarr; RPK Bulanan &rarr; Perubahan RPK Bulanan</strong> tanpa mengetik ulang.</li>
+                                    <li>Menyediakan format dokumen resmi tanpa nomor surat (sesuai sifat dokumen perencanaan internal) yang siap cetak A4/F4 Portrait maupun Landscape.</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box box-emerald">
+                                <h3><i class="fa-solid fa-star"></i> Manfaat Praktis</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Visualisasi Otomatis Diagram Fishbone 5M+1E + 5 Whys (SVG):</strong> Menggambar otomatis tulang utama, kategori 5M+1E (duri besar), pendalaman W1–W4 (duri menengah), hingga kotak tebal berlabel kode <em>Duri Terkecil</em> (penyebab diduga dominan) yang siap cetak tajam.</li>
+                                    <li><strong>Dukungan 3 Kategori Pembiayaan RUK:</strong> Mengakomodasi kegiatan <em>Beranggaran</em> (BLUD/BOK/APBD), <em>Non-Anggaran</em> (swadaya/inovasi), dan <em>Terintegrasi</em> (menumpang forum Lokmin) agar seluruh solusi TQM tetap masuk ke RPK Tahunan meski biayanya Rp 0.</li>
+                                    <li><strong>Jejak Audit Perubahan RPK Bulanan (Semula vs Menjadi):</strong> Merekam pergeseran jadwal, lokasi, volume, biaya, penundaan, atau kegiatan insidentil baru beserta alasan, dampak target, tindak lanjut, dan selisih anggaran tanpa menghapus arsip RPK Bulanan awal.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. SASARAN PENGGUNA -->
+                <section class="card doc-section" id="bab-3">
+                    <div class="card-header">
+                        <span class="sec-badge">3</span> Sasaran Pengguna
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Identitas instansi, logo daerah, tahun perencanaan (N) &amp; tahun data dasar (N-1), serta nama pejabat penandatangan dapat dikustomisasi bebas sehingga sangat bermanfaat bagi:
+                        </p>
+                        <div class="target-grid">
+                            <div class="target-card">
+                                <i class="fa-solid fa-people-group"></i>
+                                <strong>Tim Perencanaan Tingkat Puskesmas (PTP)</strong>
+                                <p>Menyusun kompilasi RUK tahunan berbasis data PKP/SPM/SMD/MMD, RPK Tahunan 12 bulan, dan RPK Bulanan hasil Lokakarya Mini.</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <strong>Ketua &amp; Tim Mutu (PMKP / PPI / Audit Internal)</strong>
+                                <p>Melaksanakan proyek perbaikan mutu TQM/PDSA mulai dari USG/USGF, Fishbone/RCA 5 Whys, verifikasi lapangan, hingga matriks CARL &amp; 4W+2H.</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-sitemap"></i>
+                                <strong>Penanggung Jawab Klaster ILP (Klaster 1–4 &amp; Lintas Klaster)</strong>
+                                <p>Menjabarkan usulan program klaster, mengimpor RAB/TOR BOK Excel ke Matriks RUK, serta mencatat Perubahan RPK Bulanan saat terjadi dinamika lapangan.</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-coins"></i>
+                                <strong>Pejabat Keuangan / Bendahara &amp; Kepala Puskesmas</strong>
+                                <p>Memantau rekapitulasi perbandingan pagu RUK Final vs RPK Definitif, selisih anggaran Perubahan RPK, serta mengesahkan paket perencanaan (termasuk opsi tanda tangan Kepala Dinas Kesehatan).</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. KELEBIHAN DAN KEKURANGAN -->
+                <section class="card doc-section" id="bab-4">
+                    <div class="card-header">
+                        <span class="sec-badge">4</span> Kelebihan dan Kekurangan
+                    </div>
+                    <div class="card-body">
+                        <div class="two-col-grid">
+                            <div class="info-box box-emerald">
+                                <h3><i class="fa-solid fa-circle-check"></i> Kelebihan Aplikasi</h3>
+                                <ul class="doc-list">
+                                    <li><strong>4 Dokumen Terhubung dalam 1 Paket CSV:</strong> Menyimpan utuh RUK (seluruh 9 tahapan TQM), RPK Tahunan, 12 bulan RPK Bulanan, 12 bulan Perubahan RPK Bulanan, dan multi-lampiran keempat dokumen dalam satu berkas <code>.csv</code>.</li>
+                                    <li><strong>Validasi Cakupan Solusi TQM Otomatis:</strong> Sistem memantau setiap <em>Akar Penyebab Terbukti Dominan</em> dan menampilkan indikator status apakah sudah memiliki <strong>&ge; 2 alternatif solusi pembanding</strong> dan <strong>&ge; 1 solusi terpilih</strong>.</li>
+                                    <li><strong>15 Titik Asisten AI Gemini + Cache File RAB/TOR Lintas Tab:</strong> AI membantu secara bertahap di setiap langkah (dari Bab I sampai Perubahan RPK). File RAB/TOR (Excel/PDF) yang diunggah di Matriks RUK otomatis tersimpan sementara di memori sesi untuk langsung dipakai ulang di Lampiran RUK, RPK Tahunan, dan RPK Bulanan.</li>
+                                    <li><strong>Pembaca Excel <code>.xlsx</code> Native (Anti-Gagal CDN):</strong> Selain SheetJS, aplikasi memiliki ekstraktor <code>.xlsx</code> murni Vanilla JS bawaan sehingga file Excel RAB/TOR tetap terbaca meski CDN terblokir.</li>
+                                    <li><strong>Ikon Aksi SVG Native &amp; Anti-Terpotong Landscape:</strong> Tombol urutan/hapus memakai SVG inline (tidak pernah kosong), pratinjau mendukung <strong>Zoom Fit Lebar (default), 75%, 85%, 100%</strong>, scroll Landscape penuh dari tepi kiri, dan sorot fokus otomatis ke baris yang sedang diedit.</li>
+                                    <li><strong>Preset Lengkap PMKP/INM Siap Pelajari:</strong> Dilengkapi contoh utuh masalah mutu (Kepatuhan Kebersihan Tangan 5 Momen WHO) yang langsung terhubung hingga Perubahan RPK Bulan Mei.</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box box-amber">
+                                <h3><i class="fa-solid fa-triangle-exclamation"></i> Kekurangan &amp; Catatan Teknis</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Tanpa Ekspor Langsung ke Microsoft Word (<code>.docx</code>) / Excel:</strong> Keluaran resmi dicetak melalui dialog cetak / <em>Save as PDF</em> agar Diagram Fishbone SVG, Gantt 12 Bulan, dan campuran Portrait/Landscape tetap presisi. Pengeditan ulang dilakukan lewat <strong>Upload CSV</strong>.</li>
+                                    <li><strong>Batas Visual SVG Fishbone per Kategori:</strong> Agar teks tidak saling menumpuk di diagram SVG Fishbone, masing-masing kategori 5M+1E menampilkan maksimal <strong>2 cabang 5 Whys</strong> pada gambar SVG (sementara <strong>seluruh cabang</strong> tetap tercetak utuh pada <em>Tabel 3.2 Matriks Pendalaman 5 Whys</em> tepat di bawahnya).</li>
+                                    <li><strong>Format Excel Lama (<code>.xls</code>) Membutuhkan CDN:</strong> Pembaca native tanpa CDN hanya mendukung <code>.xlsx</code>; jika file lama berekstensi <code>.xls</code> dan CDN tidak termuat, pengguna perlu <em>Save As</em> ke <code>.xlsx</code> atau <code>.csv</code>.</li>
+                                    <li><strong>Tidak Ada Auto-Save Cloud:</strong> Seluruh data berada di memori browser saat sesi berjalan (hanya URL/Token Worker AI yang dapat disimpan di <code>localStorage</code>). Pengguna wajib menekan <strong>Simpan Paket (CSV)</strong> sebelum menutup tab.</li>
+                                    <li><strong>Logo Kustom Tidak Masuk File CSV:</strong> Logo daerah unggahan lokal perlu diunggah ulang bila Anda membuka kembali berkas CSV di sesi baru.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. TAHAPAN PENGGUNAAN APLIKASI SECARA DETAIL -->
+                <section class="card doc-section" id="bab-5">
+                    <div class="card-header">
+                        <span class="sec-badge">5</span> Tahapan Penggunaan Aplikasi Secara Detail
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Ikuti urutan terpadu berikut dari penyiapan identitas, penyelesaian 5 sub-tab TQM pada RUK, penurunan otomatis ke RPK Tahunan, RPK Bulanan, dan Perubahan RPK Bulanan, pemanfaatan AI Gemini &amp; pustaka CSV, hingga pencetakan PDF.
+                        </p>
+
+                        <!-- TAHAP 1 -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 1</span>
+                                <h3>Mengatur Toolbar Atas, Identitas Instansi &amp; Pejabat Pengesah</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Buka aplikasi di <a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="inline-link">https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/</a>.</li>
+                                <li><strong>Atur Kertas &amp; Tipografi:</strong> Di navbar atas, pilih kertas (<code>A4</code> / <code>F4</code>), font (<code>Arial</code>, <code>Calibri</code>, atau <code>Times New Roman</code> ukuran <code>10/11/12</code> pt), dan spasi baris (<code>1 / 1,15 / 1,5</code>). Di atas area pratinjau kanan, tersedia tombol <strong>Zoom</strong> (default <code>Fit Lebar</code>, <code>75%</code>, <code>85%</code>, <code>100%</code>) serta indikator sorotan fokus otomatis.</li>
+                                <li><strong>Lengkapi Identitas Instansi &amp; Pejabat:</strong> Buka kartu lipat <strong>Identitas Instansi, Tahun &amp; Pejabat Pengesah</strong> di sidebar kiri. Atur <em>Tahun Perencanaan (N)</em> (mis. <code>2027</code>) dan <em>Tahun Data Dasar (N-1)</em> (mis. <code>2026</code>), Nama &amp; NIP Kepala Puskesmas, Ketua Tim PTP/Mutu, dan Pejabat Keuangan. Kolom <em>Kepala Dinas Kesehatan</em> sengaja kosong secara default agar tercetak garis titik-titik bila opsi tanda tangan Dinkes dicentang.</li>
+                                <li><strong>Cek Koneksi AI (Opsional):</strong> Kartu lipat <strong>Asisten AI Gemini (Cloudflare Workers)</strong> sudah terpasang konfigurasi default (<code>Siap (Default)</code>). Klik <strong>Simpan &amp; Uji Koneksi</strong> bila ingin memastikan server Worker dan API Key aktif, atau klik <strong>Reset Default</strong> bila pernah diubah.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 2 -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 2</span>
+                                <h3>Menyusun Dokumen 1 — RUK Berbasis TQM (5 Sub-Tab Runtut)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li><strong>Sub-Tab I (Umum &amp; Bab I):</strong> Atur Judul RUK, Subjudul, Tanggal, Tim Penyusun, dan centang opsi tata letak (Cover, Kop Surat, Pengesahan, Daftar Isi, Ringkasan Eksekutif TQM, TTD Akhir, TTD Dinkes opsional, Pindah Halaman Antar Bab, Footer). Susun 4 sub-bab Pendahuluan secara manual atau gunakan kotak <strong>AI Penyusun BAB I Pendahuluan</strong> (bisa unggah PDF/Excel/Gambar/TXT profil Puskesmas).</li>
+                                <li><strong>Sub-Tab II (Masalah &amp; USG/F):</strong>
+                                    <ul>
+                                        <li><em>1. Daftar Masalah Potensial:</em> Tambah manual atau gunakan <strong>AI Pencari Masalah Potensial</strong> dari narasi/upload hasil PKP, INM, SPM, SKM, atau SMD/MMD. Centang masalah yang akan naik ke tahap Identifikasi.</li>
+                                        <li><em>2. Identifikasi Masalah:</em> Klik <strong>Tarik Potensial</strong> (atau klik <strong>AI Susun</strong> untuk mengisi Identifikasi &amp; skor USG sekaligus).</li>
+                                        <li><em>3. Prioritas Masalah (USG / USGF):</em> Pilih metode (<code>USG</code> atau <code>USGF</code>) dan rumus skor (<code>Penjumlahan</code> atau <code>Perkalian</code>). Klik <strong>Tarik ke USG/F</strong>, lalu isi skor 1–5 manual atau klik <strong>AI Hitung USG/F</strong>. Sistem otomatis mengunci <strong>Peringkat #1</strong> sebagai masalah prioritas.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Sub-Tab III (SMART, Akar Penyebab &amp; Verifikasi):</strong>
+                                    <ul>
+                                        <li><em>4. Rumusan, SMART Goal &amp; Judul:</em> Klik <strong>Tarik Rank #1</strong> lalu sempurnakan manual atau klik <strong>AI Susun</strong> untuk membentuk Rumusan 4W+1H, Tema, Judul Proyek Perbaikan, dan 5 kriteria <em>SMART</em>.</li>
+                                        <li><em>5. Analisis Akar Penyebab (Pilih 1 Metode + 5 Whys):</em> Pilih salah satu metode: <code>Fishbone 5M+1E</code>, <code>Pohon Masalah</code>, atau <code>RCA</code>. Gali tiap cabang dari <code>Why 1</code> hingga <code>Why 5</code> (manual atau klik <strong>AI Gali 5 Whys</strong>). Ujung terdalam yang terisi otomatis ditandai sebagai <strong>Duri Terkecil (Penyebab Diduga Dominan)</strong>.</li>
+                                        <li><em>6. Verifikasi &amp; Penetapan Akar Dominan:</em> Klik <strong>Tarik Duri Terkecil</strong>. Jika centang <em>Perlu Uji Verifikasi</em> aktif, pilih metode <code>Uji Fakta Lapangan</code> atau <code>Uji Korelasi</code> (tersedia tombol <strong>AI Bantu Uji</strong>). Jika tidak perlu uji, cukup centang langsung akar yang ditetapkan dominan.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Sub-Tab IV (Solusi CARL &amp; Rencana 4W+2H):</strong>
+                                    <ul>
+                                        <li><em>7. Alternatif Solusi (CARL):</em> Klik <strong>Tarik Akar Dominan</strong> (membuat 2 slot pembanding per akar dominan) atau klik <strong>AI Solusi</strong>. Perhatikan kotak <em>Status Cakupan Solusi</em> agar tiap akar dominan memiliki <strong>&ge; 2 alternatif</strong> dan <strong>&ge; 1 solusi terpilih</strong>.</li>
+                                        <li><em>8. Rencana Perbaikan 4W+2H:</em> Klik <strong>Tarik Solusi</strong> atau <strong>AI 4W+2H</strong> untuk menjabarkan <em>What, Who, When, Where, How, How Much</em> lengkap dengan kategori pembiayaan (<em>Beranggaran / Non-Anggaran / Terintegrasi</em>).</li>
+                                        <li>Setelah selesai, klik tombol biru <strong>Reset &amp; Tarik Rencana 4W+2H ke Matriks RUK (Tahap V)</strong> agar Matriks RUK bersih dan 100% selaras dengan solusi terpilih.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Sub-Tab V (Matriks RUK &amp; Lampiran):</strong>
+                                    <ul>
+                                        <li>Lengkapi volume, satuan, frekuensi, harga satuan, sumber dana, status (<code>Disetujui Final</code> / <code>Draft Usulan</code> / <code>Ditunda</code>), serta centang bulan pelaksanaan. Gunakan tombol <strong>AI Lengkapi Matriks</strong> untuk melengkapi kolom kosong, atau unggah file Excel/PDF <strong>RAB/TOR BOK</strong> lalu klik <strong>AI Tambah Kegiatan Lain</strong> untuk menambahkan kegiatan rutin di luar analisis TQM.</li>
+                                        <li>Pada bagian <strong>Lampiran RUK</strong>, klik <strong>Sinkron Analisis</strong> untuk menyelaraskan otomatis Lampiran 1 (Matriks Monev PDSA) atau klik <strong>Susun Lampiran RUK dengan AI Gemini</strong>.</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 3 -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 3</span>
+                                <h3>Alur Pipeline Otomatis ke RPK Tahunan, RPK Bulanan &amp; Perubahan RPK Bulanan</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li><strong>Dokumen 2 — RPK Tahunan:</strong> Klik tombol hijau <strong>Ke RPK Tahunan</strong> (atau beralih ke Tab <code>2. RPK Tahunan</code> lalu klik <strong>Tarik RUK Final</strong>). Seluruh kegiatan berstatus <em>Disetujui Final</em> (baik Beranggaran, Non-Anggaran, maupun Terintegrasi) otomatis masuk beserta perbandingan pagu RUK Final vs Pagu Definitif RPK dan Gantt Chart 12 Bulan. Anda juga dapat mengoptimalkannya dengan tombol <strong>Susun &amp; Optimalkan RPK Tahunan dengan AI Gemini</strong>.</li>
+                                <li><strong>Dokumen 3 — RPK Bulanan:</strong> Dari panel RPK Tahunan, klik <strong>Breakdown Bulan Aktif</strong> atau <strong>Breakdown 12 Bulan</strong>. Di Tab <code>3. RPK Bulanan</code>, pilih bulan yang ingin diedit pada dropdown <em>Pilih Bulan Editor Aktif</em>, lengkapi catatan Lokmin bulanan, tanggal spesifik, lokasi, dan biaya bulan berjalan (tersedia juga <strong>AI Bulan Aktif</strong> dan <strong>AI Semua Bulan</strong>). Mode pratinjau cetak default menampilkan <strong>Semua Bulan Terisi</strong> (bisa diubah ke <em>Bulan Aktif Terpilih Saja</em>).</li>
+                                <li><strong>Dokumen 4 — Perubahan RPK Bulanan (Audit Trail):</strong> Bila terjadi kejadian lapangan (KLB, surat edaran mendadak, jadwal bentrok, penyesuaian biaya), klik tombol pintasan ke Tahap 4 atau buka Tab <code>4. Perubahan RPK</code>. Pilih bulan &amp; nomor revisi (mis. <code>Revisi ke-1</code>), pilih kegiatan dari dropdown <em>Tarik Kegiatan dari RPK Bulanan</em> untuk mengunci baseline <strong>Semula</strong> (atau klik <strong>+ Kegiatan Baru Insidentil</strong>), lalu isi rencana <strong>Menjadi</strong>, alasan faktual, dampak target, dan tindak lanjut (bisa dibantu <strong>AI Penyusun Alasan &amp; Tindak Lanjut</strong>). Arsip RPK Bulanan awal tetap utuh tidak tertimpa.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 4: AI GEMINI & CACHE FILE -->
+                        <div class="step-block highlight-ai-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-purple">Tahap 4</span>
+                                <h3>Memaksimalkan 15 Titik Asisten AI Gemini &amp; Cache File RAB/TOR Lintas Tab</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li><strong>AI Bekerja Modular di Setiap Langkah:</strong> Alih-alih menimpa seluruh buku sekaligus, AI dibagi ke <strong>15 tombol khusus</strong> sesuai tahapan kerja (Bab I, Masalah Potensial, Identifikasi+USG, Hitung USG/F, Rumusan+SMART, Gali 5 Whys, Uji Verifikasi, Solusi CARL, Rencana 4W+2H, Lengkapi Matriks RUK, Tambah Kegiatan RAB/TOR, Lampiran RUK, RPK Tahunan, Breakdown RPK Bulanan, dan Draf Perubahan RPK) sehingga Anda memegang kendali penuh di setiap tahap.</li>
+                                <li><strong>Pengaman Anti-Halusinasi pada Bab I &amp; Ekstraksi Dokumen:</strong> Bila informasi yang dicari tidak ditemukan dalam file/narasi unggahan (respons <code>found: false</code>), sistem menampilkan peringatan dan <strong>tidak mengubah isian yang sudah ada</strong>.</li>
+                                <li><strong>Cache File RAB/TOR Lintas Tab:</strong> Saat Anda mengunggah file Excel (<code>.xlsx/.xls</code>), PDF, CSV, atau gambar RAB/TOR BOK pada kotak AI di Matriks RUK (atau RPK Tahunan/Bulanan), hasil bacaannya otomatis disimpan sementara di sesi browser (maks. 4 file). Pada tab berikutnya (Lampiran RUK, RPK Tahunan, RPK Bulanan), cukup biarkan centang <strong>Sertakan file RAB/TOR yang sudah diunggah sebelumnya</strong> tetap aktif tanpa perlu mengunggah ulang. Gunakan tombol merah <strong>Reset</strong> untuk menghapus file dari input (dan membersihkan cache bila di Matriks RUK).</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 5: CSV LIBRARY & INTEGRASI AI MANDIRI -->
+                        <div class="step-block highlight-teal-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-teal">Tahap 5</span>
+                                <h3>Fungsi 1 File CSV Terpadu sebagai Library Perencanaan &amp; Integrasi Mandiri dengan AI Pengguna</h3>
+                            </div>
+                            <p class="doc-sublead">
+                                Satu berkas <code>.csv</code> dari aplikasi ini adalah <strong>paket arsip perencanaan tahunan lengkap</strong> yang menyimpan seluruh 4 dokumen (RUK TQM, RPK Tahunan, 12 bulan RPK Bulanan, 12 bulan Perubahan RPK Bulanan, serta seluruh multi-lampiran dan tabelnya).
+                            </p>
+
+                            <div class="sub-feature-box">
+                                <h4><i class="fa-solid fa-folder-tree"></i> A. Membangun Library / Arsip Perencanaan Puskesmas Berbasis CSV</h4>
+                                <ol class="doc-ol">
+                                    <li>Klik <strong>Simpan Paket (CSV)</strong> setiap selesai menyusun RUK, memperbarui RPK Tahunan, menggelar Lokmin RPK Bulanan, atau mencatat Perubahan RPK. File otomatis bernama <code>Paket RUK-RPK-Perubahan [Tahun] - [Puskesmas].csv</code> (UTF-8 BOM).</li>
+                                    <li>Simpan file secara terstruktur per Tahun Anggaran dan per Klaster/Program (misalnya <code>Arsip_PTP/2027/Paket_RUK_RPK_Klaster1_PMKP.csv</code>) di komputer Tim PTP atau Google Drive.</li>
+                                    <li>Setiap kali menjelang Lokmin Bulanan atau penyusunan RUK tahun depan, klik <strong>Upload CSV</strong> untuk memuat kembali keseluruhan pipeline 4 dokumen beserta seluruh tabel analisis TQM-nya secara utuh.</li>
+                                </ol>
+                            </div>
+
+                            <div class="sub-feature-box">
+                                <h4><i class="fa-solid fa-robot"></i> B. Integrasi Mandiri dengan AI Eksternal Milik Pengguna (ChatGPT / Gemini / Claude)</h4>
+                                <p class="doc-sublead" style="margin-bottom:8px;">
+                                    Apabila Anda ingin menyusun paket lengkap RUK–RPK untuk seluruh 5 Klaster ILP secara paralel menggunakan akun AI Pro/Plus pribadi Anda sendiri, ikuti alur integrasi CSV mandiri berikut:
+                                </p>
+                                <ol class="doc-ol">
+                                    <li>Klik <strong>Simpan Paket (CSV)</strong> untuk mengunduh 1 file contoh struktur skema CSV v2.2.</li>
+                                    <li>Unggah file CSV contoh tersebut bersama file data PKP/SPM/RAB Excel Anda ke aplikasi AI pribadi (Gemini Web, ChatGPT, Claude, dsb.), lalu gunakan contoh prompt berikut:
+                                        <div class="code-prompt-box">
+                                            "Pelajari struktur skema 1 CSV Terpadu RUK–RPK–Perubahan RPK Builder Pro v2.2 terlampir (baris META, RUK_META, RUK_POT, RUK_IDENT, RUK_USG, RUK_AKAR_BR, RUK_VERIF, RUK_SOL, RUK_4W2H, RUK_MAT dengan mask 12 digit 1/0, RPKT_META/ROW, RPKB_META/NOTE/ROW, PERUB_META/ROW, serta DOC_LAMP). Pertahankan persis semua kode TIPE dan urutan kolomnya, lalu susun paket CSV lengkap untuk Program [Sebutkan Klaster/Program] berdasarkan data capaian &amp; RAB terlampir (pastikan tiap akar terbukti dominan punya minimal 2 alternatif solusi di RUK_SOL). Keluarkan dalam format CSV UTF-8 valid siap simpan."
+                                        </div>
+                                    </li>
+                                    <li>Simpan output CSV dari AI pribadi Anda dengan ekstensi <code>.csv</code> (UTF-8), lalu unggah lewat tombol <strong>Upload CSV</strong>. Keempat dokumen—termasuk Diagram Fishbone SVG 5 Whys, Daftar Isi, Gantt 12 Bulan, dan perhitungan total Rupiah/Terbilang—langsung ter-render siap cetak.</li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <!-- TAHAP 6: CETAK / PDF -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-emerald">Tahap 6</span>
+                                <h3>Pratinjau Akhir &amp; Cetak / Ekspor PDF (Per Dokumen)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Pilih dokumen yang hendak dicetak pada switcher 4 alur di bilah atas (<code>1. RUK</code>, <code>2. RPK Tahunan</code>, <code>3. RPK Bulanan</code>, atau <code>4. Perubahan RPK</code>).</li>
+                                <li>Tinjau halaman pratinjau (gunakan Zoom <code>Fit Lebar</code> atau <code>85%</code> untuk mengecek tabel Landscape seperti Fishbone 5 Whys, Matriks RUK 11 kolom, dan Gantt 12 Bulan).</li>
+                                <li>Klik tombol hijau <strong>Cetak / PDF</strong>. Skala zoom layar dan sorotan fokus otomatis di-reset untuk hasil cetak 1:1 campuran Portrait &amp; Landscape.</li>
+                                <li>Pada dialog cetak Google Chrome / Microsoft Edge, pilih <strong>Save as PDF</strong>, atur <strong>Margins: None</strong>, <strong>Scale: Default / 100%</strong>, dan pastikan <strong>Background graphics</strong> dicentang agar arsiran kepala tabel, sorotan Rank #1, serta blok bulan aktif Gantt Chart (<code>#cbd5e1</code>) tercetak tajam.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. BATASAN PENGGUNAAN -->
+                <section class="card doc-section" id="bab-6">
+                    <div class="card-header">
+                        <span class="sec-badge">6</span> Batasan Penggunaan
+                    </div>
+                    <div class="card-body">
+                        <ul class="doc-list">
+                            <li><strong>Batas Unggah File Asisten AI:</strong> Setiap kotak upload mendukung maksimal <strong>3 file sekaligus</strong> dengan ukuran maksimal <strong>4 MB per file</strong> (dan maksimal <strong>4 file</strong> tersimpan pada cache sesi lintas tab). Format yang didukung: <code>.xlsx</code>, <code>.xls</code>, <code>.pdf</code>, <code>.txt</code>, <code>.csv</code>, dan gambar (<code>image/*</code>).</li>
+                            <li><strong>Batas Format Excel Lama (<code>.xls</code>):</strong> Pembaca Excel bawaan tanpa CDN (<em>Zero-CDN Native Parser</em>) mendukung format modern <code>.xlsx</code>. Format lama Excel 97–2003 (<code>.xls</code>) hanya terbaca bila pustaka SheetJS CDN berhasil termuat; bila gagal, simpan ulang file menjadi <code>.xlsx</code> atau <code>.csv</code>.</li>
+                            <li><strong>Batas Visual SVG Diagram Fishbone:</strong> Untuk menjaga keterbacaan cetak pada kertas A4/F4, visualisasi SVG Fishbone menampilkan hingga <strong>2 cabang 5 Whys per kategori 5M+1E</strong>. Jika Anda menambahkan lebih dari 2 cabang pada kategori yang sama, seluruh cabang tetap tampil utuh pada <em>Tabel 3.2 Matriks Pendalaman 5 Whys</em>.</li>
+                            <li><strong>Dokumen Perencanaan Tanpa Nomor Surat:</strong> Sesuai desain v2.2, keempat dokumen (RUK, RPK Tahunan, RPK Bulanan, Perubahan RPK Bulanan) tidak menampilkan baris Nomor Surat resmi.</li>
+                            <li><strong>Pencetakan per Dokumen Aktif:</strong> Tombol <strong>Cetak / PDF</strong> mengekspor dokumen yang sedang aktif pada bilah alur (1, 2, 3, atau 4). Untuk mencetak keempat dokumen, beralih ke masing-masing tab lalu ekspor PDF secara terpisah.</li>
+                            <li><strong>Logo Kustom di Luar CSV:</strong> Gambar logo kustom unggahan lokal tidak disimpan di dalam berkas CSV.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- 7. KEAMANAN APLIKASI -->
+                <section class="card doc-section" id="bab-7">
+                    <div class="card-header">
+                        <span class="sec-badge">7</span> Keamanan Aplikasi
+                    </div>
+                    <div class="card-body">
+                        <div class="security-grid">
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                                <div>
+                                    <strong>Eksekusi Lokal (Client-Side Architecture)</strong>
+                                    <p>Seluruh kalkulasi skor USG/USGF/CARL, penggambaran SVG Fishbone, breakdown RPK 12 bulan, pembacaan file Excel, penyimpanan/unggah CSV, dan pencetakan PDF berjalan 100% di browser perangkat pengguna.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-key"></i></span>
+                                <div>
+                                    <strong>API Key Terenkripsi di Cloudflare Workers</strong>
+                                    <p>Kunci API Google Gemini tidak pernah terekspos di kode browser—tersimpan aman sebagai <em>Secret</em> di server Cloudflare Workers dengan enkripsi <strong>HTTPS</strong>, header <code>X-App-Token</code>, dan pembatasan <em>ALLOWED_ORIGINS (CORS)</em>.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-file-shield"></i></span>
+                                <div>
+                                    <strong>Ekstraktor Excel <code>.xlsx</code> Lokal Bebas Server Luar</strong>
+                                    <p>File Excel RAB/TOR Anda didekompresi dan dibaca langsung di memori browser (SheetJS atau parser native Vanilla JS) tanpa pernah diunggah ke layanan konverter file pihak ketiga.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                                <div>
+                                    <strong>Sanitasi Anti-XSS &amp; Validasi Input</strong>
+                                    <p>Seluruh masukan teks, sel tabel, URL Worker (<code>sanitizeWorkerUrl</code>), data CSV, serta keluaran JSON AI melewati sanitasi <code>escapeHtml</code> dan penjagaan tipe data sebelum dirender ke halaman dokumen.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 8. DISCLAIMER -->
+                <section class="card doc-section" id="bab-8">
+                    <div class="card-header">
+                        <span class="sec-badge badge-danger">8</span> Disclaimer (Sanggahan &amp; Tanggung Jawab Profesional)
+                    </div>
+                    <div class="card-body">
+                        <div class="disclaimer-box">
+                            <div class="disclaimer-title">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                                <strong>PERHATIAN PENTING: JANGAN TERPAKU HANYA PADA HASIL AI</strong>
+                            </div>
+                            <ul class="doc-list">
+                                <li><strong>AI Hanya Asisten Analisis &amp; Penyusun Draf:</strong> Seluruh 15 titik fitur Asisten AI Gemini (maupun AI eksternal lewat integrasi CSV) dirancang untuk mempercepat penyusunan kerangka TQM dan ekstraksi data awal. Hasil AI <strong>bukan keputusan perencanaan atau data uji lapangan yang otomatis benar</strong>.</li>
+                                <li><strong>Wajib Verifikasi Data Riil &amp; Fakta Lapangan:</strong> Skor prioritas USG/USGF, fakta hasil cek lapangan/uji korelasi pada Tahap 6, skor CARL, serta rincian volume dan harga satuan pada Matriks RUK/RPK <strong>wajib diverifikasi terhadap data riil PKP/SPM/INM, hasil kesepakatan Lokakarya Mini, Standar Biaya Umum (SBU) daerah, dan pagu definitif DPA BOK/BLUD</strong>.</li>
+                                <li><strong>Wajib Validasi Berjenjang Sebelum Penetapan:</strong> Setiap dokumen RUK, RPK Tahunan, RPK Bulanan, dan Perubahan RPK Bulanan wajib ditelaah oleh <strong>Tim PTP, Tim Mutu, Pejabat Keuangan/Bendahara, serta disahkan secara resmi oleh Kepala Puskesmas</strong> (dan Dinas Kesehatan apabila dipersyaratkan).</li>
+                                <li><strong>Batasan Tanggung Jawab:</strong> Aplikasi disediakan sebagaimana adanya (<em>as is</em>) sebagai sarana bantu produktivitas. Seluruh kebenaran data capaian, kelayakan anggaran, kepatuhan regulasi keuangan, serta hasil audit/survei akreditasi sepenuhnya menjadi tanggung jawab pengguna dan instansi terkait.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 9. FAQ & KONTAK BANTUAN -->
+                <section class="card doc-section" id="bab-9">
+                    <div class="card-header">
+                        <span class="sec-badge">9</span> FAQ (Pertanyaan yang Sering Diajukan) &amp; Kontak Bantuan
+                    </div>
+                    <div class="card-body">
+                        <div class="faq-list">
+                            <details class="faq-item" open>
+                                <summary>1. Mengapa saat saya menekan "Reset &amp; Tarik Rencana 4W+2H ke Matriks RUK", kegiatan lama di Matriks RUK terganti?</summary>
+                                <p>Perilaku tersebut disengaja agar Matriks RUK di Tahap V benar-benar bersih dan 100% sinkron dengan hasil solusi terpilih (4W+2H) terbaru Anda. Setelah kegiatan hasil TQM masuk, barulah Anda menambahkan kegiatan rutin/tambahan lain (seperti RAB/TOR BOK) melalui tombol <strong>AI Tambah Kegiatan Lain</strong> atau <strong>Tambah Manual</strong>.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>2. Bagaimana jika kegiatan solusi perbaikan tidak memerlukan biaya (Rp 0) atau menumpang kegiatan Lokmin?</summary>
+                                <p>Pada kolom <strong>Kategori Pembiayaan</strong>, pilih <code>Non-Anggaran</code> (swadaya/inovasi) atau <code>Terintegrasi</code> (mis. menumpang agenda Lokmin Bulanan). Selama status persetujuannya <code>Disetujui Final</code>, kegiatan tersebut tetap otomatis masuk ke <strong>RPK Tahunan</strong> dan <strong>RPK Bulanan</strong> dengan nilai biaya <code>Rp 0</code> tanpa merusak perhitungan pagu anggaran.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>3. Apakah mencatat Perubahan RPK di Tahap 4 akan menghapus atau menimpa data asli RPK Bulanan di Tahap 3?</summary>
+                                <p>Tidak. Tahap 4 (<em>Perubahan RPK Bulanan</em>) dirancang sebagai <strong>jejak audit (audit trail)</strong>. Ketika Anda menarik kegiatan dari Tahap 3, aplikasi menyalinnya ke kolom <strong>Semula</strong> dan membiarkan dokumen asli RPK Bulanan di Tahap 3 tetap utuh sebagai arsip pembanding bagi surveior/auditor.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>4. Mengapa nama dan NIP Kepala Dinas Kesehatan di sidebar dikosongkan secara default?</summary>
+                                <p>Agar jika Anda mencentang opsi <em>Sertakan Kolom Mengetahui Kepala Dinas Kesehatan</em> tanpa sempat mengisi namanya, lembar pengesahan tetap mencetak garis titik-titik rapi (<code>........</code>) siap diisi manual. Jika Anda mengisi nama dan NIP-nya pada kartu <em>Identitas Instansi</em>, teks tersebut otomatis tercetak menggantikan titik-titik.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>5. Mengapa AI menampilkan peringatan "Informasi tidak ditemukan" saat saya men-generate BAB I Pendahuluan?</summary>
+                                <p>Fitur AI Bab I memiliki pengaman <code>found: false</code> untuk mencegah AI mengarang data profil atau capaian Puskesmas. Bila file/narasi yang Anda berikan tidak memuat informasi relevan untuk Bab I, AI akan menolak menimpa draf Anda dan memberi saran data apa yang perlu ditambahkan.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>6. Apakah saya perlu mengunggah ulang file Excel RAB/TOR BOK di tab RPK Tahunan dan RPK Bulanan?</summary>
+                                <p>Tidak perlu selama Anda belum menutup atau memuat ulang halaman browser. File RAB/TOR yang sudah Anda unggah di Tahap V RUK otomatis tersimpan pada <em>cache sesi</em>; cukup pastikan centang <strong>Gunakan file RAB/TOR yang sudah diunggah sebelumnya</strong> aktif pada panel AI RPK Tahunan, RPK Bulanan, maupun Lampiran RUK.</p>
+                            </details>
+                        </div>
+
+                        <!-- KOTAK KONTAK RESMI -->
+                        <div class="contact-banner">
+                            <div>
+                                <h3><i class="fa-solid fa-comments"></i> Masih Ada Pertanyaan atau Kendala Teknis?</h3>
+                                <p>Hubungi pengembang secara langsung untuk pertanyaan seputar siklus TQM, penggunaan generator, integrasi pustaka CSV, atau pelaporan kendala teknis:</p>
+                            </div>
+                            <div class="contact-actions">
+                                <a href="https://wa.me/6288809999079" target="_blank" rel="noopener noreferrer" class="btn btn-success-solid">
+                                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Anwar Hidayat (088809999079)
+                                </a>
+                                <a href="mailto:sip.puskesmas.jambesari@gmail.com" class="btn btn-outline">
+                                    <i class="fa-solid fa-envelope"></i> sip.puskesmas.jambesari@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 10. PRIVACY POLICY -->
+                <section class="card doc-section" id="bab-10">
+                    <div class="card-header">
+                        <span class="sec-badge">10</span> Privacy Policy (Kebijakan Privasi)
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Kebijakan privasi ini menjelaskan perlakuan data saat Anda menggunakan <strong>RUK – RPK – Perubahan RPK Puskesmas Builder Pro v2.2</strong>.
+                        </p>
+                        <ol class="doc-ol">
+                            <li><strong>Tanpa Pendaftaran Akun &amp; Tanpa Cookie Pelacak Iklan:</strong> Aplikasi dapat digunakan langsung tanpa akun, tanpa server penyimpanan data perencanaan, dan bebas dari skrip pelacakan iklan.</li>
+                            <li><strong>Pemrosesan Lokal untuk Seluruh Fitur Inti:</strong> Penyusunan naskah TQM, perhitungan skor USG/CARL, ekstraksi file Excel <code>.xlsx</code>, ekspor/impor 1 CSV terpadu, serta ekspor PDF berlangsung <strong>100% secara lokal di browser perangkat Anda</strong>. Penyimpanan <code>localStorage</code> hanya digunakan untuk mengingat konfigurasi URL/Token Worker AI bila Anda mengubahnya secara manual.</li>
+                            <li><strong>Pemrosesan Data pada Fitur Asisten AI (Opsional):</strong> Data hanya dikirim keluar perangkat apabila Anda menekan salah satu tombol AI Gemini. Muatan yang dikirim mencakup konteks tahap TQM terkait, teks instruksi, serta berkas referensi/hasil ekstraksi Excel yang Anda pilih—diteruskan melalui proxy Cloudflare Workers menuju Google Gemini API semata-mata untuk membentuk respons JSON terstruktur dan <strong>tidak disimpan secara permanen di database aplikasi</strong>.</li>
+                            <li><strong>Kerahasiaan Data Pribadi Pasien &amp; Pegawai (UU PDP):</strong> Pengguna <strong>dilarang mengunggah file PKP, Excel, PDF, atau foto notulensi yang mencantumkan data pribadi pasien yang dapat diidentifikasi</strong> (Nama Pasien, NIK, nomor rekam medis, alamat, foto medis) maupun data pribadi sensitif lain ke dalam fitur AI Gemini. Gunakan hanya data agregat kinerja, matriks anggaran, dan ringkasan anonim.</li>
+                            <li><strong>Pembaruan Kebijakan:</strong> Perubahan kebijakan privasi akan diperbarui secara terbuka pada halaman dokumentasi ini.</li>
+                        </ol>
+                    </div>
+                </section>
+
+                <!-- 11. LAIN-LAIN YANG RELEVAN -->
+                <section class="card doc-section" id="bab-11">
+                    <div class="card-header">
+                        <span class="sec-badge">11</span> Referensi Teknis, Skema CSV &amp; Informasi Lain-Lain
+                    </div>
+                    <div class="card-body">
+
+                        <!-- A. PIPELINE 4 DOKUMEN -->
+                        <h3 class="doc-h3"><i class="fa-solid fa-route"></i> A. Ringkasan Pipeline 4 Dokumen Terintegrasi</h3>
+                        <div class="table-scroll">
+                            <table class="doc-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 18%;">Tahap / Dokumen</th>
+                                        <th style="width: 30%;">Sumber Data Masukan</th>
+                                        <th style="width: 34%;">Keluaran Utama di Preview / PDF</th>
+                                        <th style="width: 18%;">Fitur AI Pendukung</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>1. RUK (TQM)</strong></td>
+                                        <td>Data PKP/SPM/INM/SKM/SMD-MMD + File RAB/TOR BOK</td>
+                                        <td>Cover, Pengesahan, Daftar Isi, Ringkasan TQM, BAB I–V (USG/USGF, SMART, Fishbone/Tree/RCA 5 Whys, Verifikasi, CARL, 4W+2H, Matriks RUK 11 Kolom) &amp; Lampiran Monev</td>
+                                        <td>12 tombol AI (Bab I s.d. Lampiran RUK)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>2. RPK Tahunan</strong></td>
+                                        <td>Seluruh kegiatan berstatus <code>Disetujui Final</code> pada Matriks RUK</td>
+                                        <td>Cover, Pengesahan, Daftar Isi, Pengantar, Tabel Perbandingan Pagu RUK vs RPK Final, Matriks Gantt Chart 12 Bulan &amp; Lampiran</td>
+                                        <td>AI Optimasi RPK Tahunan (dengan cache RAB/TOR)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>3. RPK Bulanan</strong></td>
+                                        <td>Breakdown per bulan atau 12 bulan sekaligus dari RPK Tahunan</td>
+                                        <td>Kop Surat, Catatan Evaluasi Lokmin Bulanan, Matriks RPK Operasional (default <em>Semua Bulan Terisi</em> atau 1 bulan aktif) &amp; TTD</td>
+                                        <td>AI Breakdown Bulan Aktif &amp; AI Semua Bulan</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>4. Perubahan RPK Bulanan</strong></td>
+                                        <td>Tarik baseline <em>Semula</em> dari RPK Bulanan + kegiatan insidentil baru</td>
+                                        <td>Dasar Kejadian, Ringkasan Selisih Biaya (Semula vs Menjadi), Matriks Audit Trail 6 Kolom, Pengesahan &amp; Lampiran Bukti</td>
+                                        <td>AI Penyusun Alasan, Dampak &amp; Tindak Lanjut</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- B. STRUKTUR SKEMA 1 FILE CSV TERPADU v2.2 -->
+                        <h3 class="doc-h3" style="margin-top: 1.2rem;"><i class="fa-solid fa-table"></i> B. Struktur Skema 1 File CSV Terpadu v2.2 (Library &amp; AI Mandiri)</h3>
+                        <p class="doc-sublead" style="margin-bottom: 8px;">
+                            Baris pertama berisi header dasar <code>TIPE,F1..F12</code> (baris matriks tertentu meluas hingga kolom ke-24 secara standar RFC 4180) dengan kode <code>TIPE</code> berikut:
+                        </p>
+                        <div class="table-scroll">
+                            <table class="doc-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 26%;">Kelompok Kode <code>TIPE</code></th>
+                                        <th>Cakupan Data yang Disimpan</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>META</code></td>
+                                        <td>Versi aplikasi (<code>RUK_RPK_PERUBAHAN_BuilderPro_v2.2</code>), mode aktif, ukuran kertas, font, spasi, zoom, serta seluruh 19 field Identitas Instansi, Tahun N/N-1 &amp; Pejabat Penandatangan.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>RUK_META</code>, <code>RUK_POT</code>, <code>RUK_IDENT</code>, <code>RUK_USG</code></td>
+                                        <td>Identitas &amp; opsi RUK, 4 sub-bab Pendahuluan, Masalah Potensial, Identifikasi Masalah, serta Matriks Prioritas USG/USGF beserta skor <code>U, S, G, F</code>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>RUK_AKAR_BR</code>, <code>RUK_VERIF</code>, <code>RUK_SOL</code>, <code>RUK_4W2H</code></td>
+                                        <td>Cabang pendalaman 5 Whys (<code>kode, kategori, faktor, w1..w5</code>), hasil Verifikasi Lapangan/Korelasi, Alternatif Solusi CARL (<code>c, a, r, l, terpilih</code>), dan Rencana Perbaikan 4W+2H.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>RUK_MAT</code></td>
+                                        <td>Matriks RUK (23 kolom isi: upaya, kegiatan, tujuan, sasaran, target, PJ, SD, mitra, waktu, lokasi, mask 12 bulan <code>1/0</code>, volume, satuan, frekuensi, satFrek, hargaSatuan, sumberDana, kategoriAnggaran, statusFinal, indikator, asalKegiatan).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>RPKT_META</code>, <code>RPKT_ROW</code></td>
+                                        <td>Metadata RPK Tahunan dan baris kegiatan final lengkap dengan <code>paguRuk</code>, angka definitif, dan mask 12 bulan Gantt Chart.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>RPKB_META</code>, <code>RPKB_NOTE</code>, <code>RPKB_ROW</code></td>
+                                        <td>Metadata RPK Bulanan (<code>selectedMonth</code>, <code>printScope</code>), 12 catatan Lokmin bulanan (indeks bulan <code>0–11</code>), dan seluruh rincian kegiatan tiap bulan.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>PERUB_META</code>, <code>PERUB_ROW</code></td>
+                                        <td>Metadata Perubahan RPK Bulanan (<code>revisiKe</code>, <code>dasar</code>) serta rincian komparasi <em>Semula vs Menjadi</em>, alasan, dampak, dan tindak lanjut untuk tiap bulan (<code>0–11</code>).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>DOC_LAMP</code>, <code>DOC_LAMP_TBL_HEAD</code>, <code>DOC_LAMP_TBL_ROW</code></td>
+                                        <td>Multi-Lampiran untuk keempat dokumen (<code>F1</code> = <code>ruk | rpkTahunan | rpkBulanan | perubahanRpk</code>), orientasi halaman, narasi, dan seluruh tabel dinamisnya.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- C. REKOMENDASI & RIWAYAT VERSI v2.2 -->
+                        <h3 class="doc-h3" style="margin-top: 1.2rem;"><i class="fa-solid fa-code-branch"></i> C. Rekomendasi Perangkat &amp; Pembaruan Versi v2.2</h3>
+                        <div class="two-col-grid">
+                            <div class="info-box box-neutral">
+                                <h3><i class="fa-solid fa-display"></i> Rekomendasi Lingkungan Kerja</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Browser:</strong> Google Chrome atau Microsoft Edge versi terbaru (mendukung penuh cetak PDF campuran Portrait/Landscape, SVG Fishbone, dan dekompresi <code>.xlsx</code> native).</li>
+                                    <li><strong>Layar Kerja:</strong> Disarankan PC/Laptop dengan resolusi lebar &ge; 1280px; gunakan tombol <strong>Zoom: Fit Lebar</strong> (default) agar halaman Landscape terbaca penuh tanpa geser berlebih.</li>
+                                    <li><strong>Font Sistem:</strong> Arial, Calibri, atau Times New Roman (standar Windows) untuk presisi tinggi halaman 1:1.</li>
+                                </ul>
+                            </div>
+                            <div class="info-box box-neutral">
+                                <h3><i class="fa-solid fa-clock-rotate-left"></i> Ringkasan Pembaruan v2.2</h3>
+                                <ul class="doc-list">
+                                    <li>Integrasi penuh 4 dokumen tanpa nomor surat (RUK TQM &rarr; RPK Tahunan &rarr; RPK Bulanan &rarr; Perubahan RPK Bulanan) dalam 1 CSV.</li>
+                                    <li>Diagram Fishbone 5M+1E SVG bertingkat 5 Whys (duri besar &rarr; duri terkecil) + validator cakupan &ge;2 solusi per akar dominan.</li>
+                                    <li>Pembaca Excel <code>.xlsx</code> native Vanilla JS (Zero-CDN fallback), cache file RAB/TOR lintas tab, &amp; 15 titik AI Gemini 3.5 Flash-Lite.</li>
+                                    <li>Perbaikan scroll Landscape anti-terpotong kiri, sorot fokus otomatis ke item yang diedit, serta ikon aksi SVG native.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- TOMBOL NAVIGASI BAWAH -->
+                        <div class="doc-bottom-nav">
+                            <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline">
+                                <i class="fa-solid fa-arrow-left"></i> Kembali ke Portal Home
+                            </a>
+                            <a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="flex:0 0 auto;">
+                                <i class="fa-solid fa-rocket"></i> Mulai Gunakan TQM Perencanaan
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER INSTANSI -->
+    <footer class="portal-footer">
+        <div class="portal-footer-inner">
+            <div class="footer-left">
+                <strong>UPTD Puskesmas Jambesari — Dinas Kesehatan Kabupaten Bondowoso</strong>
+                <span>Dokumentasi Resmi TQM RUK, RPK &amp; Perubahan RPK Generator (Builder Pro v2.2) • Kontak: 088809999079 / sip.puskesmas.jambesari@gmail.com</span>
+            </div>
+            <div class="footer-right">
+                <a href="https://puskesmasjambesari.github.io/home/" class="inline-link" style="font-size:0.75rem; font-weight:600;">
+                    <i class="fa-solid fa-house"></i> Portal Home
+                </a>
+                <span class="footer-credit">Dikembangkan oleh <strong>Anwar Hidayat</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const sections = document.querySelectorAll('.doc-section');
+        const tocLinks = document.querySelectorAll('.toc-link');
+
+        function updateActiveToc() {
+            let currentId = 'bab-1';
+            sections.forEach(sec => {
+                const rect = sec.getBoundingClientRect();
+                if (rect.top <= 130) {
+                    currentId = sec.id;
+                }
+            });
+            tocLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveToc, { passive: true });
+        window.addEventListener('DOMContentLoaded', updateActiveToc);
+    </script>
+</body>
+</html>
