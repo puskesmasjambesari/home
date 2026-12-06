@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Generator Dokumen Akreditasi Puskesmas — UPTD Puskesmas Jambesari</title>
+    <meta name="description" content="Portal terpadu generator dokumen akreditasi dan manajemen UPTD Puskesmas Jambesari: SOP, Regulasi (SK, Pedoman, Panduan), KAP/KAK, serta TQM RUK/RPK/RCA.">
+    <link rel="icon" type="image/x-icon" href="generator.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=1.0">
+</head>
+<body>
+
+    <!-- NAVBAR UTAMA (MENYERUPAI GAYA BUILDER PRO) -->
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon-wrap">
+                <i class="fa-solid fa-hospital-user"></i>
+            </div>
+            <div>
+                <span class="brand-title">Portal Akreditasi Puskesmas Pro by Anwar Hidayat</span>
+                <span class="brand-sub">UPTD Puskesmas Jambesari • Ekosistem Generator Dokumen Mutu &amp; Manajemen (SDCA &amp; PDCA/TQM)</span>
+            </div>
+        </div>
+
+        <div class="navbar-controls">
+            <!-- FILTER KATEGORI REZIM DOKUMEN -->
+            <div class="paper-switcher doc-switcher" role="group" aria-label="Filter Rezim Dokumen">
+                <span class="switcher-label"><i class="fa-solid fa-filter"></i> Filter:</span>
+                <button type="button" class="doc-btn active" data-filter="all" onclick="filterApps('all', this)">
+                    <i class="fa-solid fa-border-all"></i> Semua (4)
+                </button>
+                <button type="button" class="doc-btn" data-filter="sdca" onclick="filterApps('sdca', this)">
+                    <i class="fa-solid fa-shield-halved"></i> SDCA / Standar
+                </button>
+                <button type="button" class="doc-btn" data-filter="pdca" onclick="filterApps('pdca', this)">
+                    <i class="fa-solid fa-arrows-spin"></i> PDCA / Perencanaan
+                </button>
+            </div>
+
+            <span class="badge" id="appCountBadge">
+                <i class="fa-solid fa-layer-group"></i> 4 Modul Aktif
+            </span>
+
+            <div class="nav-file-actions">
+                <button type="button" class="btn btn-ai btn-nav-ai" onclick="openGuideModal()" title="Lihat panduan alur keterkaitan keempat generator">
+                    <i class="fa-solid fa-diagram-project"></i> Alur Integrasi
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="portal-container">
+
+        <!-- HERO / KARTU IDENTITAS INSTANSI -->
+        <section class="card hero-card">
+            <div class="hero-top">
+                <div class="hero-identity">
+                    <div class="hero-logo-box">
+                        <img src="Lambang_Bondowoso.jpg" alt="Lambang Kabupaten Bondowoso" class="hero-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hero-logo-fallback" style="display:none;">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                    </div>
+                    <div class="hero-text">
+                        <div class="hero-kicker">PEMERINTAH KABUPATEN BONDOWOSO • DINAS KESEHATAN</div>
+                        <h1 class="hero-title">UPTD PUSKESMAS JAMBESARI</h1>
+                        <p class="hero-desc">
+                            Pusat akses aplikasi penyusun dokumen tata kelola, perencanaan mutu, kerangka acuan, dan prosedur operasional standar berbasis web. Seluruh modul mendukung pratinjau cetak presisi A4/F4, penyimpanan draf CSV mandiri, serta asisten AI Gemini.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- PENCARIAN CEPAT MODUL -->
+                <div class="hero-search-wrap">
+                    <label for="inpSearchApp" class="search-label">Pencarian Cepat Modul / Jenis Dokumen</label>
+                    <div class="search-input-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="inpSearchApp" placeholder="Ketik: SOP, SK, Pedoman, KAP, KAK, RUK, RPK, RCA..." oninput="searchApps(this.value)">
+                        <button type="button" id="btnClearSearch" class="search-clear-btn" style="display:none;" onclick="clearSearch()" aria-label="Hapus pencarian">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INFO BAR PDCA / SDCA -->
+            <div class="pdca-notice hero-notice">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>
+                    <strong>Kaidah Integrasi Akreditasi Puskesmas:</strong> Susun analisis akar masalah &amp; perencanaan tahunan melalui <strong>TQM RUK/RPK/RCA</strong>, tetapkan landasan hukumnya melalui <strong>Regulasi (SK, Pedoman, Panduan)</strong>, jabarkan operasional 5W+2H &amp; RAB pada <strong>KAP/KAK</strong>, lalu kunci konsistensi pelaksanaannya lewat <strong>SOP</strong>.
+                </span>
+            </div>
+        </section>
+
+        <!-- ALUR SIKLUS DOKUMEN 4 TAHAP -->
+        <section class="workflow-strip" aria-label="Siklus Integrasi Dokumen">
+            <a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
+                <span class="step-num step-purple">1</span>
+                <div>
+                    <strong>Perencanaan (TQM)</strong>
+                    <small>RCA/Fishbone, USG, RUK, RPK &amp; DPA</small>
+                </div>
+            </a>
+            <i class="fa-solid fa-chevron-right workflow-arrow"></i>
+            <a href="https://puskesmasjambesari.github.io/generator-regulasi-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
+                <span class="step-num step-blue">2</span>
+                <div>
+                    <strong>Regulasi Internal</strong>
+                    <small>SK Kapus, Pedoman &amp; Panduan</small>
+                </div>
+            </a>
+            <i class="fa-solid fa-chevron-right workflow-arrow"></i>
+            <a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
+                <span class="step-num step-teal">3</span>
+                <div>
+                    <strong>Kerangka Acuan</strong>
+                    <small>KAP, KAK, Gantt 12 Bln &amp; RAB</small>
+                </div>
+            </a>
+            <i class="fa-solid fa-chevron-right workflow-arrow"></i>
+            <a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
+                <span class="step-num step-emerald">4</span>
+                <div>
+                    <strong>Standarisasi (SOP)</strong>
+                    <small>Prosedur Kerja &amp; Bagan Alir</small>
+                </div>
+            </a>
+        </section>
+
+        <!-- GRID 4 APLIKASI GENERATOR -->
+        <section class="apps-grid" id="appsGrid">
+
+            <!-- 1. SOP GENERATOR -->
+            <article class="card app-card accent-emerald" data-category="sdca" data-keywords="sop standar operasional prosedur permenpanrb 35 2012 bagan alir flowchart sdca mutu layanan">
+                <div class="card-header app-card-header">
+                    <div class="app-header-left">
+                        <span class="app-icon-badge icon-emerald">
+                            <i class="fa-solid fa-diagram-next"></i>
+                        </span>
+                        <div>
+                            <h2 class="app-title">SOP Generator</h2>
+                            <span class="app-subtitle">Standar Operasional Prosedur Puskesmas</span>
+                        </div>
+                    </div>
+                    <span class="pill-tag pill-emerald">Rezim SDCA</span>
+                </div>
+
+                <div class="card-body app-card-body">
+                    <p class="app-desc">
+                        Penyusun dokumen Standar Operasional Prosedur (SOP) sesuai kaidah akreditasi Puskesmas dan PermenPANRB Nomor 35 Tahun 2012 dengan tata letak kop resmi, bagan alir terstruktur, serta rekaman historis perubahan.
+                    </p>
+
+                    <div class="feature-chips">
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Header SOP Baku</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Bagan Alir / Flowchart</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Ekspor PDF &amp; CSV</span>
+                    </div>
+
+                    <div class="app-url-box">
+                        <i class="fa-solid fa-link"></i>
+                        <span>puskesmasjambesari.github.io/generator-sop-puskesmas/</span>
+                    </div>
+
+                    <div class="app-actions">
+                        <a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka SOP Generator
+                        </a>
+                        <button type="button" class="btn btn-outline btn-copy" onclick="copyAppUrl('https://puskesmasjambesari.github.io/generator-sop-puskesmas/', this)" title="Salin tautan SOP Generator">
+                            <i class="fa-regular fa-copy"></i> Salin
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. REGULASI GENERATOR (SK, PEDOMAN, PANDUAN) -->
+            <article class="card app-card accent-blue" data-category="sdca" data-keywords="regulasi sk surat keputusan kepala puskesmas pedoman panduan tata naskah konsiderans diktum lampiran sdca">
+                <div class="card-header app-card-header">
+                    <div class="app-header-left">
+                        <span class="app-icon-badge icon-blue">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </span>
+                        <div>
+                            <h2 class="app-title">Regulasi Generator</h2>
+                            <span class="app-subtitle">SK Kepala Puskesmas, Pedoman &amp; Panduan</span>
+                        </div>
+                    </div>
+                    <span class="pill-tag pill-blue">Rezim SDCA</span>
+                </div>
+
+                <div class="card-body app-card-body">
+                    <p class="app-desc">
+                        Generator 3-in-1 untuk penyusunan Surat Keputusan (SK) Kepala Puskesmas lengkap dengan konsiderans dan diktum, serta naskah buku Pedoman dan Panduan ber-cover resmi, daftar isi otomatis, dan multi-lampiran.
+                    </p>
+
+                    <div class="feature-chips">
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> SK + Multi-Lampiran</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Cover &amp; Daftar Isi</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Portrait &amp; Landscape</span>
+                    </div>
+
+                    <div class="app-url-box">
+                        <i class="fa-solid fa-link"></i>
+                        <span>puskesmasjambesari.github.io/generator-regulasi-puskesmas/</span>
+                    </div>
+
+                    <div class="app-actions">
+                        <a href="https://puskesmasjambesari.github.io/generator-regulasi-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka Regulasi Generator
+                        </a>
+                        <button type="button" class="btn btn-outline btn-copy" onclick="copyAppUrl('https://puskesmasjambesari.github.io/generator-regulasi-puskesmas/', this)" title="Salin tautan Regulasi Generator">
+                            <i class="fa-regular fa-copy"></i> Salin
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. KAP & KAK GENERATOR -->
+            <article class="card app-card accent-teal" data-category="pdca" data-keywords="kap kak kerangka acuan program kegiatan pdca pdsa 5w 2h rab anggaran jadwal gantt chart monev indikator">
+                <div class="card-header app-card-header">
+                    <div class="app-header-left">
+                        <span class="app-icon-badge icon-teal">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </span>
+                        <div>
+                            <h2 class="app-title">KAP &amp; KAK Generator</h2>
+                            <span class="app-subtitle">Kerangka Acuan Program &amp; Kegiatan</span>
+                        </div>
+                    </div>
+                    <span class="pill-tag pill-teal">Rezim PDCA/PDSA</span>
+                </div>
+
+                <div class="card-body app-card-body">
+                    <p class="app-desc">
+                        Penyusun Kerangka Acuan Program (KAP) dan Kerangka Acuan Kegiatan (KAK) berbasis PDCA/PDSA yang dilengkapi Ringkasan Eksekutif 5W+2H, Matriks Gantt Chart 12 Bulan, Kalkulator RAB otomatis, serta Instrumen Monev.
+                    </p>
+
+                    <div class="feature-chips">
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Ringkasan 5W+2H</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Gantt 12 Bln &amp; RAB</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> AI Gemini Assistant</span>
+                    </div>
+
+                    <div class="app-url-box">
+                        <i class="fa-solid fa-link"></i>
+                        <span>puskesmasjambesari.github.io/generator-kak-puskesmas/</span>
+                    </div>
+
+                    <div class="app-actions">
+                        <a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka KAP &amp; KAK Generator
+                        </a>
+                        <button type="button" class="btn btn-outline btn-copy" onclick="copyAppUrl('https://puskesmasjambesari.github.io/generator-kak-puskesmas/', this)" title="Salin tautan KAP &amp; KAK Generator">
+                            <i class="fa-regular fa-copy"></i> Salin
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. TQM RUK RPK RCA GENERATOR -->
+            <article class="card app-card accent-purple" data-category="pdca" data-keywords="tqm ruk rpk tahunan bulanan perubahan dpa rca fishbone pohon masalah 5 why usg usgf perencanaan puskesmas p1">
+                <div class="card-header app-card-header">
+                    <div class="app-header-left">
+                        <span class="app-icon-badge icon-purple">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </span>
+                        <div>
+                            <h2 class="app-title">TQM RUK, RPK &amp; RCA Generator</h2>
+                            <span class="app-subtitle">Perencanaan Terpadu &amp; Analisis Akar Masalah</span>
+                        </div>
+                    </div>
+                    <span class="pill-tag pill-purple">Rezim PDCA / TQM</span>
+                </div>
+
+                <div class="card-body app-card-body">
+                    <p class="app-desc">
+                        Modul perencanaan manajemen Puskesmas (P1) berbasis Total Quality Management: identifikasi prioritas USG/USGF, analisis akar masalah (Fishbone/RCA/Pohon Masalah &amp; 5 Why), hingga penyusunan RUK, RPK Tahunan/Bulanan, dan Draft DPA.
+                    </p>
+
+                    <div class="feature-chips">
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> USG, Fishbone &amp; 5 Why</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> RUK, RPK &amp; Draft DPA</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> AI Gemini Assistant</span>
+                    </div>
+
+                    <div class="app-url-box">
+                        <i class="fa-solid fa-link"></i>
+                        <span>puskesmasjambesari.github.io/generator-perencanaan-puskesmas/</span>
+                    </div>
+
+                    <div class="app-actions">
+                        <a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka TQM Perencanaan
+                        </a>
+                        <button type="button" class="btn btn-outline btn-copy" onclick="copyAppUrl('https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/', this)" title="Salin tautan TQM RUK RPK RCA Generator">
+                            <i class="fa-regular fa-copy"></i> Salin
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- PESAN KOSONG JIKA PENCARIAN TIDAK DITEMUKAN -->
+        <div class="card empty-state" id="emptyState" style="display:none;">
+            <div class="card-body empty-state-body">
+                <i class="fa-solid fa-magnifying-glass-minus"></i>
+                <h3>Modul tidak ditemukan</h3>
+                <p>Tidak ada aplikasi yang cocok dengan kata kunci pencarian Anda. Coba kata kunci lain seperti <strong>SOP</strong>, <strong>SK</strong>, <strong>KAP</strong>, atau <strong>RUK</strong>.</p>
+                <button type="button" class="btn btn-outline btn-sm" style="width:auto;" onclick="resetAllFilters()">
+                    <i class="fa-solid fa-rotate-left"></i> Tampilkan Semua Modul
+                </button>
+            </div>
+        </div>
+
+        <!-- RINGKASAN STANDAR TEKNIS EKOSISTEM -->
+        <section class="card standards-card">
+            <div class="card-header">
+                <i class="fa-solid fa-sliders"></i> Standar Teknis &amp; Fitur Bersama Seluruh Aplikasi
+            </div>
+            <div class="card-body standards-grid">
+                <div class="standard-item">
+                    <span class="standard-icon"><i class="fa-solid fa-print"></i></span>
+                    <div>
+                        <strong>Siap Cetak A4 &amp; F4 Presisi</strong>
+                        <p>Mendukung campuran halaman Portrait &amp; Landscape per bab/lampiran dengan margin resmi naskah dinas dan paginasi anti-terpotong.</p>
+                    </div>
+                </div>
+                <div class="standard-item">
+                    <span class="standard-icon"><i class="fa-solid fa-database"></i></span>
+                    <div>
+                        <strong>Arsip Draf Mandiri (CSV)</strong>
+                        <p>Seluruh isian dokumen dapat disimpan ke berkas <code>.csv</code> di komputer lokal dan diunggah ulang kapan saja tanpa perlu login akun.</p>
+                    </div>
+                </div>
+                <div class="standard-item">
+                    <span class="standard-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                    <div>
+                        <strong>Dukungan AI Gemini Terenkripsi</strong>
+                        <p>Mempercepat penyusunan draf awal maupun revisi naskah dari file acuan (PDF/Word/Excel) secara aman melalui server proxy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER INSTANSI -->
+    <footer class="portal-footer">
+        <div class="portal-footer-inner">
+            <div class="footer-left">
+                <strong>UPTD Puskesmas Jambesari — Dinas Kesehatan Kabupaten Bondowoso</strong>
+                <span>Jl. Raya Jambesari, Kec. Jambesari Darussholah, Kabupaten Bondowoso 68263 • Email: puskesmasjambesari@gmail.com</span>
+            </div>
+            <div class="footer-right">
+                <span class="ai-security-pill"><i class="fa-brands fa-github"></i> GitHub Pages Portal</span>
+                <span class="footer-credit">Dikembangkan oleh <strong>Anwar Hidayat</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL PANDUAN ALUR INTEGRASI (GAYA SERAGAM DENGAN AI MODAL) -->
+    <div class="ai-modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle" style="display:none;" onclick="if(event.target===this) closeGuideModal()">
+        <div class="ai-modal-dialog">
+            <div class="ai-modal-header">
+                <div class="ai-modal-title-wrap">
+                    <i class="fa-solid fa-diagram-project"></i>
+                    <div>
+                        <h3 id="guideModalTitle">Panduan Alur Integrasi Dokumen Akreditasi</h3>
+                        <span class="ai-modal-sub">Keterkaitan 4 Generator dalam Siklus Manajemen Puskesmas (P1–P2–P3 &amp; SDCA–PDCA)</span>
+                    </div>
+                </div>
+                <button type="button" class="ai-modal-close" onclick="closeGuideModal()" aria-label="Tutup panduan">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="ai-modal-body">
+                <div class="guide-list">
+                    <div class="builder-item guide-item">
+                        <div class="builder-item-header">
+                            <span><i class="fa-solid fa-1"></i> TQM RUK, RPK &amp; RCA Generator (Perencanaan / Plan)</span>
+                            <span class="pill-tag pill-purple">P1 Manajemen</span>
+                        </div>
+                        <p class="guide-text">Mulai dari analisis kesenjangan capaian PKP/SPM, penetapan prioritas masalah (USG/USGF), penelusuran akar penyebab (Fishbone/RCA + 5 Why), hingga penyusunan RUK, RPK Tahunan/Bulanan, dan Draft DPA.</p>
+                    </div>
+
+                    <div class="builder-item guide-item">
+                        <div class="builder-item-header">
+                            <span><i class="fa-solid fa-2"></i> Regulasi Generator — SK, Pedoman &amp; Panduan (Standarisasi / Standardize)</span>
+                            <span class="pill-tag pill-blue">Payung Hukum</span>
+                        </div>
+                        <p class="guide-text">Tetapkan kebijakan dan tata kelola organisasi melalui SK Kepala Puskesmas, lalu jabarkan acuan makro dalam Pedoman dan acuan teknis spesifik dalam Panduan.</p>
+                    </div>
+
+                    <div class="builder-item guide-item">
+                        <div class="builder-item-header">
+                            <span><i class="fa-solid fa-3"></i> KAP &amp; KAK Generator (Operasionalisasi / Do–Check–Act)</span>
+                            <span class="pill-tag pill-teal">5W+2H &amp; RAB</span>
+                        </div>
+                        <p class="guide-text">Terjemahkan program dan kegiatan dari RPK menjadi Kerangka Acuan terukur lengkap dengan jadwal pelaksanaan (Gantt Chart 12 Bulan), rincian anggaran (RAB), serta indikator monitoring evaluasi.</p>
+                    </div>
+
+                    <div class="builder-item guide-item">
+                        <div class="builder-item-header">
+                            <span><i class="fa-solid fa-4"></i> SOP Generator (Pembakuan Prosedur / Standardize)</span>
+                            <span class="pill-tag pill-emerald">PermenPANRB 35/2012</span>
+                        </div>
+                        <p class="guide-text">Bakukan langkah-langkah teknis pelayanan dan administrasi yang berulang agar setiap petugas menjalankan prosedur secara seragam, aman, dan teraudit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ai-modal-footer">
+                <span class="help-text" style="margin:0;">Tips: Simpan berkas <strong>.csv</strong> setiap selesai menyusun dokumen agar mudah direvisi pada periode berikutnya.</span>
+                <div class="ai-modal-footer-right">
+                    <button type="button" class="btn btn-primary btn-sm" style="width:auto;" onclick="closeGuideModal()">Mengerti &amp; Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFIKASI SALIN TAUTAN -->
+    <div class="toast-notice" id="toastNotice" role="status" aria-live="polite"></div>
+
+    <script>
+        let activeCategory = 'all';
+
+        function applyFilters() {
+            const query = (document.getElementById('inpSearchApp').value || '').trim().toLowerCase();
+            const cards = document.querySelectorAll('.app-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const cat = card.getAttribute('data-category');
+                const keywords = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+                const matchCat = activeCategory === 'all' || cat === activeCategory;
+                const matchQuery = !query || keywords.includes(query);
+
+                if (matchCat && matchQuery) {
+                    card.style.display = '';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            document.getElementById('emptyState').style.display = visibleCount === 0 ? 'block' : 'none';
+            document.getElementById('appCountBadge').innerHTML = `<i class="fa-solid fa-layer-group"></i> ${visibleCount} Modul Tampil`;
+            document.getElementById('btnClearSearch').style.display = query ? 'inline-flex' : 'none';
+        }
+
+        function filterApps(category, btnEl) {
+            activeCategory = category;
+            document.querySelectorAll('.doc-btn').forEach(btn => btn.classList.remove('active'));
+            if (btnEl) btnEl.classList.add('active');
+            applyFilters();
+        }
+
+        function searchApps() {
+            applyFilters();
+        }
+
+        function clearSearch() {
+            document.getElementById('inpSearchApp').value = '';
+            applyFilters();
+            document.getElementById('inpSearchApp').focus();
+        }
+
+        function resetAllFilters() {
+            activeCategory = 'all';
+            document.getElementById('inpSearchApp').value = '';
+            document.querySelectorAll('.doc-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-filter') === 'all');
+            });
+            applyFilters();
+        }
+
+        function copyAppUrl(url, btn) {
+            const onCopied = () => {
+                const originalHtml = btn.innerHTML;
+                btn.innerHTML = '<i class="fa-solid fa-check"></i> Tersalin';
+                btn.classList.add('is-copied');
+                showToast('Tautan berhasil disalin ke clipboard');
+                setTimeout(() => {
+                    btn.innerHTML = originalHtml;
+                    btn.classList.remove('is-copied');
+                }, 1800);
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(onCopied).catch(() => fallbackCopy(url, onCopied));
+            } else {
+                fallbackCopy(url, onCopied);
+            }
+        }
+
+        function fallbackCopy(text, callback) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+                document.execCommand('copy');
+                callback();
+            } catch (e) {
+                showToast('Gagal menyalin tautan secara otomatis');
+            }
+            document.body.removeChild(ta);
+        }
+
+        let toastTimer = null;
+        function showToast(message) {
+            const el = document.getElementById('toastNotice');
+            el.innerHTML = `<i class="fa-solid fa-circle-check"></i> ${message}`;
+            el.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+        }
+
+        function openGuideModal() {
+            document.getElementById('guideModal').style.display = 'flex';
+        }
+
+        function closeGuideModal() {
+            document.getElementById('guideModal').style.display = 'none';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeGuideModal();
+        });
+    </script>
+</body>
+</html>
