@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentasi KAP &amp; KAK Generator — Builder Pro v1.2</title>
+    <meta name="description" content="Dokumentasi lengkap penggunaan KAP &amp; KAK Akreditasi Puskesmas Builder Pro v1.2 by Anwar Hidayat: Kerangka Acuan Program (KAP) &amp; Kegiatan (KAK) rezim PDCA/PDSA, Ringkasan 5W+1H, Gantt Chart 12 Bulan, RAB Otomatis, AI Gemini, dan Library CSV.">
+    <link rel="icon" type="image/x-icon" href="generator.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+<body>
+
+    <!-- NAVBAR UTAMA (SERAGAM DENGAN PORTAL HOME) -->
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon-wrap" style="background:#f0fdfa; border-color:#99f6e4;">
+                <i class="fa-solid fa-clipboard-list" style="color:#0f766e;"></i>
+            </div>
+            <div>
+                <span class="brand-title">Dokumentasi KAP &amp; KAK Generator</span>
+                <span class="brand-sub">KAP &amp; KAK Builder Pro v1.2 • Kerangka Acuan Program &amp; Kegiatan Akreditasi Puskesmas (Rezim PDCA/PDSA)</span>
+            </div>
+        </div>
+
+        <div class="navbar-controls">
+            <span class="badge" style="background:#f0fdfa; color:#0f766e;">
+                <i class="fa-solid fa-arrows-spin"></i> Rezim PDCA/PDSA • 11 Bab Panduan
+            </span>
+
+            <div class="nav-file-actions">
+                <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline btn-nav-action">
+                    <i class="fa-solid fa-arrow-left"></i> Kembali ke Home
+                </a>
+                <a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav-action" style="flex:0 0 auto;">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka KAP &amp; KAK Generator
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN DOKUMENTASI -->
+    <main class="portal-container">
+
+        <!-- HERO BANNER DOKUMENTASI -->
+        <section class="card hero-card accent-teal">
+            <div class="hero-top">
+                <div class="hero-identity">
+                    <div class="hero-logo-box">
+                        <img src="Lambang_Bondowoso.jpg" alt="Lambang Kabupaten Bondowoso" class="hero-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hero-logo-fallback" style="display:none;">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </div>
+                    </div>
+                    <div class="hero-text">
+                        <div class="hero-kicker" style="color:#0f766e;">DOKUMENTASI RESMI APLIKASI • UPTD PUSKESMAS JAMBESARI</div>
+                        <h1 class="hero-title">Dokumentasi KAP &amp; KAK Generator (Builder Pro v1.2)</h1>
+                        <p class="hero-desc">
+                            Panduan teknis dan operasional menyeluruh untuk <strong>KAP &amp; KAK Akreditasi Puskesmas Builder Pro v1.2</strong> — generator 2-in-1 penyusun <strong>Kerangka Acuan Program (KAP)</strong> dan <strong>Kerangka Acuan Kegiatan (KAK)</strong> berbasis rezim <strong>PDCA/PDSA</strong> yang dilengkapi Ringkasan Eksekutif 5W+1H+Biaya+Output, Matriks Gantt Chart 12 Bulan / Jadwal Detail, Kalkulator RAB &amp; Terbilang otomatis, Lampiran Indikator Monev, AI Gemini Assistant (mendukung baca Excel/Word/PDF/Gambar), serta manajemen pustaka draf CSV.
+                        </p>
+                        <div class="hero-quick-links">
+                            <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline btn-sm" style="width:auto;">
+                                <i class="fa-solid fa-house"></i> Kembali ke Portal Home
+                            </a>
+                            <a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="width:auto; flex:0 0 auto;">
+                                <i class="fa-solid fa-play"></i> Jalankan KAP &amp; KAK Generator
+                            </a>
+                            <button type="button" class="btn btn-ai btn-sm" style="width:auto;" onclick="window.print()">
+                                <i class="fa-solid fa-print"></i> Cetak Panduan Ini
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pdca-notice">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>
+                    <strong>Tautan Aplikasi Aktif:</strong> <code>https://puskesmasjambesari.github.io/generator-kak-puskesmas/</code> &nbsp;•&nbsp;
+                    <strong>Portal Utama:</strong> <a href="https://puskesmasjambesari.github.io/home/" class="inline-link">https://puskesmasjambesari.github.io/home/</a> &nbsp;•&nbsp;
+                    <strong>Pengembang:</strong> Anwar Hidayat (UPTD Puskesmas Jambesari, Kab. Bondowoso).
+                </span>
+            </div>
+        </section>
+
+        <!-- LAYOUT 2 KOLOM: DAFTAR ISI STICKY + ISI DOKUMENTASI -->
+        <div class="doc-layout">
+
+            <!-- SIDEBAR NAVIGASI DAFTAR ISI -->
+            <aside class="doc-toc-sidebar">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-list-ul"></i> Daftar Isi Dokumentasi
+                    </div>
+                    <nav class="card-body doc-toc-nav" aria-label="Daftar Isi Dokumentasi KAP &amp; KAK Generator">
+                        <a href="#bab-1" class="toc-link"><span class="toc-num">1</span> Nama &amp; Identitas Generator</a>
+                        <a href="#bab-2" class="toc-link"><span class="toc-num">2</span> Tujuan dan Manfaat</a>
+                        <a href="#bab-3" class="toc-link"><span class="toc-num">3</span> Sasaran Pengguna</a>
+                        <a href="#bab-4" class="toc-link"><span class="toc-num">4</span> Kelebihan dan Kekurangan</a>
+                        <a href="#bab-5" class="toc-link"><span class="toc-num">5</span> Tahapan Penggunaan Detail</a>
+                        <a href="#bab-6" class="toc-link"><span class="toc-num">6</span> Batasan Penggunaan</a>
+                        <a href="#bab-7" class="toc-link"><span class="toc-num">7</span> Keamanan Aplikasi</a>
+                        <a href="#bab-8" class="toc-link"><span class="toc-num">8</span> Disclaimer Penggunaan AI</a>
+                        <a href="#bab-9" class="toc-link"><span class="toc-num">9</span> FAQ &amp; Kontak Bantuan</a>
+                        <a href="#bab-10" class="toc-link"><span class="toc-num">10</span> Privacy Policy</a>
+                        <a href="#bab-11" class="toc-link"><span class="toc-num">11</span> Referensi Teknis &amp; Lain-Lain</a>
+                    </nav>
+                </div>
+
+                <div class="card doc-side-contact">
+                    <div class="card-header">
+                        <i class="fa-solid fa-headset"></i> Bantuan Cepat
+                    </div>
+                    <div class="card-body">
+                        <p class="help-text" style="margin-bottom:10px;">Butuh bantuan teknis, konsultasi integrasi CSV, atau pelaporan kendala?</p>
+                        <a href="https://wa.me/6288809999079" target="_blank" rel="noopener noreferrer" class="btn btn-success-solid btn-sm" style="width:100%; margin-bottom:7px;">
+                            <i class="fa-brands fa-whatsapp"></i> WA: 0888-0999-9079
+                        </a>
+                        <a href="mailto:sip.puskesmas.jambesari@gmail.com" class="btn btn-outline btn-sm" style="width:100%;">
+                            <i class="fa-solid fa-envelope"></i> Email Pengembang
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- KOLOM KONTEN UTAMA (11 BAGIAN) -->
+            <div class="doc-content-col">
+
+                <!-- 1. NAMA GENERATOR -->
+                <section class="card doc-section" id="bab-1">
+                    <div class="card-header">
+                        <span class="sec-badge">1</span> Nama &amp; Identitas Generator
+                    </div>
+                    <div class="card-body">
+                        <table class="doc-table">
+                            <tbody>
+                                <tr>
+                                    <th style="width: 30%;">Nama Resmi Aplikasi</th>
+                                    <td><strong>KAP &amp; KAK Akreditasi Puskesmas Builder Pro v1.2 by Anwar Hidayat</strong></td>
+                                </tr>
+                                <tr>
+                                    <th>Cakupan 2 Mode Dokumen</th>
+                                    <td>
+                                        (1) <strong>KAP (Kerangka Acuan Program)</strong> — perencanaan makro tahunan per program/klaster (dengan Gantt Chart 12 Bulan), dan<br>
+                                        (2) <strong>KAK (Kerangka Acuan Kegiatan)</strong> — penjabaran operasional per kegiatan spesifik turunan RPK/KAP (dengan Jadwal Detail Hari/Tanggal/Jam).
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Standar Acuan Dokumen</th>
+                                    <td>Sistematika 10 Bagian Baku Akreditasi Puskesmas Kementerian Kesehatan RI (Rezim PDCA/PDSA), UU No. 17 Tahun 2023 tentang Kesehatan, PP No. 28 Tahun 2024, Permenkes No. 34 Tahun 2022 tentang Akreditasi Puskesmas, Permenkes No. 30 Tahun 2022 (INM), Permenkes No. 6 Tahun 2024 (SPM), dan Permenkes No. 19 Tahun 2024 tentang Penyelenggaraan Puskesmas (ILP).</td>
+                                </tr>
+                                <tr>
+                                    <th>Alamat Akses Aplikasi</th>
+                                    <td><a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="inline-link">https://puskesmasjambesari.github.io/generator-kak-puskesmas/</a></td>
+                                </tr>
+                                <tr>
+                                    <th>Arsitektur &amp; Platform</th>
+                                    <td>Web Statis Client-Side Modular (4 modul Vanilla JS: <code>js-core-presets.js</code>, <code>js-builders.js</code>, <code>js-preview-pagination.js</code>, <code>js-csv-ai.js</code>) di GitHub Pages, didukung pustaka pembaca lokal <strong>SheetJS (Excel)</strong> &amp; <strong>Mammoth (Word)</strong> serta <strong>AI Gemini Assistant</strong> via proxy aman <strong>Cloudflare Workers</strong>.</td>
+                                </tr>
+                                <tr>
+                                    <th>Pengembang &amp; Instansi</th>
+                                    <td><strong>Anwar Hidayat</strong> — UPTD Puskesmas Jambesari, Dinas Kesehatan Kabupaten Bondowoso.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 2. TUJUAN DAN MANFAAT -->
+                <section class="card doc-section" id="bab-2">
+                    <div class="card-header">
+                        <span class="sec-badge">2</span> Tujuan dan Manfaat
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Dalam rezim perencanaan dan perbaikan mutu <strong>PDCA/PDSA</strong>, KAP dan KAK tidak boleh sekadar narasi normatif—keduanya wajib menjawab secara tegas dan terukur <strong>Mengapa (Why), Apa &amp; Output (What), Oleh Siapa (Who), Untuk Siapa &amp; Volume (Whom), Kapan &amp; Frekuensi (When), Dimana (Where), Bagaimana (How), serta Biaya/RAB (How Much)</strong>. Aplikasi ini menyatukan narasi, matriks jadwal, kalkulator RAB, dan instrumen monitoring evaluasi ke dalam satu alur kerja yang otomatis terpaginasi rapi.
+                        </p>
+
+                        <div class="two-col-grid">
+                            <div class="info-box box-blue">
+                                <h3><i class="fa-solid fa-bullseye"></i> Tujuan Utama</h3>
+                                <ul class="doc-list">
+                                    <li>Menyeragamkan sistematika 10 bagian baku KAP &amp; KAK akreditasi Puskesmas (opsi penomoran Huruf Kapital <code>A.</code>, Romawi <code>I.</code>, atau <code>BAB I</code>) beserta halaman depan lengkap (Cover, Lembar Pengesahan, Daftar Isi, Kop Surat, dan Ringkasan Eksekutif PDCA/PDSA).</li>
+                                    <li>Menghilangkan kesalahan hitung RAB serta ketidaksinkronan antara pagu anggaran di tabel RAB, Lembar Pengesahan, dan Ringkasan Eksekutif.</li>
+                                    <li>Menjamin setiap KAP/KAK selalu dilengkapi lampiran wajib <strong>Indikator Keberhasilan &amp; Instrumen Monitoring Evaluasi</strong> agar siklus <em>Check/Study–Act</em> dapat diaudit.</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box box-emerald">
+                                <h3><i class="fa-solid fa-star"></i> Manfaat Praktis</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Kalkulator RAB + Terbilang &amp; Sinkron 1-Klik:</strong> Menghitung otomatis <code>Volume × Frekuensi × Harga Satuan</code>, menjumlahkan Total Anggaran beserta teks <em>Terbilang Rupiah</em>, dan menyinkronkannya langsung ke Ringkasan Eksekutif &amp; Lembar Pengesahan.</li>
+                                    <li><strong>Judul &amp; Tabel Menyatu (Anti-Terpisah Halaman):</strong> Mesin paginasi menyelaraskan orientasi Portrait/Landscape antara judul bagian dan tabelnya (termasuk Gantt Chart 12 Bulan &amp; RAB) serta menjaga judul tidak tertinggal sendirian di halaman sebelumnya.</li>
+                                    <li><strong>Ekstraksi Langsung Excel RAB/RPK &amp; Word oleh AI:</strong> Pengguna dapat mengunggah file Excel (<code>.xlsx/.xls</code>), Word (<code>.docx</code>), PDF, CSV, atau gambar RPK/TOR untuk langsung disusun atau disinkronkan oleh AI Gemini.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. SASARAN PENGGUNA -->
+                <section class="card doc-section" id="bab-3">
+                    <div class="card-header">
+                        <span class="sec-badge">3</span> Sasaran Pengguna
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Seluruh elemen identitas instansi, logo daerah, kop surat, pola nomor dokumen, dan pejabat penandatangan dapat dikustomisasi bebas sehingga aplikasi ini dapat dimanfaatkan oleh:
+                        </p>
+                        <div class="target-grid">
+                            <div class="target-card">
+                                <i class="fa-solid fa-layer-group"></i>
+                                <strong>Penanggung Jawab Klaster ILP (Klaster 1–4 &amp; Lintas Klaster)</strong>
+                                <p>Menyusun KAP tahunan klaster/program (Manajemen, Ibu-Anak-Remaja, Dewasa-Lansia/PTM, P2P-Kesling, dan Lintas Klaster).</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-list-check"></i>
+                                <strong>Pelaksana Program &amp; Pemegang Kegiatan BOK / BLUD</strong>
+                                <p>Menyusun KAK operasional lengkap dengan jadwal rinci dan RAB sebagai dasar pelaksanaan dan pertanggungjawaban kegiatan (SPJ).</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <strong>Tim Mutu, Audit Internal &amp; Tim Perencanaan (PTP)</strong>
+                                <p>Menyusun KAP PMKP, KAK Audit Internal, serta memastikan keterkaitan antara RUK/RPK dengan kerangka acuan dan indikator monev.</p>
+                            </div>
+                            <div class="target-card">
+                                <i class="fa-solid fa-coins"></i>
+                                <strong>Bendahara BOK/BLUD &amp; Kepala Puskesmas</strong>
+                                <p>Memverifikasi kesesuaian volume, frekuensi, harga satuan RAB, sumber dana, serta menandatangani lembar pengesahan dokumen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. KELEBIHAN DAN KEKURANGAN -->
+                <section class="card doc-section" id="bab-4">
+                    <div class="card-header">
+                        <span class="sec-badge">4</span> Kelebihan dan Kekurangan
+                    </div>
+                    <div class="card-body">
+                        <div class="two-col-grid">
+                            <div class="info-box box-emerald">
+                                <h3><i class="fa-solid fa-circle-check"></i> Kelebihan Aplikasi</h3>
+                                <ul class="doc-list">
+                                    <li><strong>4 Preset Lengkap Siap Pakai:</strong> Tersedia 2 preset KAP (<em>Mutu PMKP</em> &amp; <em>Klaster 2 ILP Ibu, Anak &amp; Remaja</em>) dan 2 preset KAK (<em>Audit Internal</em> &amp; <em>Kelas Ibu Hamil</em>) lengkap dengan 5W+1H, 10 bagian, jadwal, RAB, dan lampiran monev.</li>
+                                    <li><strong>Kontrol Tipografi &amp; Tata Letak Lengkap:</strong> Pilihan kertas <strong>A4/F4</strong> (campuran Portrait/Landscape per bagian), font <strong>Arial, Calibri, atau Times New Roman</strong> (10/11/12 pt), spasi baris <strong>1 / 1,15 / 1,5</strong>, 3 gaya penomoran sistematika, serta <strong>Zoom Preview</strong> (Fit Lebar, 75%, 85%, 100%).</li>
+                                    <li><strong>Modul Jadwal Ganda &amp; Kalkulator RAB Cerdas:</strong> Beralih mulus antara <em>Gantt Chart 12 Bulan</em> (centang Jan–Des) dan <em>Jadwal Operasional Detail</em>, serta perhitungan subtotal, total, dan terbilang RAB secara otomatis.</li>
+                                    <li><strong>Sorot Otomatis Sidebar → Preview:</strong> Setiap kolom atau baris tabel yang Anda klik/ubah di sidebar otomatis menggulir dan menyorot bagian terkait pada kertas pratinjau (hilang bersih saat cetak).</li>
+                                    <li><strong>AI Gemini Multimodal + Pembaca Excel &amp; Word + 5 Cakupan Revisi + Undo:</strong> Mampu membaca multi-file (PDF, <code>.docx</code>, <code>.xlsx/.xls</code>, CSV, TXT, gambar hingga total 4 MB), memilih cakupan revisi parsial/penuh, mengunci identitas &amp; sinkronisasi RAB, serta menyediakan tombol <em>Batalkan Hasil AI Terakhir</em>.</li>
+                                    <li><strong>Format CSV Terbuka &amp; Utuh:</strong> Seluruh isi termasuk mask 12 bulan Gantt Chart, komponen angka RAB, tabel dinamis, dan orientasi halaman terekam rapi dalam 1 file <code>.csv</code>.</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box box-amber">
+                                <h3><i class="fa-solid fa-triangle-exclamation"></i> Kekurangan &amp; Catatan Teknis</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Tanpa Ekspor Langsung ke Microsoft Word (<code>.docx</code>):</strong> Keluaran resmi difokuskan pada cetak langsung &amp; <em>Save as PDF</em> agar paginasi campuran Portrait/Landscape, Gantt 12 bulan, dan Daftar Isi tidak bergeser. Pengeditan ulang dilakukan dengan <strong>Upload CSV</strong>.</li>
+                                    <li><strong>Pembacaan Excel/Word di Modal AI Memerlukan Koneksi Internet:</strong> Pustaka client-side <em>SheetJS</em> dan <em>Mammoth</em> dimuat dari CDN (<code>cdn.jsdelivr.net</code>) saat halaman dibuka; jika perangkat sedang offline, pembacaan file <code>.xlsx/.docx</code> tidak tersedia.</li>
+                                    <li><strong>Batas Ukuran &amp; Pemotongan Teks Acuan AI:</strong> Total seluruh file acuan dibatasi maksimal <strong>4 MB</strong>; untuk file Excel/Word/teks yang sangat panjang, ekstraksi dibatasi (18.000 karakter per sheet Excel / 32.000 karakter per file Word/teks) agar muat dalam batas konteks AI.</li>
+                                    <li><strong>Simpan Manual ke Lokal:</strong> Tidak ada penyimpanan otomatis ke server cloud; pastikan selalu mengklik <strong>Simpan CSV</strong> sebelum menutup browser.</li>
+                                    <li><strong>Logo Kustom Tidak Tersimpan di CSV:</strong> Pengguna dari instansi luar yang mengunggah logo kustom perlu mengunggah ulang gambar logo saat memuat kembali draf CSV.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. TAHAPAN PENGGUNAAN APLIKASI SECARA DETAIL -->
+                <section class="card doc-section" id="bab-5">
+                    <div class="card-header">
+                        <span class="sec-badge">5</span> Tahapan Penggunaan Aplikasi Secara Detail
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Ikuti urutan tahapan berikut mulai dari penentuan mode KAP/KAK, pemanfaatan preset atau AI Gemini, pengisian modul jadwal &amp; RAB, pengelolaan library CSV (termasuk integrasi AI mandiri), hingga cetak PDF siap pengesahan.
+                        </p>
+
+                        <!-- TAHAP 1 -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 1</span>
+                                <h3>Mengatur Mode, Tipografi, Kertas &amp; Identitas Instansi</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Buka aplikasi di <a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="inline-link">https://puskesmasjambesari.github.io/generator-kak-puskesmas/</a>.</li>
+                                <li><strong>Pilih Mode Dokumen:</strong> Klik <code>KAP (Program)</code> untuk kerangka acuan program tahunan, atau <code>KAK (Kegiatan)</code> untuk kerangka acuan satu kegiatan operasional.</li>
+                                <li><strong>Atur Bilah Kontrol Atas:</strong> Pilih ukuran kertas (<code>A4</code> / <code>F4</code>), jenis huruf (<code>Arial</code>, <code>Calibri</code>, atau <code>Times New Roman</code>), ukuran huruf (<code>10 / 11 / 12</code> pt), spasi baris (<code>1 / 1,15 / 1,5</code>), dan skala <strong>Zoom</strong> (<code>Fit Lebar</code>, <code>75%</code>, <code>85%</code>, atau default <code>100%</code>).</li>
+                                <li><strong>Lengkapi Identitas Instansi &amp; Pimpinan:</strong> Periksa kartu <em>Identitas Instansi &amp; Pimpinan</em> (logo daerah opsional, Pemda, Dinas, Puskesmas, alamat kop 2 baris, kota penetapan, serta Nama &amp; NIP Kepala Puskesmas).</li>
+                                <li><strong>Muat Preset (Opsional):</strong> Pada panel editor, klik salah satu tombol preset (<em>KAP Mutu PMKP</em>, <em>KAP Klaster 2 ILP</em>, <em>KAK Audit Internal</em>, atau <em>KAK Kelas Ibu Hamil</em>) bila ingin memulai dari contoh baku yang sudah terisi penuh.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 2 -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 2</span>
+                                <h3>Mengisi Identitas Dokumen, Opsi Tata Letak &amp; Ringkasan Eksekutif PDCA/PDSA</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li><strong>Identitas &amp; Penomoran KAP/KAK:</strong> Isi Judul, Klaster/Program Induk, Nomor Dokumen (tabel 4 kolom default <code>400.7/{no}/430.9.3.15/2026</code> atau ketik bebas pada kolom nomor lengkap), Tahun Anggaran, Tanggal Penetapan, Klaster/Unit Pelaksana, Sumber Pembiayaan Utama (BOK/BLUD/APBD), serta Jabatan, Nama, dan NIP Penanggung Jawab (tampil sejajar dengan Kepala Puskesmas pada blok tanda tangan).</li>
+                                <li><strong>Opsi Halaman Depan &amp; Penomoran Sistematika:</strong> Pilih gaya penomoran (<code>A. PENDAHULUAN</code> standar Kemenkes, <code>I. PENDAHULUAN</code>, atau <code>BAB I PENDAHULUAN</code>). Secara default seluruh centang aktif (<em>Cover, Kop Surat di awal naskah, Lembar Pengesahan, Daftar Isi, Ringkasan Eksekutif, TTD Akhir Naskah, Footer</em>) kecuali <em>Pindah Halaman Otomatis Antar Bagian</em>.</li>
+                                <li><strong>Ringkasan Eksekutif PDCA/PDSA (8 Unsur):</strong> Isi poin 1 s.d. 8 (<em>Why, What &amp; Output, Who, Whom, When, Where, How, Budget</em>). Section ini otomatis tampil di bawah Kop Surat pada halaman tersendiri sebelum bagian <em>PENDAHULUAN</em>. Untuk poin 8 (Biaya), Anda cukup klik tombol <strong>Sinkron dari RAB</strong> setelah mengisi kalkulator RAB.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 3 -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 3</span>
+                                <h3>Mengedit 10 Sistematika Bagian, Sub-Bagian &amp; Tabel Dinamis</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Setiap Bagian utama (A–J) memiliki pengaturan orientasi <strong>Portrait / Landscape</strong>, tombol geser urutan (atas/bawah), kolom narasi (mendukung daftar <code>1. </code>, <code>a. </code>, <code>- </code> maupun tabel pipa <code>| col1 | col2 |</code>), tombol <strong>+ Tambah Tabel</strong>, dan tombol <strong>+ Tambah Sub-Bagian</strong>.</li>
+                                <li><strong>Pengaturan Slot Modul Otomatis:</strong> Pada dropdown <em>Sisipan Modul Otomatis</em>, Bagian <strong>Jadwal Pelaksanaan</strong> berstatus <code>Sisipkan Matriks Jadwal</code> dan Bagian <strong>Pembiayaan/RAB</strong> berstatus <code>Sisipkan Tabel RAB</code>. Mengubah orientasi pada bagian slot ini otomatis menyelaraskan orientasi tabel modulnya agar selalu menyatu pada halaman yang sama.</li>
+                                <li>Setiap Anda mengklik atau mengetik pada bagian mana pun di sidebar, area preview di kanan otomatis bergulir dan memberi sorotan biru sementara tepat pada elemen yang sedang diedit.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 4 -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill">Tahap 4</span>
+                                <h3>Mengisi Modul Matriks Jadwal, Kalkulator RAB Otomatis &amp; Lampiran Monev</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li><strong>Modul Matriks Jadwal Pelaksanaan:</strong>
+                                    <ul>
+                                        <li>Pilih tipe <code>Gantt Chart 12 Bulan (Jan–Des)</code> untuk <strong>KAP</strong> — cukup centang bulan pelaksanaan (<code>Jan</code> s.d. <code>Des</code>) pada grid 12 bulan untuk menghasilkan arsiran kolom aktif bertanda <code>v</code>.</li>
+                                        <li>Pilih tipe <code>Jadwal Operasional Detail</code> untuk <strong>KAK</strong> — isi kolom <em>Hari, Tanggal &amp; Jam</em>, lokasi, sasaran, pelaksana, dan output per sesi kegiatan.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Modul Rencana Anggaran Biaya (RAB) Otomatis:</strong>
+                                    <ul>
+                                        <li>Klik <strong>+ Tambah Komponen Biaya RAB</strong> lalu isi <em>Uraian Belanja</em>, <em>Volume</em>, <em>Satuan</em>, <em>Frekuensi</em>, <em>Satuan Frekuensi</em>, <em>Harga Satuan (Rp)</em>, dan <em>Sumber Dana</em> (BOK/BLUD).</li>
+                                        <li>Subtotal baris, <strong>TOTAL ANGGARAN BIAYA</strong>, serta baris <strong>Terbilang Rupiah</strong> dihitung otomatis dan ikut memperbarui pagu pada Lembar Pengesahan. Klik <strong>Sinkron dari RAB</strong> di bagian Ringkasan Eksekutif agar angka pagu konsisten 100%.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Multi-Lampiran (Wajib Indikator Keberhasilan &amp; Monev):</strong> Secara default telah tersedia <em>Lampiran Indikator Keberhasilan &amp; Instrumen Monitoring Evaluasi</em> (orientasi Landscape) beserta tabel matriks indikator yang dapat diubah atau ditambah lampiran baru sesuai kebutuhan akreditasi.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 5: AI GEMINI ASSISTANT -->
+                        <div class="step-block highlight-ai-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-purple">Tahap 5</span>
+                                <h3>Menggunakan AI Gemini Assistant (Buat Baru, Revisi Parsial/Penuh &amp; Ekstrak Excel/Word)</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Klik tombol ungu <strong>AI Gemini</strong> di bilah atas (sebelah tombol <em>Cetak / PDF</em>).</li>
+                                <li><strong>Pilih Mode Aksi AI:</strong>
+                                    <ul>
+                                        <li><strong>Buat KAP / KAK Baru:</strong> Menyusun seluruh struktur dokumen secara utuh (Judul, 8 poin Ringkasan 5W+1H, 10 Bagian baku, Jadwal Gantt/Detail, komponen RAB bernilai numerik, dan Lampiran Indikator Monev).</li>
+                                        <li><strong>Revisi Dokumen Aktif:</strong> Menyempurnakan dokumen yang sedang tampil. Tersedia <strong>5 pilihan Cakupan Revisi</strong>: (1) <em>Otomatis sesuai narasi</em>, (2) <em>Revisi menyeluruh</em>, (3) <em>Hanya Ringkasan, Pendahuluan, Latar Belakang &amp; Tujuan</em>, (4) <em>Hanya Kegiatan Pokok, Cara Pelaksanaan, Jadwal &amp; RAB</em>, dan (5) <em>Hanya Evaluasi, Pelaporan &amp; Lampiran Monev</em>.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Unggah Multi-File Acuan (Opsional — Maks. Total 4 MB):</strong> Seret atau klik dropzone untuk melampirkan berkas RPK, RAB/TOR Excel (<code>.xlsx/.xls</code>), Word (<code>.docx</code>), PDF, CSV, TXT/MD/JSON, atau foto/gambar (<code>JPG/PNG/WEBP</code>). File Excel &amp; Word diekstrak secara otomatis di browser sebelum diproses Gemini. Gunakan tombol <strong>Reset File</strong> untuk mengosongkan lampiran.</li>
+                                <li><strong>Tulis Narasi / Gunakan Chip Cepat &amp; Centang Pengaman:</strong> Isi instruksi spesifik atau klik salah satu <em>Quick Prompt</em>. Pertahankan centang pengaman: <em>Pertahankan Identitas Instansi/Kapus/PJ</em> dan <em>Otomatis sinkronkan Total RAB ke Ringkasan Eksekutif</em>.</li>
+                                <li><strong>Proses &amp; Undo 1-Klik:</strong> Klik <strong>Proses dengan Gemini AI</strong>. Setelah diterapkan ke editor dan preview, bila hasilnya kurang sesuai, klik tombol <strong>Batalkan Hasil AI Terakhir</strong> di pojok kiri bawah modal untuk mengembalikan dokumen persis ke kondisi semula.</li>
+                            </ol>
+                        </div>
+
+                        <!-- TAHAP 6: CSV LIBRARY & INTEGRASI AI MANDIRI -->
+                        <div class="step-block highlight-teal-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-teal">Tahap 6</span>
+                                <h3>Fungsi CSV sebagai Library KAP/KAK &amp; Integrasi Mandiri dengan AI Pengguna</h3>
+                            </div>
+                            <p class="doc-sublead">
+                                Seluruh komponen KAP/KAK—termasuk pengaturan tipografi/zoom, 8 poin Ringkasan PDCA, seluruh Bagian/Sub-Bagian &amp; tabelnya, <em>mask</em> 12 bulan Gantt Chart, rincian angka RAB, hingga Multi-Lampiran—tersimpan utuh di dalam berkas <code>.csv</code> terbuka (kompatibel lintas versi v1.0–v1.2).
+                            </p>
+
+                            <div class="sub-feature-box">
+                                <h4><i class="fa-solid fa-folder-tree"></i> A. Membangun Library / Pustaka KAP &amp; KAK Tahunan Berbasis CSV</h4>
+                                <ol class="doc-ol">
+                                    <li>Klik <strong>Simpan CSV</strong> setelah menyusun dokumen. File terunduh otomatis bernama <code>KAP - [Judul].csv</code> atau <code>KAK - [Judul].csv</code> (encoding UTF-8 BOM).</li>
+                                    <li>Kelompokkan file CSV di folder komputer/Google Drive berdasarkan struktur 5 Klaster ILP dan Tahun Anggaran (contoh: <code>2026/Klaster_1_Manajemen/</code>, <code>2026/Klaster_2_Ibu_Anak/</code>, dst.).</li>
+                                    <li>Untuk penyusunan Tahun Anggaran berikutnya atau revisi RPK Perubahan, cukup klik <strong>Upload CSV</strong> dari library, perbarui target/jadwal/RAB, lalu simpan ulang CSV dan cetak PDF baru.</li>
+                                </ol>
+                            </div>
+
+                            <div class="sub-feature-box">
+                                <h4><i class="fa-solid fa-robot"></i> B. Integrasi Mandiri dengan AI Eksternal Milik Pengguna (ChatGPT / Gemini / Claude)</h4>
+                                <p class="doc-sublead" style="margin-bottom:8px;">
+                                    Bila Anda ingin membuat puluhan KAK sekaligus dari satu file Excel RPK menggunakan akun AI pribadi Anda sendiri (ChatGPT Plus, Gemini Pro, Claude, dsb.), gunakan alur integrasi CSV mandiri berikut:
+                                </p>
+                                <ol class="doc-ol">
+                                    <li>Klik <strong>Simpan CSV</strong> pada mode KAP atau KAK untuk memperoleh 1 file template struktur skema.</li>
+                                    <li>Unggah file CSV contoh tersebut bersama file RPK/RAB Excel Anda ke aplikasi AI pribadi, lalu masukkan contoh prompt berikut:
+                                        <div class="code-prompt-box">
+                                            "Pelajari struktur kolom CSV KAP &amp; KAK Builder Pro v1.2 terlampir (TIPE, F1–F9 dengan baris META, KA_META, KA_RINGKASAN, KA_SEC, KA_SEC_TBL_HEAD/ROW, KA_SUB, KA_JADWAL_META/ROW dengan mask 12 digit 1/0 di F7, KA_RAB_META/ROW dengan angka murni tanpa Rp di F2/F4/F6, serta KA_LAMP). Pertahankan persis semua kode TIPE tersebut, lalu buat file CSV lengkap untuk KAK [Sebutkan Nama Kegiatan] berdasarkan data RPK/RAB yang saya lampirkan. Keluarkan dalam format CSV UTF-8 valid siap simpan."
+                                        </div>
+                                    </li>
+                                    <li>Simpan output CSV dari AI pribadi Anda dengan ekstensi <code>.csv</code> (UTF-8), lalu muat melalui tombol <strong>Upload CSV</strong> di KAP &amp; KAK Generator. Seluruh cover, Daftar Isi, Gantt Chart, perhitungan RAB otomatis + Terbilang, dan Lampiran Monev akan langsung tersusun rapi siap cetak.</li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <!-- TAHAP 7: CETAK / EKSPOR PDF -->
+                        <div class="step-block">
+                            <div class="step-block-head">
+                                <span class="step-pill pill-bg-emerald">Tahap 7</span>
+                                <h3>Pratinjau Akhir &amp; Cetak / Ekspor PDF Presisi</h3>
+                            </div>
+                            <ol class="doc-ol">
+                                <li>Tinjau seluruh halaman pratinjau (termasuk penomoran halaman Daftar Isi, arsiran Gantt Chart 12 Bulan, perhitungan total &amp; terbilang RAB, serta blok tanda tangan sejajar).</li>
+                                <li>Klik tombol hijau <strong>Cetak / PDF</strong>. Seluruh sorotan fokus dan skala zoom layar otomatis dinonaktifkan saat cetak agar ukuran kertas dan margin (<code>16mm / 20mm / 16mm / 25mm</code>) tercetak presisi 1:1.</li>
+                                <li>Pada dialog cetak Google Chrome / Microsoft Edge, pilih <strong>Save as PDF</strong>, atur <strong>Margins: None</strong>, <strong>Scale: Default / 100%</strong>, dan pastikan <strong>Background graphics</strong> dicentang agar arsiran bulan aktif pada Gantt Chart (<code>#cbd5e1</code>) serta header tabel (<code>#eeeeee</code>) tampil jelas.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. BATASAN PENGGUNAAN -->
+                <section class="card doc-section" id="bab-6">
+                    <div class="card-header">
+                        <span class="sec-badge">6</span> Batasan Penggunaan
+                    </div>
+                    <div class="card-body">
+                        <ul class="doc-list">
+                            <li><strong>Batas Ukuran &amp; Pemotongan File Acuan AI:</strong> Total seluruh berkas acuan yang diunggah ke AI Gemini dibatasi maksimal <strong>4 MB</strong>. Ekstraksi teks dari Excel dibatasi hingga <strong>18.000 karakter per sheet</strong>, dan dari Word/CSV/TXT hingga <strong>32.000 karakter per berkas</strong> agar permintaan tetap stabil dan respons JSON tidak terpotong.</li>
+                            <li><strong>Format File Word &amp; Excel yang Didukung:</strong> Mendukung <code>.xlsx</code>, <code>.xls</code>, dan <code>.docx</code> (memerlukan koneksi internet saat memuat halaman untuk pustaka SheetJS &amp; Mammoth). Format lama Microsoft Word <code>.doc</code> (97–2003) tidak didukung langsung—simpan ulang ke <code>.docx</code> atau <code>.pdf</code> terlebih dahulu.</li>
+                            <li><strong>Slot Tunggal Modul Jadwal &amp; RAB:</strong> Dalam satu dokumen KAP/KAK hanya diperbolehkan 1 bagian berslot <code>Sisipkan Matriks Jadwal</code> dan 1 bagian berslot <code>Sisipkan Tabel RAB</code> (mengubah bagian lain ke slot tersebut otomatis mengembalikan bagian sebelumnya ke <em>Bagian Normal</em>).</li>
+                            <li><strong>Aturan Input Angka RAB:</strong> Kolom <em>Volume</em>, <em>Frekuensi</em>, dan <em>Harga Satuan</em> hanya menerima angka numerik murni; baris <em>Total Anggaran</em> dan <em>Terbilang</em> dihitung otomatis oleh sistem dan tidak perlu ditambahkan sebagai baris komponen manual.</li>
+                            <li><strong>Logo Kustom di Luar CSV:</strong> Gambar logo daerah kustom yang diunggah dari perangkat lokal tidak dimasukkan ke dalam berkas CSV.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- 7. KEAMANAN APLIKASI -->
+                <section class="card doc-section" id="bab-7">
+                    <div class="card-header">
+                        <span class="sec-badge">7</span> Keamanan Aplikasi
+                    </div>
+                    <div class="card-body">
+                        <div class="security-grid">
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                                <div>
+                                    <strong>Pemrosesan Lokal 100% Client-Side</strong>
+                                    <p>Seluruh penyusunan teks, kalkulasi RAB, ekstraksi file Excel (<em>SheetJS</em>) &amp; Word (<em>Mammoth</em>), paginasi halaman, ekspor/impor CSV, hingga cetak PDF berlangsung langsung di memori browser perangkat Anda.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-key"></i></span>
+                                <div>
+                                    <strong>Proxy Cloudflare Workers &amp; Secret API Key</strong>
+                                    <p>API Key Google Gemini tersimpan aman di sisi server Cloudflare Workers (tidak pernah terekspos pada kode klien). Komunikasi terenkripsi <strong>HTTPS</strong> dengan validasi token aplikasi (<code>X-App-Token</code>) serta pembatasan <em>CORS / Origin</em>.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                                <div>
+                                    <strong>Sanitasi Konten &amp; Normalisasi Data</strong>
+                                    <p>Seluruh teks masukan formulir, berkas CSV, maupun hasil JSON AI disanitasi melalui <code>escapeHtml</code> serta divalidasi tipe datanya (termasuk normalisasi angka RAB dan array 12 bulan Gantt) sebelum dirender.</p>
+                                </div>
+                            </div>
+                            <div class="security-item">
+                                <span class="sec-icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+                                <div>
+                                    <strong>Pengaman Identitas &amp; Snapshot Undo</strong>
+                                    <p>Sebelum AI menerapkan perubahan, aplikasi menyimpan <em>snapshot</em> utuh kondisi sebelumnya untuk fitur <strong>Batalkan Hasil AI Terakhir</strong> dan menyediakan kunci pengaman agar identitas instansi/pimpinan tidak tertimpa.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 8. DISCLAIMER -->
+                <section class="card doc-section" id="bab-8">
+                    <div class="card-header">
+                        <span class="sec-badge badge-danger">8</span> Disclaimer (Sanggahan &amp; Tanggung Jawab Profesional)
+                    </div>
+                    <div class="card-body">
+                        <div class="disclaimer-box">
+                            <div class="disclaimer-title">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                                <strong>PERHATIAN PENTING: JANGAN TERPAKU HANYA PADA HASIL AI</strong>
+                            </div>
+                            <ul class="doc-list">
+                                <li><strong>AI Hanyalah Asisten Penyusun Draf:</strong> Fitur AI Gemini (maupun AI eksternal lewat integrasi CSV) bertujuan mempercepat penyusunan kerangka naskah, rincian kegiatan, dan ekstraksi draf awal. Keluaran AI <strong>bukan dokumen perencanaan atau anggaran final yang otomatis benar</strong>.</li>
+                                <li><strong>Wajib Verifikasi Angka Sasaran, Target &amp; Standar Biaya (SBU):</strong> AI dapat mengestimasi angka sasaran, jumlah desa, frekuensi kegiatan, atau harga satuan RAB yang belum sesuai dengan <strong>Standar Biaya Umum (SBU) Kabupaten/Kota</strong>, pagu riil <strong>DPA BOK/BLUD</strong>, serta data capaian <strong>PKP/SPM</strong> aktual Puskesmas Anda.</li>
+                                <li><strong>Wajib Validasi Berjenjang Sebelum Pengesahan:</strong> Seluruh isi KAP dan KAK wajib diperiksa ulang kesesuaiannya dengan RPK berjalan oleh <strong>Penanggung Jawab Klaster/Program, Tim Mutu, Bendahara BOK/BLUD, dan disahkan oleh Kepala Puskesmas</strong> sebelum dijadikan dasar pelaksanaan dan SPJ kegiatan.</li>
+                                <li><strong>Tanggung Jawab Penggunaan:</strong> Aplikasi disediakan sebagaimana adanya (<em>as is</em>). Segala keabsahan perencanaan, ketepatan realisasi anggaran, pertanggungjawaban keuangan, dan hasil penilaian survei akreditasi sepenuhnya menjadi tanggung jawab pengguna dan instansi penerbit dokumen.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 9. FAQ & KONTAK BANTUAN -->
+                <section class="card doc-section" id="bab-9">
+                    <div class="card-header">
+                        <span class="sec-badge">9</span> FAQ (Pertanyaan yang Sering Diajukan) &amp; Kontak Bantuan
+                    </div>
+                    <div class="card-body">
+                        <div class="faq-list">
+                            <details class="faq-item" open>
+                                <summary>1. Apa perbedaan utama antara mode KAP dan mode KAK di aplikasi ini?</summary>
+                                <p><strong>KAP (Kerangka Acuan Program)</strong> disusun pada level makro satu program/klaster selama 1 tahun anggaran penuh (memakai <em>Gantt Chart 12 Bulan</em> dan indikator target program). Sementara <strong>KAK (Kerangka Acuan Kegiatan)</strong> merupakan turunan operasional untuk satu kegiatan spesifik dari RPK/KAP (memakai <em>Jadwal Operasional Detail</em> per hari/tanggal/jam/tempat dan indikator target keberhasilan kegiatan).</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>2. Mengapa saat saya mengubah angka di Kalkulator RAB, teks biaya di Ringkasan Eksekutif belum berubah otomatis?</summary>
+                                <p>Agar narasi kustom yang sudah Anda ketik di Ringkasan Eksekutif tidak tertimpa saat Anda sedang mencoba-coba angka RAB, pembaruan dilakukan dengan menekan tombol <strong>Sinkron dari RAB</strong> tepat di atas kolom <em>8. Berapa Biaya &amp; Sumber Dana</em>. (Khusus setelah proses AI Gemini, sinkronisasi berjalan otomatis bila opsi <em>Otomatis sinkronkan Total RAB</em> dicentang).</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>3. Mengapa arsiran bulan aktif (abu-abu) pada Gantt Chart 12 Bulan tidak muncul di hasil PDF?</summary>
+                                <p>Pada jendela dialog cetak Google Chrome / Microsoft Edge, buka <strong>More settings</strong> lalu pastikan opsi <strong>Background graphics</strong> dalam keadaan tercentang, <strong>Margins</strong> diatur <code>None</code>, dan <strong>Scale</strong> di <code>100%</code>.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>4. Mengapa Judul Bagian Jadwal atau RAB ikut berpindah ke halaman Landscape secara otomatis?</summary>
+                                <p>Fitur ini sengaja dirancang agar judul bagian dan tabel matriksnya (Gantt 12 Bulan / RAB) <strong>selalu menyatu di halaman yang sama</strong> dan tidak terpisah orientasi. Jika Anda ingin keduanya menjadi Portrait, cukup ubah dropdown orientasi pada Bagian terkait atau pada Modul Jadwal/RAB ke <code>Portrait</code>.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>5. Bagaimana cara mengunggah file RAB Excel (.xlsx) agar langsung menjadi tabel RAB di KAK?</summary>
+                                <p>Klik tombol <strong>AI Gemini</strong> → pilih <em>Buat KAP/KAK Baru</em> atau <em>Revisi Dokumen Aktif</em> (cakupan <em>Hanya Kegiatan Pokok, Jadwal &amp; RAB</em>) → seret file Excel RAB Anda ke dropzone (maks. 4 MB) → klik <em>Chip Cepat</em> <strong>Sesuaikan RAB &amp; Jadwal dgn File Acuan</strong> → klik <strong>Proses dengan Gemini AI</strong>. Pastikan memeriksa kembali setiap angka volume dan harga satuan setelah selesai.</p>
+                            </details>
+
+                            <details class="faq-item">
+                                <summary>6. Apakah saya bisa menghilangkan Halaman Cover atau Ringkasan Eksekutif jika ingin format KAK yang lebih ringkas?</summary>
+                                <p>Bisa. Pada blok <strong>Opsi Tata Letak, Halaman Depan &amp; Sistematika</strong> di sidebar kiri, hapus centang pada <em>Tampilkan Halaman Cover Resmi</em>, <em>Lembar Pengesahan Terpisah</em>, <em>Daftar Isi</em>, atau <em>Ringkasan Eksekutif</em> sesuai kebutuhan format instansi Anda. Jika Cover dimatikan, judul dan strip metadata tetap otomatis tampil rapi di bawah Kop Surat.</p>
+                            </details>
+                        </div>
+
+                        <!-- KOTAK KONTAK RESMI -->
+                        <div class="contact-banner">
+                            <div>
+                                <h3><i class="fa-solid fa-comments"></i> Masih Ada Pertanyaan atau Kendala Teknis?</h3>
+                                <p>Hubungi pengembang secara langsung untuk pertanyaan seputar penggunaan KAP &amp; KAK Generator, integrasi pustaka CSV, kendala teknis, atau masukan pengembangan fitur:</p>
+                            </div>
+                            <div class="contact-actions">
+                                <a href="https://wa.me/6288809999079" target="_blank" rel="noopener noreferrer" class="btn btn-success-solid">
+                                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Anwar Hidayat (088809999079)
+                                </a>
+                                <a href="mailto:sip.puskesmas.jambesari@gmail.com" class="btn btn-outline">
+                                    <i class="fa-solid fa-envelope"></i> sip.puskesmas.jambesari@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 10. PRIVACY POLICY -->
+                <section class="card doc-section" id="bab-10">
+                    <div class="card-header">
+                        <span class="sec-badge">10</span> Privacy Policy (Kebijakan Privasi)
+                    </div>
+                    <div class="card-body">
+                        <p class="doc-lead">
+                            Kebijakan privasi ini menjelaskan perlakuan data pada aplikasi <strong>KAP &amp; KAK Akreditasi Puskesmas Builder Pro v1.2</strong>.
+                        </p>
+                        <ol class="doc-ol">
+                            <li><strong>Tanpa Registrasi Akun &amp; Tanpa Pelacak Iklan:</strong> Aplikasi bebas login, tidak menyimpan akun pengguna pada server basis data, dan tidak menanamkan cookie pelacak iklan pihak ketiga.</li>
+                            <li><strong>Pemrosesan Lokal untuk Fitur Inti:</strong> Seluruh pengetikan naskah, kalkulasi RAB, pemuatan/penyimpanan CSV, pembacaan file Excel/Word ke teks (melalui SheetJS/Mammoth), serta ekspor PDF berjalan <strong>100% di dalam browser perangkat Anda</strong>.</li>
+                            <li><strong>Pemrosesan Data pada Fitur AI Gemini (Opsional):</strong> Data hanya dikirim keluar perangkat apabila Anda menekan tombol <strong>Proses dengan Gemini AI</strong>. Data yang dikirim meliputi teks instruksi, nama instansi, draf KAP/KAK aktif (pada mode revisi), serta hasil ekstraksi/lampiran berkas acuan Anda melalui proxy Cloudflare Workers menuju Google Gemini API semata-mata untuk membentuk keluaran JSON terstruktur, dan <strong>tidak disimpan di database permanen aplikasi</strong>.</li>
+                            <li><strong>Perlindungan Data Pribadi Pasien &amp; Pegawai (UU PDP):</strong> Pengguna <strong>dilarang mengunggah berkas Excel/Word/PDF/gambar yang memuat data pribadi pasien yang dapat diidentifikasi</strong> (Nama Pasien, NIK, nomor rekam medis, alamat, foto medis) maupun data pribadi sensitif lain (seperti nomor rekening pribadi) ke dalam fitur AI Gemini. Gunakan hanya data agregat PKP, matriks RPK, dan rincian anggaran anonim.</li>
+                            <li><strong>Pembaruan Kebijakan:</strong> Setiap perubahan kebijakan privasi akan diperbarui secara transparan melalui halaman dokumentasi ini.</li>
+                        </ol>
+                    </div>
+                </section>
+
+                <!-- 11. LAIN-LAIN YANG RELEVAN -->
+                <section class="card doc-section" id="bab-11">
+                    <div class="card-header">
+                        <span class="sec-badge">11</span> Referensi Teknis, Skema CSV &amp; Informasi Lain-Lain
+                    </div>
+                    <div class="card-body">
+
+                        <!-- A. PERBANDINGAN KAP VS KAK -->
+                        <h3 class="doc-h3"><i class="fa-solid fa-table-columns"></i> A. Perbandingan Mode KAP vs. Mode KAK</h3>
+                        <div class="table-scroll">
+                            <table class="doc-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 24%;">Komponen</th>
+                                        <th style="width: 38%;">KAP (Kerangka Acuan Program)</th>
+                                        <th style="width: 38%;">KAK (Kerangka Acuan Kegiatan)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Lingkup Perencanaan</strong></td>
+                                        <td>Makro satu program / klaster selama 1 Tahun Anggaran penuh.</td>
+                                        <td>Operasional satu kegiatan spesifik turunan dari RPK / KAP induk.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Preset Bawaan</strong></td>
+                                        <td>KAP Mutu (PMKP) &amp; KAP Klaster 2 ILP (Ibu, Anak &amp; Remaja).</td>
+                                        <td>KAK Audit Internal &amp; KAK ILP Kelas Ibu Hamil.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Tipe Matriks Jadwal Default</strong></td>
+                                        <td><strong>Gantt Chart 12 Bulan</strong> (Jan–Des dengan arsiran aktif <code>v</code>).</td>
+                                        <td><strong>Jadwal Operasional Detail</strong> (Hari, Tanggal, Jam, Lokasi, Output).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Lampiran Wajib Default</strong></td>
+                                        <td>Indikator Keberhasilan <em>Program</em> &amp; Instrumen Monev (Landscape).</td>
+                                        <td>Indikator Keberhasilan <em>Kegiatan</em> &amp; Instrumen Monev (Landscape).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Nama File Ekspor CSV</strong></td>
+                                        <td><code>KAP - [Judul Program].csv</code></td>
+                                        <td><code>KAK - [Judul Kegiatan].csv</code></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- B. STRUKTUR SKEMA CSV -->
+                        <h3 class="doc-h3" style="margin-top: 1.2rem;"><i class="fa-solid fa-table"></i> B. Struktur Skema File CSV v1.2 (Untuk Library &amp; AI Mandiri)</h3>
+                        <p class="doc-sublead" style="margin-bottom: 8px;">
+                            Baris pertama CSV berisi header <code>TIPE,F1,F2,F3,F4,F5,F6,F7,F8,F9</code> diikuti record berikut:
+                        </p>
+                        <div class="table-scroll">
+                            <table class="doc-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 25%;">Nilai Kolom <code>TIPE</code></th>
+                                        <th>Pemetaan Kolom <code>F1</code> sampai <code>F9</code></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>META</code></td>
+                                        <td>Pengaturan global: <code>docMode</code> (<code>kap|kak</code>), <code>paperSize</code>, <code>fontFamily</code> (<code>arial|calibri|times</code>), <code>fontSize</code>, <code>lineSpacing</code>, <code>previewZoom</code>, dan identitas instansi/Kapus.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>KA_META</code> &amp; <code>KA_RINGKASAN</code></td>
+                                        <td>Identitas KAP/KAK, nomor, opsi tata letak (<code>showCover</code>, <code>showKop</code>, <code>showRingkasan</code>, dll.), serta 8 kunci Ringkasan Eksekutif PDCA/PDSA (<code>why, whatOutput, who, whom, when, where, how, budget</code>).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>KA_SEC</code>, <code>KA_SUB</code> &amp; <code>*_TBL_*</code></td>
+                                        <td><code>KA_SEC</code> (<code>F1</code>=idx, <code>F2</code>=judul, <code>F3</code>=intro, <code>F4</code>=orientasi, <code>F5</code>=role <code>normal|jadwal|rab</code>); <code>KA_SUB</code> (<code>F1</code>=idxSec, <code>F2</code>=idxSub, <code>F3</code>=judul, <code>F4</code>=isi, <code>F5</code>=orientasi); diikuti <code>KA_SEC_TBL_HEAD/ROW</code> dan <code>KA_SUB_TBL_HEAD/ROW</code>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>KA_JADWAL_META</code> &amp; <code>KA_JADWAL_ROW</code></td>
+                                        <td><code>META</code> (<code>F1</code>=enabled, <code>F2</code>=<code>gantt12|detail</code>, <code>F3</code>=orientasi, <code>F4</code>=judul); <code>ROW</code> (<code>F1</code>=kegiatan, <code>F2</code>=sasaran, <code>F3</code>=pelaksana, <code>F4</code>=lokasi, <code>F5</code>=frekuensi, <code>F6</code>=tanggalWaktu, <code>F7</code>=mask 12 bulan mis. <code>111111111111</code>, <code>F8</code>=output).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>KA_RAB_META</code> &amp; <code>KA_RAB_ROW</code></td>
+                                        <td><code>META</code> (<code>F1</code>=enabled, <code>F2</code>=orientasi, <code>F3</code>=judul, <code>F4</code>=catatan); <code>ROW</code> (<code>F1</code>=uraian, <code>F2</code>=volume numerik, <code>F3</code>=satuan, <code>F4</code>=frekuensi numerik, <code>F5</code>=satuanFrek, <code>F6</code>=hargaSatuan numerik, <code>F7</code>=sumberDana).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>KA_LAMP</code> &amp; <code>KA_LAMP_TBL_*</code></td>
+                                        <td>Multi-Lampiran: <code>F1</code>=idx, <code>F2</code>=judul, <code>F3</code>=intro, <code>F4</code>=outro, <code>F5</code>=orientasi, diikuti header dan baris tabel lampiran.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- C. REKOMENDASI PERANGKAT & PEMBARUAN v1.2 -->
+                        <h3 class="doc-h3" style="margin-top: 1.2rem;"><i class="fa-solid fa-code-branch"></i> C. Rekomendasi Perangkat &amp; Ringkasan Fitur v1.2</h3>
+                        <div class="two-col-grid">
+                            <div class="info-box box-neutral">
+                                <h3><i class="fa-solid fa-display"></i> Rekomendasi Lingkungan Kerja</h3>
+                                <ul class="doc-list">
+                                    <li><strong>Browser:</strong> Google Chrome atau Microsoft Edge versi terbaru untuk dukungan cetak PDF campuran Portrait/Landscape (<code>@page</code>) dan pembacaan Excel/Word.</li>
+                                    <li><strong>Font Sistem:</strong> Arial, Calibri, dan Times New Roman (standar Windows) untuk presisi paginasi 1:1.</li>
+                                    <li><strong>Layar &amp; Navigasi:</strong> Pada layar laptop kecil, gunakan tombol <strong>Zoom: Fit Lebar</strong> atau <strong>85%</strong> untuk meninjau tabel Gantt 12 Bulan secara utuh.</li>
+                                </ul>
+                            </div>
+                            <div class="info-box box-neutral">
+                                <h3><i class="fa-solid fa-clock-rotate-left"></i> Ringkasan Fitur Utama v1.2</h3>
+                                <ul class="doc-list">
+                                    <li>Ringkasan Eksekutif PDCA/PDSA sebagai section terpisah di bawah Kop Surat sebelum Pendahuluan.</li>
+                                    <li>Penyatuan otomatis orientasi judul Bagian &amp; tabelnya (anti-terpisah halaman).</li>
+                                    <li>Zoom Preview (Fit Lebar, 75%, 85%, 100%) + perbaikan scroll Landscape anti-terpotong + auto-highlight sidebar.</li>
+                                    <li>AI Gemini Assistant via Cloudflare Workers dengan upload multi-file (Excel, Word, PDF, CSV, Gambar), 5 cakupan revisi, dan Undo 1-klik.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- TOMBOL NAVIGASI BAWAH -->
+                        <div class="doc-bottom-nav">
+                            <a href="https://puskesmasjambesari.github.io/home/" class="btn btn-outline">
+                                <i class="fa-solid fa-arrow-left"></i> Kembali ke Portal Home
+                            </a>
+                            <a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="flex:0 0 auto;">
+                                <i class="fa-solid fa-rocket"></i> Mulai Gunakan KAP &amp; KAK Generator
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER INSTANSI -->
+    <footer class="portal-footer">
+        <div class="portal-footer-inner">
+            <div class="footer-left">
+                <strong>UPTD Puskesmas Jambesari — Dinas Kesehatan Kabupaten Bondowoso</strong>
+                <span>Dokumentasi Resmi KAP &amp; KAK Generator (Builder Pro v1.2) • Kontak: 088809999079 / sip.puskesmas.jambesari@gmail.com</span>
+            </div>
+            <div class="footer-right">
+                <a href="https://puskesmasjambesari.github.io/home/" class="inline-link" style="font-size:0.75rem; font-weight:600;">
+                    <i class="fa-solid fa-house"></i> Portal Home
+                </a>
+                <span class="footer-credit">Dikembangkan oleh <strong>Anwar Hidayat</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const sections = document.querySelectorAll('.doc-section');
+        const tocLinks = document.querySelectorAll('.toc-link');
+
+        function updateActiveToc() {
+            let currentId = 'bab-1';
+            sections.forEach(sec => {
+                const rect = sec.getBoundingClientRect();
+                if (rect.top <= 130) {
+                    currentId = sec.id;
+                }
+            });
+            tocLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveToc, { passive: true });
+        window.addEventListener('DOMContentLoaded', updateActiveToc);
+    </script>
+</body>
+</html>
