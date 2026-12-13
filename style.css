@@ -1547,3 +1547,134 @@ code {
         flex: 1 1 100%;
     }
 }
+
+/* ============================================================ */
+/* TAMBAHAN v1.2: 6 MODUL (JDIH v3.2, SIMUTU BETA & SOP 4.16)   */
+/* ============================================================ */
+.workflow-strip.workflow-6 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+}
+
+.workflow-strip.workflow-6 .workflow-step {
+    border: 1px solid #f1f5f9;
+    background: #f8fafc;
+    padding: 8px 10px;
+}
+
+.workflow-strip.workflow-6 .workflow-step:hover {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.workflow-strip.workflow-6 .workflow-step-beta {
+    background: #fffbeb;
+    border-color: #fde68a;
+}
+
+.workflow-strip.workflow-6 .workflow-step-beta:hover {
+    background: #fef3c7;
+    border-color: #f59e0b;
+}
+
+.step-sky { background: #0284c7; }
+.step-amber { background: #d97706; }
+
+.accent-sky { border-top-color: #0284c7 !important; }
+.accent-amber { border-top-color: #d97706 !important; }
+
+.icon-sky { background: #e0f2fe; color: #0284c7; border: 1px solid #7dd3fc; }
+.icon-amber { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
+
+.header-pills {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.pill-sky { background: #e0f2fe; color: #0369a1; border: 1px solid #7dd3fc; }
+.pill-live { background: #dcfce7; color: #166534; border: 1px solid #86efac; gap: 4px; }
+.pill-update { background: #eef2ff; color: #4338ca; border: 1px solid #c7d2fe; gap: 4px; }
+.pill-beta { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; gap: 4px; }
+
+.app-card-beta {
+    background: linear-gradient(180deg, #fffdf7 0%, #ffffff 36%);
+}
+
+.beta-notice-inline {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: #fffbeb;
+    border: 1px dashed #f59e0b;
+    color: #92400e;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 0.74rem;
+    line-height: 1.45;
+}
+
+.beta-notice-inline i {
+    margin-top: 2px;
+    color: #d97706;
+    flex-shrink: 0;
+}
+
+.sub-links-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.sub-links-label {
+    font-size: 0.71rem;
+    font-weight: 600;
+    color: var(--muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.sub-link-pill {
+    font-size: 0.71rem;
+    font-weight: 600;
+    color: #0369a1;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    padding: 3px 8px;
+    border-radius: 14px;
+    text-decoration: none;
+    transition: all 0.15s ease;
+}
+
+.sub-link-pill:hover {
+    background: #0284c7;
+    border-color: #0284c7;
+    color: #ffffff;
+}
+
+.btn-amber {
+    background: #d97706;
+    color: #ffffff;
+    flex: 1 1 auto;
+}
+
+.btn-amber:hover {
+    background: #b45309;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25);
+}
+
+@media (max-width: 980px) {
+    .workflow-strip.workflow-6 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 780px) {
+    .workflow-strip.workflow-6 {
+        grid-template-columns: 1fr;
+    }
+}
