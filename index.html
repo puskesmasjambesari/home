@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal Generator Dokumen Akreditasi Puskesmas — UPTD Puskesmas Jambesari</title>
-    <meta name="description" content="Portal terpadu generator dokumen akreditasi dan manajemen UPTD Puskesmas Jambesari: SOP, Regulasi (SK, Pedoman, Panduan), KAP/KAK, serta TQM RUK/RPK/RPK Perubahan/RCA.">
+    <title>Portal Ekosistem Digital Akreditasi &amp; Mutu — UPTD Puskesmas Jambesari</title>
+    <meta name="description" content="Portal terpadu aplikasi akreditasi, perencanaan, pengendalian dokumen JDIH, dan pengendalian mutu (SIMUTU) UPTD Puskesmas Jambesari.">
     <link rel="icon" type="image/x-icon" href="generator.ico">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=1.1">
+    <link rel="stylesheet" href="style.css?v=1.2">
 </head>
 <body>
 
@@ -20,15 +20,15 @@
             </div>
             <div>
                 <span class="brand-title">Portal Akreditasi Puskesmas Pro by Anwar Hidayat</span>
-                <span class="brand-sub">UPTD Puskesmas Jambesari • Ekosistem Generator Dokumen Mutu &amp; Manajemen (SDCA &amp; PDCA/TQM)</span>
+                <span class="brand-sub">UPTD Puskesmas Jambesari • Ekosistem Generator Dokumen, JDIH &amp; Sistem Mutu (SDCA–PDCA/TQM)</span>
             </div>
         </div>
 
         <div class="navbar-controls">
-            <div class="paper-switcher doc-switcher" role="group" aria-label="Filter Rezim Dokumen">
+            <div class="paper-switcher doc-switcher" role="group" aria-label="Filter Kategori Aplikasi">
                 <span class="switcher-label"><i class="fa-solid fa-filter"></i> Filter:</span>
                 <button type="button" class="doc-btn active" data-filter="all" onclick="filterApps('all', this)">
-                    <i class="fa-solid fa-border-all"></i> Semua (4)
+                    <i class="fa-solid fa-border-all"></i> Semua (6)
                 </button>
                 <button type="button" class="doc-btn" data-filter="sdca" onclick="filterApps('sdca', this)">
                     <i class="fa-solid fa-shield-halved"></i> SDCA / Standar
@@ -36,14 +36,17 @@
                 <button type="button" class="doc-btn" data-filter="pdca" onclick="filterApps('pdca', this)">
                     <i class="fa-solid fa-arrows-spin"></i> PDCA / Perencanaan
                 </button>
+                <button type="button" class="doc-btn" data-filter="kendali" onclick="filterApps('kendali', this)">
+                    <i class="fa-solid fa-folder-tree"></i> Kendali &amp; Mutu
+                </button>
             </div>
 
             <span class="badge" id="appCountBadge">
-                <i class="fa-solid fa-layer-group"></i> 4 Modul Aktif
+                <i class="fa-solid fa-layer-group"></i> 6 Modul (5 Aktif • 1 Uji Coba)
             </span>
 
             <div class="nav-file-actions">
-                <button type="button" class="btn btn-ai btn-nav-ai" onclick="openGuideModal()" title="Lihat panduan alur keterkaitan keempat generator">
+                <button type="button" class="btn btn-ai btn-nav-ai" onclick="openGuideModal()" title="Lihat panduan alur keterkaitan keenam aplikasi">
                     <i class="fa-solid fa-diagram-project"></i> Alur Integrasi
                 </button>
             </div>
@@ -67,7 +70,7 @@
                         <div class="hero-kicker">PEMERINTAH KABUPATEN BONDOWOSO • DINAS KESEHATAN</div>
                         <h1 class="hero-title">UPTD PUSKESMAS JAMBESARI</h1>
                         <p class="hero-desc">
-                            Pusat akses aplikasi penyusun dokumen tata kelola, perencanaan mutu, kerangka acuan, dan prosedur operasional standar berbasis web. Seluruh modul mendukung pratinjau cetak presisi A4/F4, penyimpanan draf CSV mandiri, serta asisten AI Gemini.
+                            Pusat akses ekosistem digital akreditasi dan manajemen Puskesmas berbasis web: penyusunan dokumen perencanaan, regulasi, kerangka acuan, dan SOP (pratinjau cetak A4/F4, draf CSV, &amp; AI Gemini), sistem pengendalian dokumen &amp; <strong>JDIH v3.2</strong>, serta sistem pengendalian mutu <strong>SIMUTU</strong> (tahap uji coba &amp; pengembangan).
                         </p>
                     </div>
                 </div>
@@ -77,7 +80,7 @@
                     <label for="inpSearchApp" class="search-label">Pencarian Cepat Modul / Jenis Dokumen</label>
                     <div class="search-input-box">
                         <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" id="inpSearchApp" placeholder="Ketik: SOP, SK, Pedoman, KAP, KAK, RUK, RPK, RCA..." oninput="searchApps(this.value)">
+                        <input type="text" id="inpSearchApp" placeholder="Ketik: SOP, SK, KAP, RUK, JDIH, SIMUTU, QR..." oninput="searchApps(this.value)">
                         <button type="button" id="btnClearSearch" class="search-clear-btn" style="display:none;" onclick="clearSearch()" aria-label="Hapus pencarian">
                             <i class="fa-solid fa-xmark"></i>
                         </button>
@@ -85,17 +88,17 @@
                 </div>
             </div>
 
-            <!-- INFO BAR PDCA / SDCA -->
+            <!-- INFO BAR PDCA / SDCA + KENDALI -->
             <div class="pdca-notice hero-notice">
                 <i class="fa-solid fa-circle-check"></i>
                 <span>
-                    <strong>Kaidah Integrasi Akreditasi Puskesmas:</strong> Susun analisis akar masalah &amp; perencanaan tahunan melalui <strong>TQM RUK/RPK/RCA</strong>, tetapkan landasan hukumnya melalui <strong>Regulasi (SK, Pedoman, Panduan)</strong>, jabarkan operasional 5W+2H &amp; RAB pada <strong>KAP/KAK</strong>, lalu kunci konsistensi pelaksanaannya lewat <strong>SOP</strong>.
+                    <strong>Kaidah Integrasi Ekosistem Akreditasi Puskesmas:</strong> Susun analisis akar masalah &amp; perencanaan lewat <strong>TQM RUK/RPK</strong>, tetapkan payung hukumnya di <strong>Regulasi</strong>, jabarkan operasional 5W+2H di <strong>KAP/KAK</strong>, kunci prosedur di <strong>SOP (Build 4.16)</strong>, registrasikan &amp; kendalikan distribusinya di <strong>JDIH v3.2</strong>, lalu pantau capaian indikator &amp; risiko melalui <strong>SIMUTU</strong>.
                 </span>
             </div>
         </section>
 
-        <!-- ALUR SIKLUS DOKUMEN 4 TAHAP -->
-        <section class="workflow-strip" aria-label="Siklus Integrasi Dokumen">
+        <!-- ALUR SIKLUS EKOSISTEM 6 TAHAP -->
+        <section class="workflow-strip workflow-6" aria-label="Siklus Integrasi Ekosistem Aplikasi">
             <a href="https://puskesmasjambesari.github.io/generator-perencanaan-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
                 <span class="step-num step-purple">1</span>
                 <div>
@@ -103,7 +106,6 @@
                     <small>RCA/Fishbone, USG, RUK, RPK &amp; RPK Perubahan</small>
                 </div>
             </a>
-            <i class="fa-solid fa-chevron-right workflow-arrow"></i>
             <a href="https://puskesmasjambesari.github.io/generator-regulasi-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
                 <span class="step-num step-blue">2</span>
                 <div>
@@ -111,7 +113,6 @@
                     <small>SK Kapus, Pedoman &amp; Panduan</small>
                 </div>
             </a>
-            <i class="fa-solid fa-chevron-right workflow-arrow"></i>
             <a href="https://puskesmasjambesari.github.io/generator-kak-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
                 <span class="step-num step-teal">3</span>
                 <div>
@@ -119,21 +120,34 @@
                     <small>KAP, KAK, Gantt 12 Bln &amp; RAB</small>
                 </div>
             </a>
-            <i class="fa-solid fa-chevron-right workflow-arrow"></i>
             <a href="https://puskesmasjambesari.github.io/generator-sop-puskesmas/" target="_blank" rel="noopener noreferrer" class="workflow-step">
                 <span class="step-num step-emerald">4</span>
                 <div>
                     <strong>Standarisasi (SOP)</strong>
-                    <small>Prosedur Kerja &amp; Bagan Alir</small>
+                    <small>Build 4.16 • Bagan Alir &amp; Daftar Tilik</small>
+                </div>
+            </a>
+            <a href="https://puskesmasjambesari.github.io/jdih/index.html" target="_blank" rel="noopener noreferrer" class="workflow-step">
+                <span class="step-num step-sky">5</span>
+                <div>
+                    <strong>Kendali Dokumen (JDIH)</strong>
+                    <small>v3.2 • Register, Watermark+QR &amp; Surveior</small>
+                </div>
+            </a>
+            <a href="https://puskesmasjambesari.github.io/simutu-puskesmas" target="_blank" rel="noopener noreferrer" class="workflow-step workflow-step-beta">
+                <span class="step-num step-amber">6</span>
+                <div>
+                    <strong>Pengendalian Mutu (SIMUTU)</strong>
+                    <small>Uji Coba • INM, Risiko, PPI, Audit &amp; RTM</small>
                 </div>
             </a>
         </section>
 
-        <!-- GRID 4 APLIKASI GENERATOR -->
+        <!-- GRID 6 APLIKASI EKOSISTEM -->
         <section class="apps-grid" id="appsGrid">
 
-            <!-- 1. SOP GENERATOR -->
-            <article class="card app-card accent-emerald" data-category="sdca" data-keywords="sop standar operasional prosedur permenpanrb 35 2012 bagan alir flowchart daftar tilik sdca mutu layanan">
+            <!-- 1. SOP GENERATOR (BUILD 4.16) -->
+            <article class="card app-card accent-emerald" data-category="sdca" data-keywords="sop standar operasional prosedur permenpanrb 35 2012 build 4.16 bagan alir flowchart panah daftar tilik edit dasar hukum pelaksana sdca mutu layanan">
                 <div class="card-header app-card-header">
                     <div class="app-header-left">
                         <span class="app-icon-badge icon-emerald">
@@ -141,21 +155,24 @@
                         </span>
                         <div>
                             <h2 class="app-title">SOP Generator</h2>
-                            <span class="app-subtitle">Standar Operasional Prosedur Puskesmas</span>
+                            <span class="app-subtitle">SOP AP Builder Pro v4.0 • Build 4.16</span>
                         </div>
                     </div>
-                    <span class="pill-tag pill-emerald">Rezim SDCA</span>
+                    <div class="header-pills">
+                        <span class="pill-tag pill-update"><i class="fa-solid fa-sparkles"></i> Build 4.16</span>
+                        <span class="pill-tag pill-emerald">Rezim SDCA</span>
+                    </div>
                 </div>
 
                 <div class="card-body app-card-body">
                     <p class="app-desc">
-                        Penyusun dokumen Standar Operasional Prosedur (SOP) sesuai kaidah akreditasi Puskesmas dan PermenPANRB Nomor 35 Tahun 2012 dengan tata letak kop resmi, bagan alir terstruktur, Daftar Tilik otomatis, serta rekaman historis perubahan.
+                        Penyusun Standar Operasional Prosedur (SOP) sesuai PermenPANRB No. 35 Tahun 2012 dengan kop resmi, bagan alir SVG otomatis, Daftar Tilik, dan rekaman historis. <strong>Pembaruan Build 4.16</strong> menghadirkan <strong>Asisten AI lebih cerdas</strong>, <strong>perutean anak panah lebih presisi</strong> (risiko tumpang tindih berkurang), serta <strong>fitur edit langsung pada Dasar Hukum hingga Pelaksana</strong>.
                     </p>
 
                     <div class="feature-chips">
-                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Header SOP Baku</span>
-                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Bagan Alir &amp; Daftar Tilik</span>
-                        <span class="feature-chip"><i class="fa-solid fa-check"></i> AI Gemini &amp; CSV</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> AI &amp; Rute Panah Cerdas</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Edit Dasar Hukum–Pelaksana</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Daftar Tilik &amp; CSV</span>
                     </div>
 
                     <div class="app-url-box">
@@ -312,6 +329,111 @@
                 </div>
             </article>
 
+            <!-- 5. JDIH & PENGENDALIAN DOKUMEN v3.2 (BARU — AKTIF) -->
+            <article class="card app-card accent-sky" data-category="kendali" data-keywords="jdih pengendalian dokumen ep 1.2.2 arsip watermark qr code wajib baca pohon akreditasi buku register tinjauan berkala distribusi ruangan meja surveior permendagri 83 2022 portal karyawan panel admin">
+                <div class="card-header app-card-header">
+                    <div class="app-header-left">
+                        <span class="app-icon-badge icon-sky">
+                            <i class="fa-solid fa-book-bookmark"></i>
+                        </span>
+                        <div>
+                            <h2 class="app-title">JDIH &amp; Pengendalian Dokumen</h2>
+                            <span class="app-subtitle">Sistem JDIH &amp; Kendali Dokumen Terpadu v3.2</span>
+                        </div>
+                    </div>
+                    <div class="header-pills">
+                        <span class="pill-tag pill-live"><i class="fa-solid fa-circle-check"></i> Siap Digunakan</span>
+                        <span class="pill-tag pill-sky">EP 1.2.2</span>
+                    </div>
+                </div>
+
+                <div class="card-body app-card-body">
+                    <p class="app-desc">
+                        Portal terpadu JDIH Publik dan Pengendalian Dokumen Akreditasi (3 pintu akses: Publik, Portal Karyawan, &amp; Panel Admin). Menyimpan 3 format berkas (CSV Master, PDF Draf, PDF Sah), Watermark + QR Code verifikasi di tiap halaman, Papan Wajib Baca, Tinjauan Berkala, Distribusi Fisik Ruangan, Buku Register, Paket Meja Surveior Drive, hingga Asisten AI Read-Only.
+                    </p>
+
+                    <div class="feature-chips">
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Watermark + QR &amp; Wajib Baca</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Pohon EP 5 Level &amp; Meja Surveior</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Rollover 0 MB &amp; AI Permendagri</span>
+                    </div>
+
+                    <!-- PINTASAN CEPAT 3 PINTU AKSES JDIH -->
+                    <div class="sub-links-row">
+                        <span class="sub-links-label"><i class="fa-solid fa-door-open"></i> Pintu Akses:</span>
+                        <a href="https://puskesmasjambesari.github.io/jdih/index.html" target="_blank" rel="noopener noreferrer" class="sub-link-pill">JDIH Publik</a>
+                        <a href="https://puskesmasjambesari.github.io/jdih/portal.html" target="_blank" rel="noopener noreferrer" class="sub-link-pill">Portal Karyawan</a>
+                        <a href="https://puskesmasjambesari.github.io/jdih/admin.html" target="_blank" rel="noopener noreferrer" class="sub-link-pill">Panel Admin</a>
+                    </div>
+
+                    <div class="app-url-box">
+                        <i class="fa-solid fa-link"></i>
+                        <span>puskesmasjambesari.github.io/jdih/index.html</span>
+                    </div>
+
+                    <div class="app-actions">
+                        <a href="https://puskesmasjambesari.github.io/jdih/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka JDIH &amp; Kendali Dokumen
+                        </a>
+                        <a href="dokumentasi-jdih.html" class="btn btn-outline btn-copy" title="Baca dokumentasi JDIH &amp; Pengendalian Dokumen v3.2">
+                            <i class="fa-solid fa-book-open"></i> Panduan
+                        </a>
+                        <button type="button" class="btn btn-outline btn-copy" onclick="copyAppUrl('https://puskesmasjambesari.github.io/jdih/index.html', this)" title="Salin tautan JDIH Publik">
+                            <i class="fa-regular fa-copy"></i> Salin
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 6. SIMUTU PUSKESMAS (BARU — UJI COBA & PENGEMBANGAN) -->
+            <article class="card app-card accent-amber app-card-beta" data-category="kendali" data-keywords="simutu sistem informasi pengendalian mutu pmkp inm impp keselamatan pasien ikp budaya keselamatan manajemen risiko hva hra ppi icra skm audit internal rtl rtm laporan mutu uji coba beta pengembangan">
+                <div class="card-header app-card-header">
+                    <div class="app-header-left">
+                        <span class="app-icon-badge icon-amber">
+                            <i class="fa-solid fa-gauge-high"></i>
+                        </span>
+                        <div>
+                            <h2 class="app-title">SIMUTU Puskesmas</h2>
+                            <span class="app-subtitle">Sistem Informasi Pengendalian Mutu Terpadu</span>
+                        </div>
+                    </div>
+                    <div class="header-pills">
+                        <span class="pill-tag pill-beta"><i class="fa-solid fa-flask"></i> Uji Coba &amp; Pengembangan</span>
+                    </div>
+                </div>
+
+                <div class="card-body app-card-body">
+                    <p class="app-desc">
+                        Aplikasi pengendalian mutu terpadu Puskesmas untuk pengelolaan Indikator Mutu (INM/IMPP), Manajemen Risiko (HVA/HRA/MR), PPI &amp; ICRA, Keselamatan Pasien (IKP &amp; Budaya Keselamatan), SKM, Audit Internal, tindak lanjut RTL/TL, Rapat Tinjauan Manajemen (RTM), hingga laporan mutu berkala.
+                    </p>
+
+                    <div class="beta-notice-inline">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <span><strong>Status Pengembangan:</strong> Modul ini sedang dalam tahap <em>uji coba dan penyempurnaan fitur</em>. Struktur menu, validasi peran unit, dan alur laporan masih dapat berubah sewaktu-waktu.</span>
+                    </div>
+
+                    <div class="feature-chips">
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Indikator Mutu &amp; Audit Internal</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> Risiko, PPI/ICRA &amp; IKP</span>
+                        <span class="feature-chip"><i class="fa-solid fa-check"></i> SKM, RTL/TL &amp; RTM</span>
+                    </div>
+
+                    <div class="app-url-box">
+                        <i class="fa-solid fa-link"></i>
+                        <span>puskesmasjambesari.github.io/simutu-puskesmas</span>
+                    </div>
+
+                    <div class="app-actions">
+                        <a href="https://puskesmasjambesari.github.io/simutu-puskesmas" target="_blank" rel="noopener noreferrer" class="btn btn-amber">
+                            <i class="fa-solid fa-flask"></i> Buka SIMUTU (Uji Coba)
+                        </a>
+                        <button type="button" class="btn btn-outline btn-copy" onclick="copyAppUrl('https://puskesmasjambesari.github.io/simutu-puskesmas', this)" title="Salin tautan SIMUTU Puskesmas">
+                            <i class="fa-regular fa-copy"></i> Salin
+                        </button>
+                    </div>
+                </div>
+            </article>
+
         </section>
 
         <!-- PESAN KOSONG -->
@@ -319,7 +441,7 @@
             <div class="card-body empty-state-body">
                 <i class="fa-solid fa-magnifying-glass-minus"></i>
                 <h3>Modul tidak ditemukan</h3>
-                <p>Tidak ada aplikasi yang cocok dengan kata kunci pencarian Anda. Coba kata kunci lain seperti <strong>SOP</strong>, <strong>SK</strong>, <strong>KAP</strong>, atau <strong>RUK</strong>.</p>
+                <p>Tidak ada aplikasi yang cocok dengan kata kunci pencarian Anda. Coba kata kunci lain seperti <strong>SOP</strong>, <strong>SK</strong>, <strong>KAP</strong>, <strong>RUK</strong>, <strong>JDIH</strong>, atau <strong>SIMUTU</strong>.</p>
                 <button type="button" class="btn btn-outline btn-sm" style="width:auto;" onclick="resetAllFilters()">
                     <i class="fa-solid fa-rotate-left"></i> Tampilkan Semua Modul
                 </button>
@@ -329,28 +451,28 @@
         <!-- RINGKASAN STANDAR TEKNIS EKOSISTEM -->
         <section class="card standards-card">
             <div class="card-header">
-                <i class="fa-solid fa-sliders"></i> Standar Teknis &amp; Fitur Bersama Seluruh Aplikasi
+                <i class="fa-solid fa-sliders"></i> Standar Teknis &amp; Fitur Bersama Ekosistem Aplikasi
             </div>
             <div class="card-body standards-grid">
                 <div class="standard-item">
                     <span class="standard-icon"><i class="fa-solid fa-print"></i></span>
                     <div>
-                        <strong>Siap Cetak A4 &amp; F4 Presisi</strong>
-                        <p>Mendukung campuran halaman Portrait &amp; Landscape per bab/lampiran dengan margin resmi naskah dinas dan paginasi anti-terpotong.</p>
+                        <strong>Siap Cetak A4/F4 &amp; Watermark QR</strong>
+                        <p>Generator mendukung campuran Portrait &amp; Landscape presisi, sedangkan JDIH v3.2 menanamkan Watermark Salinan Terkendali + QR Code verifikasi otomatis di setiap halaman.</p>
                     </div>
                 </div>
                 <div class="standard-item">
                     <span class="standard-icon"><i class="fa-solid fa-database"></i></span>
                     <div>
-                        <strong>Arsip Draf Mandiri (CSV)</strong>
-                        <p>Seluruh isian dokumen dapat disimpan ke berkas <code>.csv</code> di komputer lokal dan diunggah ulang kapan saja tanpa perlu login akun.</p>
+                        <strong>Terintegrasi Lewat Arsip CSV Master</strong>
+                        <p>Berkas <code>.csv</code> dari seluruh generator dapat diarsipkan langsung di JDIH v3.2 agar proses revisi dokumen naik versi dapat dilakukan cepat tanpa mengetik ulang.</p>
                     </div>
                 </div>
                 <div class="standard-item">
                     <span class="standard-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
                     <div>
-                        <strong>Dukungan AI Gemini Terenkripsi</strong>
-                        <p>Mempercepat penyusunan draf awal maupun revisi naskah dari file acuan (PDF/Word/Excel) secara aman melalui server proxy.</p>
+                        <strong>Dukungan AI Terenkripsi &amp; Zero-Cost</strong>
+                        <p>Seluruh modul berjalan di arsitektur serverless tanpa biaya sewa server bulanan dengan dukungan asisten AI melalui proxy Cloudflare Workers.</p>
                     </div>
                 </div>
             </div>
@@ -372,15 +494,15 @@
         </div>
     </footer>
 
-    <!-- MODAL PANDUAN ALUR INTEGRASI -->
+    <!-- MODAL PANDUAN ALUR INTEGRASI 6 APLIKASI -->
     <div class="ai-modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle" style="display:none;" onclick="if(event.target===this) closeGuideModal()">
         <div class="ai-modal-dialog">
             <div class="ai-modal-header">
                 <div class="ai-modal-title-wrap">
                     <i class="fa-solid fa-diagram-project"></i>
                     <div>
-                        <h3 id="guideModalTitle">Panduan Alur Integrasi Dokumen Akreditasi</h3>
-                        <span class="ai-modal-sub">Keterkaitan 4 Generator dalam Siklus Manajemen Puskesmas (P1–P2–P3 &amp; SDCA–PDCA)</span>
+                        <h3 id="guideModalTitle">Panduan Alur Integrasi Ekosistem Aplikasi</h3>
+                        <span class="ai-modal-sub">Keterkaitan 6 Aplikasi dalam Siklus Manajemen &amp; Mutu Puskesmas (P1–P2–P3, SDCA–PDCA, &amp; EP 1.2.2)</span>
                     </div>
                 </div>
                 <button type="button" class="ai-modal-close" onclick="closeGuideModal()" aria-label="Tutup panduan">
@@ -400,8 +522,8 @@
 
                     <div class="builder-item guide-item">
                         <div class="builder-item-header">
-                            <span><i class="fa-solid fa-2"></i> Regulasi Generator — SK, Pedoman &amp; Panduan (Standarisasi / Standardize)</span>
-                            <span class="pill-tag pill-blue">Payung Hukum</span>
+                            <span><i class="fa-solid fa-2"></i> Regulasi Generator — SK, Pedoman &amp; Panduan (Payung Hukum)</span>
+                            <span class="pill-tag pill-blue">Rezim SDCA</span>
                         </div>
                         <p class="guide-text">Tetapkan kebijakan dan tata kelola organisasi melalui SK Kepala Puskesmas, lalu jabarkan acuan makro dalam Pedoman dan acuan teknis spesifik dalam Panduan.</p>
                     </div>
@@ -416,16 +538,32 @@
 
                     <div class="builder-item guide-item">
                         <div class="builder-item-header">
-                            <span><i class="fa-solid fa-4"></i> SOP Generator (Pembakuan Prosedur / Standardize)</span>
+                            <span><i class="fa-solid fa-4"></i> SOP Generator Build 4.16 (Pembakuan Prosedur)</span>
                             <span class="pill-tag pill-emerald">PermenPANRB 35/2012</span>
                         </div>
-                        <p class="guide-text">Bakukan langkah-langkah teknis pelayanan dan administrasi yang berulang agar setiap petugas menjalankan prosedur secara seragam, aman, dan teraudit.</p>
+                        <p class="guide-text">Bakukan langkah teknis layanan secara seragam dengan AI dan perutean panah lebih cerdas, fitur edit langsung pada Dasar Hukum hingga Pelaksana, serta Daftar Tilik otomatis.</p>
+                    </div>
+
+                    <div class="builder-item guide-item">
+                        <div class="builder-item-header">
+                            <span><i class="fa-solid fa-5"></i> JDIH &amp; Pengendalian Dokumen v3.2 (Registrasi &amp; Distribusi)</span>
+                            <span class="pill-tag pill-sky">EP 1.2.2 • Aktif</span>
+                        </div>
+                        <p class="guide-text">Unggah CSV Master, PDF Draf, dan PDF Sah hasil generator untuk pencatatan Buku Register, distribusi ber-Watermark+QR, Papan Wajib Baca, Tinjauan Berkala, hingga Paket Meja Surveior Drive.</p>
+                    </div>
+
+                    <div class="builder-item guide-item">
+                        <div class="builder-item-header">
+                            <span><i class="fa-solid fa-6"></i> SIMUTU Puskesmas (Pengendalian &amp; Evaluasi Mutu)</span>
+                            <span class="pill-tag pill-beta">Uji Coba &amp; Pengembangan</span>
+                        </div>
+                        <p class="guide-text">Pantau capaian INM/IMPP, keselamatan pasien (IKP), manajemen risiko, PPI/ICRA, SKM, audit internal, tindak lanjut RTL/TL, dan Rapat Tinjauan Manajemen (RTM) sebagai umpan balik siklus perencanaan berikutnya.</p>
                     </div>
                 </div>
             </div>
 
             <div class="ai-modal-footer">
-                <span class="help-text" style="margin:0;">Tips: Simpan berkas <strong>.csv</strong> setiap selesai menyusun dokumen agar mudah direvisi pada periode berikutnya.</span>
+                <span class="help-text" style="margin:0;">Tips: Unggah berkas <strong>.csv</strong> hasil generator bersama PDF Sah ke <strong>JDIH v3.2</strong> agar revisi tahun berikutnya cukup 1 klik unduh CSV.</span>
                 <div class="ai-modal-footer-right">
                     <button type="button" class="btn btn-primary btn-sm" style="width:auto;" onclick="closeGuideModal()">Mengerti &amp; Tutup</button>
                 </div>
@@ -458,7 +596,10 @@
             });
 
             document.getElementById('emptyState').style.display = visibleCount === 0 ? 'block' : 'none';
-            document.getElementById('appCountBadge').innerHTML = `<i class="fa-solid fa-layer-group"></i> ${visibleCount} Modul Tampil`;
+            const badgeText = (activeCategory === 'all' && !query)
+                ? '6 Modul (5 Aktif • 1 Uji Coba)'
+                : `${visibleCount} Modul Tampil`;
+            document.getElementById('appCountBadge').innerHTML = `<i class="fa-solid fa-layer-group"></i> ${badgeText}`;
             document.getElementById('btnClearSearch').style.display = query ? 'inline-flex' : 'none';
         }
 
